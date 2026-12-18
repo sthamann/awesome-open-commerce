@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T14:09:26.968Z",
+  "asOf": "2026-12-18T14:34:27.333Z",
   "repos": {
     "shopware": {
       "stars": 3490,
@@ -25,16 +25,16 @@
       "avatar": "https://avatars.githubusercontent.com/u/473596?s=96&v=4",
       "archived": false,
       "branch": "trunk",
-      "revision": "b7a6a362903721549743da53edfd2912c8ba8d43",
-      "lastCommit": "2026-12-18T12:25:18Z",
-      "month": 694,
-      "quarter": 1910,
+      "revision": "c0b0f5612b14d1a2234e6494c69759e9250c46ef",
+      "lastCommit": "2026-12-18T13:59:35Z",
+      "month": 695,
+      "quarter": 1911,
       "release": {
         "tagName": "11.4.1",
         "url": "https://github.com/woocommerce/woocommerce/releases/tag/11.4.1",
         "publishedAt": "2026-12-17T17:10:25Z"
       },
-      "prAuthors": 30,
+      "prAuthors": 29,
       "sampleSize": 100
     },
     "magento": {
@@ -45,7 +45,7 @@
       "branch": "2.4-develop",
       "revision": "8a698c4f04050078bc73ee03877dc550e8522191",
       "lastCommit": "2026-12-17T15:44:58Z",
-      "month": 165,
+      "month": 164,
       "quarter": 705,
       "release": {
         "tagName": "2.4.10-alpha1",
@@ -57,13 +57,13 @@
     },
     "presta": {
       "stars": 9283,
-      "forks": 5067,
+      "forks": 5066,
       "avatar": "https://avatars.githubusercontent.com/u/2815696?s=96&v=4",
       "archived": false,
       "branch": "develop",
       "revision": "3650393c0613654d26c93c45946b8a7ed4bf35c7",
       "lastCommit": "2026-12-18T08:17:03Z",
-      "month": 431,
+      "month": 428,
       "quarter": 1033,
       "release": {
         "tagName": "9.2.2",
@@ -117,7 +117,7 @@
       "branch": "develop",
       "revision": "b4d5476c9c33a53bf14559c0d555205eef9dbf29",
       "lastCommit": "2026-12-18T14:05:07Z",
-      "month": 354,
+      "month": 353,
       "quarter": 896,
       "release": {
         "tagName": "v2.25.0",
@@ -387,10 +387,10 @@
       "avatar": "https://avatars.githubusercontent.com/u/2196919?s=96&v=4",
       "archived": false,
       "branch": "main",
-      "revision": "7a09e0bf784893765ec42efff523c42e366cfd7c",
-      "lastCommit": "2026-12-18T11:18:59Z",
-      "month": 815,
-      "quarter": 2196,
+      "revision": "767ac37bef06ea5ea3979ae6239b74b418d9c528",
+      "lastCommit": "2026-12-18T14:19:39Z",
+      "month": 817,
+      "quarter": 2198,
       "release": {
         "tagName": "3.4.5",
         "url": "https://github.com/thelia/thelia/releases/tag/3.4.5",
@@ -705,7 +705,7 @@
       "branch": "trunk",
       "revision": "7e99f12a67dc4a8690c86598b2df29e38f800673",
       "lastCommit": "2026-12-18T13:53:46Z",
-      "month": 152,
+      "month": 150,
       "quarter": 571,
       "release": null,
       "prAuthors": 5,
