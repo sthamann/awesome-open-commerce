@@ -1,0 +1,43 @@
+# Contributing to Open Commerce
+
+The [README](README.md) is the comparison. You can propose a [new project](https://github.com/sthamann/awesome-open-commerce/issues/new?template=project.yml) or [correct a cell](https://github.com/sthamann/awesome-open-commerce/issues/new?template=correction.yml) without running any code.
+
+## Evidence for a comparison
+
+Identify the platform, edition and version where possible. Link to the exact source file, official documentation or extension listing. Describe what a merchant or developer can do and any required setup. Mention your relationship to the product. A reproducible example is especially helpful for agent checkout, order approvals and scaling claims.
+
+Each cell in [data/scorecard.json](data/scorecard.json) describes one route a team can take.
+
+| Status | When to use it |
+| --- | --- |
+| `core` | The public project contains the implementation. Name any external infrastructure it needs. |
+| `extension` | A separate module or connector provides it. Mention the publisher and known fees. |
+| `commercial` | The documented implementation requires a paid edition, plan or service. |
+| `preview` | A beta, prototype or custom build illustrates the approach. Explain the limitation. |
+| `value` | A short factual label, such as a framework or partner name. Include the `value` field. |
+
+All populated cells require a concise `note` and an HTTPS `source`. Leave the platform key absent if evidence is missing. Cite analyst coverage by year and vendor, and keep it separate from open-source edition features. Leave copyrighted report graphics with their publisher.
+
+## Edit the project
+
+- To correct a result, edit [data/scorecard.json](data/scorecard.json). Keep the order of the criteria consistent with the headers and groupings in [scripts/readme.mjs](scripts/readme.mjs).
+- To add a directory entry, edit [data/projects.json](data/projects.json). Use a stable ID, an upstream GitHub repository, the path to its license, a category and a short description of the implementation. Identify dependencies on hosted services. Then refresh the GitHub snapshot.
+- To add a screenshot, use an official image in [data/screenshots.json](data/screenshots.json). Prefer a versioned URL, describe the task shown and check the full-size view. Only link images the publisher makes public. Remove customer or private data before proposing any new screenshot.
+- Use a pull request to explain the change and include the regenerated README and diagrams. Keep the editorial review date separate from routine GitHub refreshes.
+
+With Node.js 24 and npm, run the following from the repository root. No package installation is needed.
+
+```sh
+npm run build
+npm test
+```
+
+The check workflow rebuilds everything and fails on an unexpected difference. It checks structure and consistency. A reviewer still needs to read each source.
+
+## Repository activity
+
+The [weekly workflow](.github/workflows/refresh.yml) runs on Mondays at 06:17 UTC. It updates repository facts only. To refresh them locally, authenticate the GitHub CLI with `gh auth login`, then run `npm run refresh` and `npm test`.
+
+The snapshot records one UTC cutoff, the default branch and its commit ID, 30 and 90 days of history, stars, forks and the release GitHub labels latest. The 30-day count is part of the 90-day count. PR author counts use up to 100 recently updated merged PRs per project and exclude accounts marked as bots by GitHub. See [scripts/sync.mjs](scripts/sync.mjs) for the query.
+
+If a repository moves or data is unavailable, the job stops before publishing. Check the upstream project and its license before updating the repository name. Editorial findings, screenshots and analyst positions require manual review.

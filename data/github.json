@@ -1,0 +1,833 @@
+{
+  "asOf": "2026-12-18T14:09:26.968Z",
+  "repos": {
+    "shopware": {
+      "stars": 3490,
+      "forks": 1231,
+      "avatar": "https://avatars.githubusercontent.com/u/612628?s=96&v=4",
+      "archived": false,
+      "branch": "trunk",
+      "revision": "10e8c28a944808f8b20dba316cef349ebf940b29",
+      "lastCommit": "2026-12-18T13:22:40Z",
+      "month": 582,
+      "quarter": 1518,
+      "release": {
+        "tagName": "v6.7.17.1",
+        "url": "https://github.com/shopware/shopware/releases/tag/v6.7.17.1",
+        "publishedAt": "2026-12-15T10:50:14Z"
+      },
+      "prAuthors": 35,
+      "sampleSize": 100
+    },
+    "woo": {
+      "stars": 10641,
+      "forks": 10672,
+      "avatar": "https://avatars.githubusercontent.com/u/473596?s=96&v=4",
+      "archived": false,
+      "branch": "trunk",
+      "revision": "b7a6a362903721549743da53edfd2912c8ba8d43",
+      "lastCommit": "2026-12-18T12:25:18Z",
+      "month": 694,
+      "quarter": 1910,
+      "release": {
+        "tagName": "11.4.1",
+        "url": "https://github.com/woocommerce/woocommerce/releases/tag/11.4.1",
+        "publishedAt": "2026-12-17T17:10:25Z"
+      },
+      "prAuthors": 30,
+      "sampleSize": 100
+    },
+    "magento": {
+      "stars": 12251,
+      "forks": 9351,
+      "avatar": "https://avatars.githubusercontent.com/u/168457?s=96&v=4",
+      "archived": false,
+      "branch": "2.4-develop",
+      "revision": "8a698c4f04050078bc73ee03877dc550e8522191",
+      "lastCommit": "2026-12-17T15:44:58Z",
+      "month": 165,
+      "quarter": 705,
+      "release": {
+        "tagName": "2.4.10-alpha1",
+        "url": "https://github.com/magento/magento2/releases/tag/2.4.10-alpha1",
+        "publishedAt": "2026-10-13T14:01:47Z"
+      },
+      "prAuthors": 19,
+      "sampleSize": 100
+    },
+    "presta": {
+      "stars": 9283,
+      "forks": 5067,
+      "avatar": "https://avatars.githubusercontent.com/u/2815696?s=96&v=4",
+      "archived": false,
+      "branch": "develop",
+      "revision": "3650393c0613654d26c93c45946b8a7ed4bf35c7",
+      "lastCommit": "2026-12-18T08:17:03Z",
+      "month": 431,
+      "quarter": 1033,
+      "release": {
+        "tagName": "9.2.2",
+        "url": "https://github.com/PrestaShop/PrestaShop/releases/tag/9.2.2",
+        "publishedAt": "2026-12-17T09:38:30Z"
+      },
+      "prAuthors": 19,
+      "sampleSize": 100
+    },
+    "bagisto": {
+      "stars": 28570,
+      "forks": 3435,
+      "avatar": "https://avatars.githubusercontent.com/u/43133047?s=96&v=4",
+      "archived": false,
+      "branch": "2.5",
+      "revision": "e261fb10a69632fa3542d5acbb5b30897e4b6cdb",
+      "lastCommit": "2026-12-18T10:31:38Z",
+      "month": 279,
+      "quarter": 696,
+      "release": {
+        "tagName": "v2.5.2",
+        "url": "https://github.com/bagisto/bagisto/releases/tag/v2.5.2",
+        "publishedAt": "2026-11-18T09:52:07Z"
+      },
+      "prAuthors": 21,
+      "sampleSize": 100
+    },
+    "oro": {
+      "stars": 212,
+      "forks": 93,
+      "avatar": "https://avatars.githubusercontent.com/u/4165718?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "d2bd80628244d6f98592435b4f2eede1bd6024a6",
+      "lastCommit": "2026-10-30T17:04:33Z",
+      "month": 0,
+      "quarter": 56,
+      "release": {
+        "tagName": "1.2.0",
+        "url": "https://github.com/oroinc/orocommerce/releases/tag/1.2.0",
+        "publishedAt": "2017-05-31T23:35:19Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 3
+    },
+    "medusa": {
+      "stars": 37756,
+      "forks": 5641,
+      "avatar": "https://avatars.githubusercontent.com/u/62591822?s=96&v=4",
+      "archived": false,
+      "branch": "develop",
+      "revision": "b4d5476c9c33a53bf14559c0d555205eef9dbf29",
+      "lastCommit": "2026-12-18T14:05:07Z",
+      "month": 354,
+      "quarter": 896,
+      "release": {
+        "tagName": "v2.25.0",
+        "url": "https://github.com/medusajs/medusa/releases/tag/v2.25.0",
+        "publishedAt": "2026-12-18T10:03:11Z"
+      },
+      "prAuthors": 11,
+      "sampleSize": 100
+    },
+    "saleor": {
+      "stars": 23673,
+      "forks": 6244,
+      "avatar": "https://avatars.githubusercontent.com/u/13796165?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "32422bc0e03eb6f099eaa327feba817a6a549190",
+      "lastCommit": "2026-12-18T12:31:57Z",
+      "month": 25,
+      "quarter": 87,
+      "release": {
+        "tagName": "3.23.56",
+        "url": "https://github.com/saleor/saleor/releases/tag/3.23.56",
+        "publishedAt": "2026-12-18T13:48:31Z"
+      },
+      "prAuthors": 8,
+      "sampleSize": 100
+    },
+    "vendure": {
+      "stars": 8659,
+      "forks": 1588,
+      "avatar": "https://avatars.githubusercontent.com/u/39629390?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "24ae6389744fa492dcf92155717f3076898508f9",
+      "lastCommit": "2026-12-18T10:02:48Z",
+      "month": 167,
+      "quarter": 730,
+      "release": {
+        "tagName": "v3.9.0",
+        "url": "https://github.com/vendurehq/vendure/releases/tag/v3.9.0",
+        "publishedAt": "2026-12-18T11:00:59Z"
+      },
+      "prAuthors": 7,
+      "sampleSize": 100
+    },
+    "sylius": {
+      "stars": 8584,
+      "forks": 2174,
+      "avatar": "https://avatars.githubusercontent.com/u/719423?s=96&v=4",
+      "archived": false,
+      "branch": "2.3",
+      "revision": "78d961deb6053046e9859a35ff8a84595a3ae169",
+      "lastCommit": "2026-12-17T11:02:33Z",
+      "month": 75,
+      "quarter": 318,
+      "release": {
+        "tagName": "v2.3.5",
+        "url": "https://github.com/Sylius/Sylius/releases/tag/v2.3.5",
+        "publishedAt": "2026-12-17T11:05:04Z"
+      },
+      "prAuthors": 26,
+      "sampleSize": 100
+    },
+    "spree": {
+      "stars": 15900,
+      "forks": 5330,
+      "avatar": "https://avatars.githubusercontent.com/u/56702?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "70e4b092b375ef1dbec966653c46d5085e3c8a35",
+      "lastCommit": "2026-12-18T13:26:49Z",
+      "month": 873,
+      "quarter": 1765,
+      "release": {
+        "tagName": "v6.1.1",
+        "url": "https://github.com/spree/spree/releases/tag/v6.1.1",
+        "publishedAt": "2026-12-16T15:55:48Z"
+      },
+      "prAuthors": 4,
+      "sampleSize": 100
+    },
+    "grandnode": {
+      "stars": 1346,
+      "forks": 552,
+      "avatar": "https://avatars.githubusercontent.com/u/16118376?s=96&v=4",
+      "archived": false,
+      "branch": "develop",
+      "revision": "c7c459409fa7b57464145dc233f800b32ee69ae4",
+      "lastCommit": "2026-12-18T07:19:03Z",
+      "month": 191,
+      "quarter": 395,
+      "release": {
+        "tagName": "2.4.1",
+        "url": "https://github.com/grandnode/grandnode2/releases/tag/2.4.1",
+        "publishedAt": "2026-11-06T05:22:09Z"
+      },
+      "prAuthors": 2,
+      "sampleSize": 100
+    },
+    "avia": {
+      "stars": 536,
+      "forks": 108,
+      "avatar": "https://avatars.githubusercontent.com/u/43067086?s=96&v=4",
+      "archived": false,
+      "branch": "develop",
+      "revision": "8eb0c6707886ef404194a1cef47600c020604967",
+      "lastCommit": "2022-08-08T06:05:44Z",
+      "month": 0,
+      "quarter": 0,
+      "release": null,
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "qor": {
+      "stars": 5351,
+      "forks": 682,
+      "avatar": "https://avatars.githubusercontent.com/u/1917300?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "cc6069c12812e193504e8fe2b2ea036643576b64",
+      "lastCommit": "2026-12-07T02:44:29Z",
+      "month": 2,
+      "quarter": 8,
+      "release": {
+        "tagName": "v1.3.0",
+        "url": "https://github.com/qor/qor/releases/tag/v1.3.0",
+        "publishedAt": "2022-11-14T06:04:55Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "shopizer": {
+      "stars": 3966,
+      "forks": 3336,
+      "avatar": "https://avatars.githubusercontent.com/u/2850035?s=96&v=4",
+      "archived": false,
+      "branch": "3.2.7",
+      "revision": "6a4a0a65a3408ee8f62597b51d1b3aac24b77dee",
+      "lastCommit": "2025-03-23T16:16:56Z",
+      "month": 0,
+      "quarter": 0,
+      "release": {
+        "tagName": "3.2.5",
+        "url": "https://github.com/shopizer-ecommerce/shopizer/releases/tag/3.2.5",
+        "publishedAt": "2022-12-30T04:01:23Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "svelte": {
+      "stars": 1837,
+      "forks": 330,
+      "avatar": "https://avatars.githubusercontent.com/u/1191896?s=96&u=5818ff20ca54880a5b8e8fe6b3070f38ff542026&v=4",
+      "archived": false,
+      "branch": "go",
+      "revision": "b7cce7ab7cb1537839745a9290ecd55b9767f7ca",
+      "lastCommit": "2026-12-16T18:15:04Z",
+      "month": 6,
+      "quarter": 18,
+      "release": null,
+      "prAuthors": 1,
+      "sampleSize": 100
+    },
+    "evershop": {
+      "stars": 10601,
+      "forks": 2462,
+      "avatar": "https://avatars.githubusercontent.com/u/83757778?s=96&v=4",
+      "archived": false,
+      "branch": "dev",
+      "revision": "935c5b568c7aa281b9aa309bcf7ad6c3fb72d6fb",
+      "lastCommit": "2026-12-01T16:23:52Z",
+      "month": 48,
+      "quarter": 315,
+      "release": {
+        "tagName": "v2.4.0",
+        "url": "https://github.com/evershopcommerce/evershop/releases/tag/v2.4.0",
+        "publishedAt": "2026-11-09T23:57:53Z"
+      },
+      "prAuthors": 2,
+      "sampleSize": 100
+    },
+    "oneentry": {
+      "stars": 75,
+      "forks": 5,
+      "avatar": "https://avatars.githubusercontent.com/u/151450701?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "75db3c641897923dea7e1e0aa6a365d38ab1e1ee",
+      "lastCommit": "2026-11-24T11:19:22Z",
+      "month": 1,
+      "quarter": 2,
+      "release": null,
+      "prAuthors": 0,
+      "sampleSize": 0
+    },
+    "aimeos": {
+      "stars": 8716,
+      "forks": 1107,
+      "avatar": "https://avatars.githubusercontent.com/u/8647429?s=96&u=c943905c3166c95d4c051bc7847a05fbaa5012ed&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "883e939684f099f646484ce5c79053aac7519e11",
+      "lastCommit": "2026-12-15T15:04:13Z",
+      "month": 5,
+      "quarter": 15,
+      "release": null,
+      "prAuthors": 1,
+      "sampleSize": 45
+    },
+    "avored": {
+      "stars": 1538,
+      "forks": 540,
+      "avatar": "https://avatars.githubusercontent.com/u/5361888?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "9e58310553e15273a433c80f96ee1264978593f8",
+      "lastCommit": "2023-09-21T20:32:54Z",
+      "month": 0,
+      "quarter": 0,
+      "release": {
+        "tagName": "3.34",
+        "url": "https://github.com/avored/laravel-ecommerce/releases/tag/3.34",
+        "publishedAt": "2021-02-06T22:02:38Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "opencart": {
+      "stars": 8250,
+      "forks": 5071,
+      "avatar": "https://avatars.githubusercontent.com/u/214225?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "68eab1933d3181f0155940821e866f594babc8f2",
+      "lastCommit": "2026-12-06T12:41:03Z",
+      "month": 66,
+      "quarter": 309,
+      "release": {
+        "tagName": "4.1.0.4",
+        "url": "https://github.com/opencart/opencart/releases/tag/4.1.0.4",
+        "publishedAt": "2026-08-11T10:55:40Z"
+      },
+      "prAuthors": 20,
+      "sampleSize": 100
+    },
+    "phoenix": {
+      "stars": 41,
+      "forks": 29,
+      "avatar": "https://avatars.githubusercontent.com/u/59529737?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "1c2161d0f1f605724efa058ecffe66f6f4bf0e55",
+      "lastCommit": "2026-09-13T10:34:29Z",
+      "month": 0,
+      "quarter": 0,
+      "release": {
+        "tagName": "v1.1.0.8",
+        "url": "https://github.com/CE-PhoenixCart/PhoenixCart/releases/tag/v1.1.0.8",
+        "publishedAt": "2026-09-13T10:39:42Z"
+      },
+      "prAuthors": 1,
+      "sampleSize": 68
+    },
+    "thelia": {
+      "stars": 884,
+      "forks": 319,
+      "avatar": "https://avatars.githubusercontent.com/u/2196919?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "7a09e0bf784893765ec42efff523c42e366cfd7c",
+      "lastCommit": "2026-12-18T11:18:59Z",
+      "month": 815,
+      "quarter": 2196,
+      "release": {
+        "tagName": "3.4.5",
+        "url": "https://github.com/thelia/thelia/releases/tag/3.4.5",
+        "publishedAt": "2026-12-18T14:06:40Z"
+      },
+      "prAuthors": 10,
+      "sampleSize": 100
+    },
+    "vvveb": {
+      "stars": 1336,
+      "forks": 240,
+      "avatar": "https://avatars.githubusercontent.com/u/302738?s=96&u=512da2f49e7c5bab3a0c75cdf3012e48978af0eb&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "5d333228e0ef25db86a23f4130b00fbea6c7a716",
+      "lastCommit": "2026-10-29T00:54:32Z",
+      "month": 0,
+      "quarter": 25,
+      "release": {
+        "tagName": "1.0.9.0",
+        "url": "https://github.com/givanz/Vvveb/releases/tag/1.0.9.0",
+        "publishedAt": "2026-10-29T02:31:06Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 0
+    },
+    "yupe": {
+      "stars": 591,
+      "forks": 259,
+      "avatar": "https://avatars.githubusercontent.com/u/668145?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "ba08d17f4455446e820ffeca408728e8d568b29b",
+      "lastCommit": "2025-02-27T11:11:26Z",
+      "month": 0,
+      "quarter": 0,
+      "release": {
+        "tagName": "v1.4",
+        "url": "https://github.com/yupe/yupe/releases/tag/v1.4",
+        "publishedAt": "2021-09-02T06:41:04Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "oscar": {
+      "stars": 6638,
+      "forks": 2330,
+      "avatar": "https://avatars.githubusercontent.com/u/9057806?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "4890ee2a01465c6a4cf0b69302081606b1ee9eac",
+      "lastCommit": "2026-12-10T09:43:06Z",
+      "month": 5,
+      "quarter": 20,
+      "release": {
+        "tagName": "4.2.1",
+        "url": "https://github.com/django-oscar/django-oscar/releases/tag/4.2.1",
+        "publishedAt": "2026-09-29T12:07:14Z"
+      },
+      "prAuthors": 12,
+      "sampleSize": 100
+    },
+    "shuup": {
+      "stars": 2409,
+      "forks": 1151,
+      "avatar": "https://avatars.githubusercontent.com/u/12714852?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "25f78cfe370109b9885b903e503faac295c7b7f2",
+      "lastCommit": "2021-08-18T22:32:03Z",
+      "month": 0,
+      "quarter": 0,
+      "release": {
+        "tagName": "v3.1.0",
+        "url": "https://github.com/shuup/shuup/releases/tag/v3.1.0",
+        "publishedAt": "2021-08-17T13:29:05Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "solidus": {
+      "stars": 5352,
+      "forks": 1410,
+      "avatar": "https://avatars.githubusercontent.com/u/11045486?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "20ddfd0436488e0d94cc055a8adaf3df04d2ec75",
+      "lastCommit": "2026-12-16T17:23:35Z",
+      "month": 117,
+      "quarter": 362,
+      "release": {
+        "tagName": "v4.8.3",
+        "url": "https://github.com/solidusio/solidus/releases/tag/v4.8.3",
+        "publishedAt": "2026-12-15T23:32:07Z"
+      },
+      "prAuthors": 14,
+      "sampleSize": 100
+    },
+    "lunar": {
+      "stars": 3792,
+      "forks": 515,
+      "avatar": "https://avatars.githubusercontent.com/u/112434999?s=96&v=4",
+      "archived": false,
+      "branch": "1.x",
+      "revision": "a5d58a77727b7558fbf9163fbcfe25605319fa96",
+      "lastCommit": "2026-11-23T13:20:05Z",
+      "month": 1,
+      "quarter": 15,
+      "release": {
+        "tagName": "1.5.0",
+        "url": "https://github.com/lunarphp/lunar/releases/tag/1.5.0",
+        "publishedAt": "2026-08-26T14:50:23Z"
+      },
+      "prAuthors": 8,
+      "sampleSize": 100
+    },
+    "shopware-frontends": {
+      "stars": 231,
+      "forks": 87,
+      "avatar": "https://avatars.githubusercontent.com/u/612628?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "d97bf4cc6fd6ba2a0d91e5d034472a916cb7a893",
+      "lastCommit": "2026-12-16T09:48:25Z",
+      "month": 40,
+      "quarter": 137,
+      "release": {
+        "tagName": "@shopware/nuxt-module@1.7.0",
+        "url": "https://github.com/shopware/frontends/releases/tag/%40shopware/nuxt-module%401.7.0",
+        "publishedAt": "2026-12-10T14:37:02Z"
+      },
+      "prAuthors": 11,
+      "sampleSize": 100
+    },
+    "storefront-ui": {
+      "stars": 2825,
+      "forks": 502,
+      "avatar": "https://avatars.githubusercontent.com/u/37238315?s=96&v=4",
+      "archived": false,
+      "branch": "v2-develop",
+      "revision": "2e293b752be5c18b441aa6817d8ee47598a92b7f",
+      "lastCommit": "2026-12-17T09:46:22Z",
+      "month": 6,
+      "quarter": 7,
+      "release": {
+        "tagName": "@storefront-ui/nuxt@3.3.3",
+        "url": "https://github.com/vuestorefront/storefront-ui/releases/tag/%40storefront-ui/nuxt%403.3.3",
+        "publishedAt": "2026-09-01T22:18:51Z"
+      },
+      "prAuthors": 3,
+      "sampleSize": 100
+    },
+    "openmage": {
+      "stars": 939,
+      "forks": 470,
+      "avatar": "https://avatars.githubusercontent.com/u/57708?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "774892f28f69dbe2f363788cfd69c9e858ccaad5",
+      "lastCommit": "2026-12-16T20:42:12Z",
+      "month": 173,
+      "quarter": 359,
+      "release": {
+        "tagName": "v20.19.6",
+        "url": "https://github.com/OpenMage/magento-lts/releases/tag/v20.19.6",
+        "publishedAt": "2026-12-15T18:28:18Z"
+      },
+      "prAuthors": 17,
+      "sampleSize": 100
+    },
+    "mercur": {
+      "stars": 1952,
+      "forks": 518,
+      "avatar": "https://avatars.githubusercontent.com/u/167892246?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "f737a78abfe8b60350de8f871aa0bf84237eb521",
+      "lastCommit": "2026-12-18T12:56:00Z",
+      "month": 95,
+      "quarter": 277,
+      "release": {
+        "tagName": "v2.5.0",
+        "url": "https://github.com/mercurjs/mercur/releases/tag/v2.5.0",
+        "publishedAt": "2026-12-09T15:03:16Z"
+      },
+      "prAuthors": 10,
+      "sampleSize": 100
+    },
+    "unchained": {
+      "stars": 205,
+      "forks": 26,
+      "avatar": "https://avatars.githubusercontent.com/u/35991941?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "81b488cb26d4daf3dab6a6d410ee38ab77f6475b",
+      "lastCommit": "2026-12-17T19:04:29Z",
+      "month": 306,
+      "quarter": 664,
+      "release": {
+        "tagName": "v4.9.5",
+        "url": "https://github.com/unchainedshop/unchained/releases/tag/v4.9.5",
+        "publishedAt": "2026-11-30T15:42:02Z"
+      },
+      "prAuthors": 3,
+      "sampleSize": 100
+    },
+    "enterprise": {
+      "stars": 709,
+      "forks": 144,
+      "avatar": "https://avatars.githubusercontent.com/u/10012838?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "fda12d6858764d28fd9618b3ec71659d03da3427",
+      "lastCommit": "2026-05-18T07:30:46Z",
+      "month": 0,
+      "quarter": 0,
+      "release": null,
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "hydrogen": {
+      "stars": 2194,
+      "forks": 474,
+      "avatar": "https://avatars.githubusercontent.com/u/8085?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "16d9e077e763fda864136bcce1347a3b8cfdf78e",
+      "lastCommit": "2026-12-18T12:28:09Z",
+      "month": 96,
+      "quarter": 306,
+      "release": {
+        "tagName": "@shopify/mini-oxygen@4.4.0",
+        "url": "https://github.com/Shopify/hydrogen/releases/tag/%40shopify/mini-oxygen%404.4.0",
+        "publishedAt": "2026-12-01T14:18:38Z"
+      },
+      "prAuthors": 6,
+      "sampleSize": 100
+    },
+    "smartstore": {
+      "stars": 1746,
+      "forks": 604,
+      "avatar": "https://avatars.githubusercontent.com/u/4119260?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "19997477b046300a5b2698e75272045d582b978c",
+      "lastCommit": "2026-12-18T11:22:36Z",
+      "month": 113,
+      "quarter": 670,
+      "release": {
+        "tagName": "7.0.0",
+        "url": "https://github.com/smartstore/Smartstore/releases/tag/7.0.0",
+        "publishedAt": "2026-12-04T14:01:16Z"
+      },
+      "prAuthors": 3,
+      "sampleSize": 60
+    },
+    "yns": {
+      "stars": 5562,
+      "forks": 678,
+      "avatar": "https://avatars.githubusercontent.com/u/159799280?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "4422890d2024c2ce2cf5b8da656d8f2e40410a23",
+      "lastCommit": "2026-12-17T10:35:29Z",
+      "month": 119,
+      "quarter": 316,
+      "release": {
+        "tagName": "v1.0.0",
+        "url": "https://github.com/yournextstore/yournextstore/releases/tag/v1.0.0",
+        "publishedAt": "2026-01-26T13:24:31Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 82
+    },
+    "spree-storefront": {
+      "stars": 80,
+      "forks": 85,
+      "avatar": "https://avatars.githubusercontent.com/u/56702?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "4797f18fcb24df51e71abac7fc38ca9ef12c3676",
+      "lastCommit": "2026-12-18T09:23:11Z",
+      "month": 55,
+      "quarter": 98,
+      "release": null,
+      "prAuthors": 7,
+      "sampleSize": 100
+    },
+    "bagisto-next": {
+      "stars": 6556,
+      "forks": 123,
+      "avatar": "https://avatars.githubusercontent.com/u/43133047?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "6cd5acdf7ae15a160f7b32bdb12e1d9044cf160c",
+      "lastCommit": "2026-09-14T05:38:01Z",
+      "month": 0,
+      "quarter": 0,
+      "release": {
+        "tagName": "v3.1.0",
+        "url": "https://github.com/bagisto/nextjs-commerce/releases/tag/v3.1.0",
+        "publishedAt": "2026-03-20T11:54:04Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 15
+    },
+    "ofbiz": {
+      "stars": 1186,
+      "forks": 780,
+      "avatar": "https://avatars.githubusercontent.com/u/47359?s=96&v=4",
+      "archived": false,
+      "branch": "trunk",
+      "revision": "7e99f12a67dc4a8690c86598b2df29e38f800673",
+      "lastCommit": "2026-12-18T13:53:46Z",
+      "month": 152,
+      "quarter": 571,
+      "release": null,
+      "prAuthors": 5,
+      "sampleSize": 100
+    },
+    "ofn": {
+      "stars": 1312,
+      "forks": 814,
+      "avatar": "https://avatars.githubusercontent.com/u/2578987?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "4cbc33041a35f54d25e1e3b6b8f70dbed46d6bbd",
+      "lastCommit": "2026-12-18T09:43:36Z",
+      "month": 233,
+      "quarter": 758,
+      "release": {
+        "tagName": "v7.0.4",
+        "url": "https://github.com/openfoodfoundation/openfoodnetwork/releases/tag/v7.0.4",
+        "publishedAt": "2026-12-14T21:43:00Z"
+      },
+      "prAuthors": 15,
+      "sampleSize": 100
+    },
+    "webshop": {
+      "stars": 222,
+      "forks": 293,
+      "avatar": "https://avatars.githubusercontent.com/u/836974?s=96&v=4",
+      "archived": false,
+      "branch": "develop",
+      "revision": "ad0830498495ebdc0d7707bd44cc02c41009e3d3",
+      "lastCommit": "2026-12-16T07:24:10Z",
+      "month": 6,
+      "quarter": 6,
+      "release": null,
+      "prAuthors": 5,
+      "sampleSize": 100
+    },
+    "vanilo": {
+      "stars": 879,
+      "forks": 92,
+      "avatar": "https://avatars.githubusercontent.com/u/33227344?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "157489dbc10276f2ec7c65c101c52c04cc10d1a2",
+      "lastCommit": "2026-12-17T15:04:47Z",
+      "month": 17,
+      "quarter": 69,
+      "release": {
+        "tagName": "6.1.0",
+        "url": "https://github.com/vanilophp/framework/releases/tag/6.1.0",
+        "publishedAt": "2026-11-06T15:20:28Z"
+      },
+      "prAuthors": 1,
+      "sampleSize": 48
+    },
+    "shopnex": {
+      "stars": 425,
+      "forks": 74,
+      "avatar": "https://avatars.githubusercontent.com/u/188243336?s=96&v=4",
+      "archived": false,
+      "branch": "main",
+      "revision": "766a04a853722589e91ba0a40d40e843b428c1d4",
+      "lastCommit": "2026-12-18T06:18:03Z",
+      "month": 152,
+      "quarter": 637,
+      "release": {
+        "tagName": "v0.19.0",
+        "url": "https://github.com/shopnex-ai/shopnex/releases/tag/v0.19.0",
+        "publishedAt": "2026-12-15T08:51:57Z"
+      },
+      "prAuthors": 2,
+      "sampleSize": 100
+    },
+    "spurt": {
+      "stars": 288,
+      "forks": 118,
+      "avatar": "https://avatars.githubusercontent.com/u/149233588?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "76a5e353e40d6049e6fff84169e143a7ea4d7fc0",
+      "lastCommit": "2026-12-18T13:05:05Z",
+      "month": 15,
+      "quarter": 63,
+      "release": {
+        "tagName": "v6.0.2",
+        "url": "https://github.com/spurtcommerce/spurtcommerce/releases/tag/v6.0.2",
+        "publishedAt": "2026-12-14T13:58:16Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 0
+    },
+    "simpl": {
+      "stars": 4405,
+      "forks": 1664,
+      "avatar": "https://avatars.githubusercontent.com/u/19270027?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "3472ba02a6f2d9b6bdca7f7fb84957176aa799dc",
+      "lastCommit": "2026-06-08T18:31:33Z",
+      "month": 0,
+      "quarter": 0,
+      "release": null,
+      "prAuthors": 0,
+      "sampleSize": 100
+    },
+    "scart": {
+      "stars": 738,
+      "forks": 0,
+      "avatar": "https://avatars.githubusercontent.com/u/360458172?s=96&v=4",
+      "archived": false,
+      "branch": "master",
+      "revision": "3799c7a9222096c94fe625db87c0a43079fc71ef",
+      "lastCommit": "2026-12-02T14:33:26Z",
+      "month": 24,
+      "quarter": 61,
+      "release": {
+        "tagName": "3.14.0",
+        "url": "https://github.com/gp247-official/s-cart/releases/tag/3.14.0",
+        "publishedAt": "2026-12-02T14:37:41Z"
+      },
+      "prAuthors": 0,
+      "sampleSize": 2
+    }
+  }
+}

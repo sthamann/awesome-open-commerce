@@ -1,0 +1,15 @@
+{
+  "name": "awesome-open-commerce",
+  "description": "GitHub-native commerce scorecards and directory",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node scripts/readme.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run build && npm test && git diff --exit-code -- README.md assets",
+    "refresh": "node scripts/sync.mjs && npm run build"
+  }
+}

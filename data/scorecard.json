@@ -1,0 +1,2248 @@
+{
+  "reviewed": "2026-12-18",
+  "platforms": [
+    "shopware",
+    "woo",
+    "magento",
+    "presta",
+    "bagisto",
+    "oro",
+    "medusa",
+    "saleor",
+    "vendure",
+    "sylius",
+    "spree"
+  ],
+  "sections": [
+    {
+      "id": "agents",
+      "name": "Agentic commerce",
+      "rows": [
+        {
+          "name": "Merchant MCP server",
+          "description": "Tools for store operators, beyond documentation",
+          "cells": {
+            "shopware": {
+              "status": "preview",
+              "note": "The Admin API MCP endpoint is experimental in Shopware 6.7. It exposes permission-scoped tools.",
+              "source": "https://developer.shopware.com/docs/products/tools/mcp-server/"
+            },
+            "woo": {
+              "status": "core",
+              "note": "WooCommerce 11.4 exposes products, orders, coupons and other admin operations through the WordPress Abilities API.",
+              "source": "https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "Connect an assistant to the PrestaShop MCP Server module in the back office.",
+              "source": "https://help-center.prestashop.com/hc/en-us/articles/31179251916178-How-to-connect-an-AI-application-to-PrestaShop-MCP-Server"
+            },
+            "oro": {
+              "status": "commercial",
+              "note": "The back-office MCP bundle is documented for Enterprise 6.1.8 and later.",
+              "source": "https://doc.oroinc.com/6.1/bundles/commerce/CommerceMcpBundle/"
+            },
+            "medusa": {
+              "status": "commercial",
+              "note": "The hosted Medusa Cloud connector reads store data. It does not write orders or product changes.",
+              "source": "https://github.com/medusajs/medusa-mcp-plugin"
+            },
+            "saleor": {
+              "status": "extension",
+              "note": "Saleor publishes a separate, read-only MCP service for products, customers and orders.",
+              "source": "https://github.com/saleor/saleor-mcp"
+            },
+            "vendure": {
+              "status": "extension",
+              "note": "Install the first-party MCP plugin. Its admin endpoint can manage products, orders and stock.",
+              "source": "https://docs.vendure.io/current/framework/mcp-server/quick-start"
+            },
+            "sylius": {
+              "status": "extension",
+              "note": "The Sylius plugin exposes administrative tools using OAuth with PKCE.",
+              "source": "https://github.com/Sylius/AdminMcpServerPlugin"
+            },
+            "spree": {
+              "status": "core",
+              "note": "The Spree backend includes a permission-scoped server for store management.",
+              "source": "https://spreecommerce.org/docs/developer/mcp/overview"
+            }
+          }
+        },
+        {
+          "name": "Storefront MCP",
+          "description": "Product discovery or cart tools for shoppers",
+          "cells": {
+            "shopware": {
+              "status": "preview",
+              "note": "The experimental Store API MCP endpoint uses storefront channel context and customer authentication.",
+              "source": "https://github.com/shopware/docs/blob/main/products/tools/mcp-server/store-api.md"
+            },
+            "magento": {
+              "status": "extension",
+              "note": "The independent WisWes module offers catalog, cart and checkout tools for its assistant.",
+              "source": "https://github.com/wiswes/magento"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "Fondouk describes an independent storefront module. The listing is a provider claim.",
+              "source": "https://forum.prestashop.com/topic/1109300-module-fondouk-%E2%80%94-make-your-store-visible-and-queryable-by-ai-agents-ucp-mcp-%E2%80%94-open-source-pro-version/"
+            },
+            "bagisto": {
+              "status": "extension",
+              "note": "The community Laravel package exposes search, cart and order tools.",
+              "source": "https://github.com/HeyGeeks/bagisto-mcp"
+            },
+            "oro": {
+              "status": "preview",
+              "note": "The Enterprise storefront bundle appears in development documentation. Stable availability was not verified.",
+              "source": "https://doc.oroinc.com/master/bundles/commerce/FrontendCommerceMcpBundle/"
+            },
+            "vendure": {
+              "status": "extension",
+              "note": "The optional shop endpoint supports anonymous and authenticated shoppers, carts and orders.",
+              "source": "https://docs.vendure.io/current/framework/mcp-server/quick-start"
+            },
+            "sylius": {
+              "status": "extension",
+              "note": "The storefront plugin handles product queries and sends shoppers to a checkout URL.",
+              "source": "https://github.com/Sylius/McpServerPlugin"
+            }
+          }
+        },
+        {
+          "name": "Coding agent guidance",
+          "description": "Project-owned instructions for coding agents",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "The core repository includes reusable agent skills.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/.agents/skills"
+            },
+            "woo": {
+              "status": "core",
+              "note": "The repository contains guidance for coding agents.",
+              "source": "https://github.com/woocommerce/woocommerce/blob/b7a6a362903721549743da53edfd2912c8ba8d43/AGENTS.md"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Contributor instructions live in the source tree.",
+              "source": "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/AGENTS.md"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "The repository includes specific contributor guidance for agents.",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/AGENTS.md"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "The monorepo publishes contributor instructions for AI tools.",
+              "source": "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/AGENTS.md"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Coding conventions and development checks are supplied to agents.",
+              "source": "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/AGENTS.md"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Contributor guidelines are supplied in the project.",
+              "source": "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/AGENTS.md"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "The framework publishes coding agent instructions.",
+              "source": "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/AGENTS.md"
+            },
+            "spree": {
+              "status": "core",
+              "note": "The core repository distributes coding skills.",
+              "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/.agents/skills"
+            }
+          }
+        },
+        {
+          "name": "Product feeds",
+          "description": "Publish product data for shopping or AI channels",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Product export supports sales-channel feeds. The separate Agentic Commerce extension adds AI catalog feeds.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/ProductExport"
+            },
+            "woo": {
+              "status": "core",
+              "note": "The product feed implementation includes a UCP product mapper. Setup and channel eligibility still apply.",
+              "source": "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/src/Internal/ProductFeed"
+            },
+            "magento": {
+              "status": "extension",
+              "note": "This connector sends a nightly catalog update to the WisWes index.",
+              "source": "https://github.com/wiswes/magento"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "PrestaShop Marketing with Google connects a shop to Merchant Center.",
+              "source": "https://help-center.prestashop.com/hc/en-us/articles/28399806197138--PrestaShop-Marketing-with-Google"
+            },
+            "bagisto": {
+              "status": "extension",
+              "note": "A separate Google Shopping Feed extension exports the product catalog.",
+              "source": "https://bagisto.com/en/extensions/laravel-ecommerce-google-shopping-feed/"
+            },
+            "medusa": {
+              "status": "preview",
+              "note": "The ACP example includes product feed code that a developer must integrate.",
+              "source": "https://medusajs.com/kb/agentic-commerce/backend-for-ai-shopping-agents"
+            },
+            "saleor": {
+              "status": "extension",
+              "note": "The Google Merchant Center app generates channel-specific product feeds.",
+              "source": "https://docs.saleor.io/developer/app-store/apps/google-merchant-center"
+            }
+          }
+        },
+        {
+          "name": "UCP",
+          "description": "Universal Commerce Protocol endpoints",
+          "cells": {
+            "shopware": {
+              "status": "extension",
+              "note": "Shopware’s Agentic Commerce extension provides catalog, cart, checkout and order flows.",
+              "source": "https://github.com/shopware/agentic-commerce"
+            },
+            "woo": {
+              "status": "core",
+              "note": "UCP routes ship in WooCommerce. Activation, service onboarding and compatible payments are separate requirements.",
+              "source": "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/src/StoreApi/Routes/V1/Ucp"
+            },
+            "magento": {
+              "status": "extension",
+              "note": "An independent Magento module implements a UCP profile, carts, checkout and order lookup.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-magento"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "Fondouk advertises UCP discovery. This does not establish checkout coverage.",
+              "source": "https://forum.prestashop.com/topic/1109300-module-fondouk-%E2%80%94-make-your-store-visible-and-queryable-by-ai-agents-ucp-mcp-%E2%80%94-open-source-pro-version/"
+            },
+            "medusa": {
+              "status": "extension",
+              "note": "A third-party plugin lists UCP and ACP endpoints. No certification is implied.",
+              "source": "https://medusajs.com/integrations/%40financedistrictmedusa-plugin-agentic-commerce"
+            },
+            "saleor": {
+              "status": "extension",
+              "note": "Nimara provides a storefront integration for Saleor. This is separate from the Saleor backend.",
+              "source": "https://github.com/mirumee/nimara-ecommerce/blob/main/apps/docs/versioned_docs/version-1.15.0/ucp-integration.md"
+            }
+          }
+        },
+        {
+          "name": "ACP",
+          "description": "Agentic Commerce Protocol, including partial work",
+          "cells": {
+            "magento": {
+              "status": "extension",
+              "note": "The third-party adapter describes ACP checkout session routes.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-magento"
+            },
+            "medusa": {
+              "status": "extension",
+              "note": "The Finance District plugin implements checkout sessions. It is an independent integration.",
+              "source": "https://medusajs.com/integrations/%40financedistrictmedusa-plugin-agentic-commerce"
+            },
+            "saleor": {
+              "status": "preview",
+              "note": "The beta documents a compatible product feed. Checkout and payment are outside that announcement.",
+              "source": "https://saleor.io/blog/instant-checkout"
+            },
+            "shopware": {
+              "status": "preview",
+              "source": "https://github.com/sthamann/ACP-shopware",
+              "note": "Independent reference implementation by the maintainer of this directory. Check protocol version before use."
+            }
+          }
+        },
+        {
+          "name": "WebMCP",
+          "description": "Tools exposed by the page to browser agents",
+          "cells": {
+            "shopware": {
+              "status": "preview",
+              "note": "The experimental plugin covers discovery and cart changes, excluding payment.",
+              "source": "https://github.com/agentic-commerce-lab/webmcp-plugin"
+            },
+            "woo": {
+              "status": "extension",
+              "note": "This independent WordPress plugin includes WooCommerce tools.",
+              "source": "https://github.com/kulkarnitech/WP-WebMCP"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "The bundled storefront declares browser tools. The browser also needs to implement WebMCP.",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Shop/src/Resources/views/components/layouts/webmcp.blade.php"
+            }
+          }
+        },
+        {
+          "name": "MCP Apps",
+          "description": "Embedded shopping UI inside an MCP host",
+          "cells": {
+            "shopware": {
+              "status": "preview",
+              "note": "The lab demonstrates an interactive product grid and checkout in a compatible host.",
+              "source": "https://github.com/agentic-commerce-lab/swag-mcp-app"
+            }
+          }
+        },
+        {
+          "name": "Agent checkout",
+          "description": "An agent can initiate checkout, not just search",
+          "cells": {
+            "shopware": {
+              "status": "extension",
+              "note": "The UCP extension handles checkout. Settlement depends on the configured provider.",
+              "source": "https://github.com/shopware/agentic-commerce"
+            },
+            "woo": {
+              "status": "core",
+              "note": "An enabled shop can accept compatible UCP requests after partner onboarding and payment setup.",
+              "source": "https://woocommerce.com/document/woocommerce-ai/agentic-commerce/"
+            },
+            "magento": {
+              "status": "extension",
+              "note": "The integration documents checkout endpoints. Payment support depends on the merchant setup.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-magento"
+            },
+            "medusa": {
+              "status": "extension",
+              "note": "The plugin provides checkout endpoints, subject to merchant configuration.",
+              "source": "https://medusajs.com/integrations/%40financedistrictmedusa-plugin-agentic-commerce"
+            },
+            "vendure": {
+              "status": "extension",
+              "note": "The shop toolset covers a cart and placing orders.",
+              "source": "https://docs.vendure.io/current/framework/mcp-server/quick-start"
+            },
+            "sylius": {
+              "status": "extension",
+              "note": "The plugin starts checkout and returns a URL for the shopper to finish.",
+              "source": "https://github.com/Sylius/McpServerPlugin"
+            }
+          }
+        },
+        {
+          "name": "Shopping assistant",
+          "description": "Customer-facing chat on the store",
+          "cells": {
+            "shopware": {
+              "status": "extension",
+              "source": "https://store.shopware.com/en/staw302160302814m/ai-chat-advisor-for-shopware.html",
+              "note": "Product adviser from the Shopware Store."
+            },
+            "woo": {
+              "status": "extension",
+              "source": "https://woocommerce.com/document/ai-shopping-assistant/",
+              "note": "The separate shopping assistant integrates with WooCommerce."
+            },
+            "magento": {
+              "status": "extension",
+              "source": "https://commercemarketplace.adobe.com/webkul-magento2-ai-chatbot.html",
+              "note": "Webkul lists an AI chatbot for Magento."
+            },
+            "presta": {
+              "status": "extension",
+              "source": "https://addons.prestashop.com/de/front-office-features-prestashop-module/96898-ai-chatbot-virtual-shopping-assistant.html",
+              "note": "A marketplace module provides a virtual shopping assistant."
+            },
+            "bagisto": {
+              "status": "extension",
+              "source": "https://bagisto.com/en/extensions/laravel-chatbot-using-openai-ChatGPT-llm/",
+              "note": "The Bagisto chatbot extension searches products and manages a cart."
+            },
+            "oro": {
+              "status": "commercial",
+              "source": "https://doc.oroinc.com/user/back-office/system/websites/web-configuration/general-sys-config/integrations/website-ai-agent/",
+              "note": "The AI Smart Agent is part of the Enterprise offering."
+            },
+            "medusa": {
+              "status": "preview",
+              "source": "https://medusajs.com/kb/agentic-commerce/build-ai-shopping-assistant",
+              "note": "Medusa provides an implementation guide."
+            },
+            "sylius": {
+              "status": "extension",
+              "source": "https://github.com/emporiqa/sylius",
+              "note": "The Emporiqa integration provides an embedded shopping assistant."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "name": "Commerce features",
+      "rows": [
+        {
+          "name": "Product variants",
+          "description": "Options and sellable product combinations",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Configurator options",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductConfiguratorSetting"
+            },
+            "woo": {
+              "status": "core",
+              "note": "Variable products",
+              "source": "https://github.com/woocommerce/woocommerce/blob/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/includes/class-wc-product-variable.php"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Configurable products",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/ConfigurableProduct"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Product combinations",
+              "source": "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Combination.php"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Configurable products",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Type/Configurable.php"
+            },
+            "oro": {
+              "status": "core",
+              "note": "Configurable products and variants",
+              "source": "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ProductBundle/Entity/Product.php"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Variant model",
+              "source": "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/product/src/models/product-variant.ts"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "ProductVariant model",
+              "source": "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/product/models.py"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Product variant entity",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/product-variant"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "Product variant model",
+              "source": "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Product/Model/ProductVariant.php"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Variant model",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/variant.rb"
+            }
+          }
+        },
+        {
+          "name": "Promotions",
+          "description": "Discount logic or coupon rules",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Promotion rules",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Promotion"
+            },
+            "woo": {
+              "status": "core",
+              "note": "Coupon codes",
+              "source": "https://github.com/woocommerce/woocommerce/blob/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/includes/class-wc-coupon.php"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Cart price rules",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/SalesRule"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Cart rules",
+              "source": "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/CartRule.php"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Cart rule package",
+              "source": "https://github.com/bagisto/bagisto/tree/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/CartRule"
+            },
+            "oro": {
+              "status": "core",
+              "note": "Promotion bundle",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PromotionBundle"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Promotion module",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/promotion"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Discount models and rules",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/discount"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Promotion entity",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/promotion"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "Promotion bundle",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/PromotionBundle"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Promotion rules in the admin",
+              "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/user/promotions"
+            }
+          }
+        },
+        {
+          "name": "Multiple channels",
+          "description": "Distinct store or sales contexts in one backend",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Sales channels",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/System/SalesChannel"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Websites, stores and store views",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Store"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Multistore management",
+              "source": "https://github.com/PrestaShop/PrestaShop/tree/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Multistore"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Channel model",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Core/src/Models/Channel.php"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Sales channel module",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/sales-channel"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Channel configuration",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/channel"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Channel entity",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/channel"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "Channel bundle",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/ChannelBundle"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Sales channels",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/channels.mdx"
+            },
+            "oro": {
+              "status": "commercial",
+              "source": "https://doc.oroinc.com/user/back-office/system/websites/manage/",
+              "note": "Multi-website management requires Enterprise."
+            }
+          }
+        },
+        {
+          "name": "Stock tracking",
+          "description": "Manage inventory for sellable products",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Product stock storage",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Stock"
+            },
+            "woo": {
+              "status": "core",
+              "note": "Stock functions",
+              "source": "https://github.com/woocommerce/woocommerce/blob/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/includes/wc-stock-functions.php"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Catalog inventory contracts",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/CatalogInventory"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Stock classes",
+              "source": "https://github.com/PrestaShop/PrestaShop/tree/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/stock"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Inventory sources",
+              "source": "https://github.com/bagisto/bagisto/tree/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Inventory"
+            },
+            "oro": {
+              "status": "core",
+              "note": "Inventory bundle",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/InventoryBundle"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Inventory module",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/inventory"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Warehouse stocks",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/warehouse"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Stock levels",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/stock-level"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "Inventory component",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Inventory"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Stock items",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/inventory.mdx"
+            }
+          }
+        },
+        {
+          "name": "Multiple stock locations",
+          "description": "Separate sources or warehouses for inventory",
+          "cells": {
+            "bagisto": {
+              "status": "core",
+              "note": "Inventory sources",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Inventory/src/Models/InventorySource.php"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Stock locations",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/stock-location"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Warehouses",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/warehouse"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Stock locations",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/stock-location"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Stock locations",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/inventory.mdx"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Magento Inventory Management supports sources and stocks as separate modules.",
+              "source": "https://github.com/magento/inventory"
+            },
+            "sylius": {
+              "status": "commercial",
+              "note": "Multi-source inventory is part of Sylius Plus.",
+              "source": "https://sylius.com/plus/"
+            },
+            "shopware": {
+              "status": "commercial",
+              "source": "https://docs.shopware.com/en/shopware-6/features/shopware-beyond/multi-inventory/",
+              "note": "Multi-inventory is documented for Beyond."
+            },
+            "woo": {
+              "status": "extension",
+              "source": "https://woocommerce.com/products/multi-location-inventory-management/",
+              "note": "Extendons provides location-specific inventory."
+            },
+            "oro": {
+              "status": "commercial",
+              "source": "https://doc.oroinc.com/user/back-office/products/products/manage/manage-inventory/",
+              "note": "The multi-warehouse feature requires Enterprise."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2b",
+      "name": "B2B capabilities",
+      "rows": [
+        {
+          "name": "Company accounts",
+          "description": "Multiple buyers under a shared business account",
+          "cells": {
+            "shopware": {
+              "status": "commercial",
+              "note": "Employee management is in B2B Components on eligible plans.",
+              "source": "https://www.shopware.com/en/products/b2b-components/"
+            },
+            "woo": {
+              "status": "extension",
+              "note": "Extend B2B adds company profiles, users and roles.",
+              "source": "https://woocommerce.com/products/b2b-ecommerce-for-woocommerce/"
+            },
+            "magento": {
+              "status": "commercial",
+              "note": "Company accounts require Adobe Commerce B2B, a separate commercial edition.",
+              "source": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/introduction"
+            },
+            "bagisto": {
+              "status": "extension",
+              "note": "Bagisto B2B Suite adds company accounts and team access.",
+              "source": "https://docs.bagisto.com/b2b-ecommerce-platform/introduction.html"
+            },
+            "oro": {
+              "status": "core",
+              "note": "The public customer portal models customers and their individual users.",
+              "source": "https://github.com/oroinc/customer-portal/tree/HEAD/src/Oro/Bundle/CustomerBundle"
+            },
+            "medusa": {
+              "status": "preview",
+              "note": "The B2B recipe describes building company structures with modules and custom data.",
+              "source": "https://docs.medusajs.com/resources/recipes/b2b"
+            },
+            "vendure": {
+              "status": "commercial",
+              "note": "Company accounts and scoped memberships are offered in Vendure’s paid plans.",
+              "source": "https://docs.vendure.io/capabilities/company-accounts"
+            },
+            "sylius": {
+              "status": "commercial",
+              "note": "Sylius B2B Suite adds organizations and delegated administration.",
+              "source": "https://sylius.com/blog/exploring-the-new-features-of-sylius-b2b-suite/"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Spree core models companies, contacts and locations.",
+              "source": "https://spreecommerce.org/docs/developer/core-concepts/companies"
+            }
+          }
+        },
+        {
+          "name": "Negotiated quotes",
+          "description": "A buyer can request a quote or negotiate a price",
+          "cells": {
+            "shopware": {
+              "status": "commercial",
+              "note": "Quote management is part of B2B Components.",
+              "source": "https://www.shopware.com/en/products/b2b-components/"
+            },
+            "woo": {
+              "status": "extension",
+              "note": "Extend B2B adds a request and negotiation workflow.",
+              "source": "https://woocommerce.com/products/b2b-ecommerce-for-woocommerce/"
+            },
+            "magento": {
+              "status": "commercial",
+              "note": "Negotiable quotes belong to Adobe Commerce B2B.",
+              "source": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/introduction"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "PrestaShop describes third-party modules for quote requests.",
+              "source": "https://prestashop.com/blog/resources/b2b-guide-prestashop/"
+            },
+            "bagisto": {
+              "status": "extension",
+              "note": "The B2B Suite adds a request for quote workflow.",
+              "source": "https://docs.bagisto.com/b2b-ecommerce-platform/request-for-quote"
+            },
+            "oro": {
+              "status": "core",
+              "note": "The public bundle implements requests for proposals alongside the quote model.",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/RFPBundle"
+            },
+            "medusa": {
+              "status": "preview",
+              "note": "An implementation guide supplies custom models and workflows.",
+              "source": "https://docs.medusajs.com/resources/examples/guides/quote-management"
+            },
+            "saleor": {
+              "status": "preview",
+              "note": "Saleor describes designing a quote workflow. A packaged feature has not been verified.",
+              "source": "https://saleor.io/solutions/b2b-commerce"
+            },
+            "vendure": {
+              "status": "commercial",
+              "note": "The commercial B2B offering supports quote requests.",
+              "source": "https://docs.vendure.io/capabilities/company-accounts"
+            },
+            "sylius": {
+              "status": "commercial",
+              "note": "RFQ is a module of Sylius Plus.",
+              "source": "https://sylius.com/blog/news/requests-for-quotation-rfq/"
+            }
+          }
+        },
+        {
+          "name": "Order approvals",
+          "description": "Route purchases to an authorized reviewer",
+          "cells": {
+            "shopware": {
+              "status": "commercial",
+              "note": "Order approval rules are available in B2B Components.",
+              "source": "https://www.shopware.com/en/products/b2b-components/"
+            },
+            "magento": {
+              "status": "commercial",
+              "note": "Company purchase orders and approvals require Adobe Commerce B2B.",
+              "source": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/introduction"
+            },
+            "saleor": {
+              "status": "preview",
+              "note": "The solution page describes building review and approval flows.",
+              "source": "https://saleor.io/solutions/b2b-commerce"
+            },
+            "vendure": {
+              "status": "commercial",
+              "note": "Paid B2B plans support approval rules for company orders.",
+              "source": "https://docs.vendure.io/capabilities/company-accounts"
+            },
+            "sylius": {
+              "status": "commercial",
+              "note": "B2B Suite 4.0 adds order approval rules.",
+              "source": "https://sylius.com/blog/exploring-the-new-features-of-sylius-b2b-suite/"
+            },
+            "spree": {
+              "status": "commercial",
+              "note": "The Enterprise edition adds role-based approval chains.",
+              "source": "https://github.com/spree/spree"
+            }
+          }
+        },
+        {
+          "name": "Buyer-specific pricing",
+          "description": "Customer, group or contract prices",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Advanced product prices can be associated with rules.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductPrice"
+            },
+            "woo": {
+              "status": "extension",
+              "note": "The extension adds personalized price lists.",
+              "source": "https://woocommerce.com/products/b2b-ecommerce-for-woocommerce/"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Tier pricing includes customer group scope.",
+              "source": "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Catalog/Model/Product/Attribute/Backend/Tierprice.php"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Specific prices can target customers or customer groups.",
+              "source": "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/SpecificPrice.php"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Product prices can target a customer group.",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Models/ProductCustomerGroupPrice.php"
+            },
+            "oro": {
+              "status": "core",
+              "note": "The pricing bundle provides price lists and customer pricing.",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PricingBundle"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Price lists can target a customer group.",
+              "source": "https://docs.medusajs.com/resources/recipes/b2b"
+            },
+            "saleor": {
+              "status": "preview",
+              "note": "The solution guide describes custom pricing. Exact implementation depends on the project.",
+              "source": "https://saleor.io/solutions/b2b-commerce"
+            },
+            "vendure": {
+              "status": "commercial",
+              "note": "Contract pricing is listed under the paid B2B offering.",
+              "source": "https://github.com/vendurehq/vendure"
+            },
+            "sylius": {
+              "status": "commercial",
+              "note": "B2B Suite offers price lists per organization.",
+              "source": "https://sylius.com/blog/exploring-the-new-features-of-sylius-b2b-suite/"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Price lists include group and quantity rules.",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/pricing.mdx"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "name": "Scalability",
+      "rows": [
+        {
+          "name": "Background jobs",
+          "description": "Queue work outside the request path",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Symfony message queue",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/MessageQueue"
+            },
+            "woo": {
+              "status": "core",
+              "note": "WooCommerce queue integration",
+              "source": "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/includes/queue"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Message queue module",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/MessageQueue"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Laravel queue connections",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/config/queue.php"
+            },
+            "oro": {
+              "status": "core",
+              "note": "Asynchronous price processing",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PricingBundle/Async"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Redis-backed workflow engine",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/workflow-engine-redis"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Celery configuration",
+              "source": "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/celeryconf.py"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Job queue package",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/job-queue"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "Messenger routing, asynchronous transport requires configuration",
+              "source": "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/CoreBundle/Resources/config/app/messenger.yaml"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Rails background jobs",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/deployment/background_jobs.mdx"
+            }
+          }
+        },
+        {
+          "name": "Cache layer",
+          "description": "Application or page caching support",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "HTTP and application cache",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Adapter/Cache"
+            },
+            "woo": {
+              "status": "core",
+              "note": "Object cache abstraction",
+              "source": "https://github.com/woocommerce/woocommerce/blob/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/src/Caching/ObjectCache.php"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Full-page caching",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/PageCache"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Configured cache adapters",
+              "source": "https://github.com/PrestaShop/PrestaShop/tree/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/cache"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Laravel cache configuration",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/config/cache.php"
+            },
+            "oro": {
+              "status": "core",
+              "note": "Pricing cache",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PricingBundle/Cache"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Redis cache module",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/cache-redis"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Cache helpers",
+              "source": "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/core/utils/cache.py"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Configurable cache",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/cache"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Rails caching guidance",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/deployment/caching.mdx"
+            }
+          }
+        },
+        {
+          "name": "External search index",
+          "description": "A separate search engine or indexing adapter",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Elasticsearch integration, additional infrastructure required",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Elasticsearch"
+            },
+            "magento": {
+              "status": "core",
+              "note": "OpenSearch integration",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/OpenSearch"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Elasticsearch configuration",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/config/elasticsearch.php"
+            },
+            "medusa": {
+              "status": "extension",
+              "source": "https://medusajs.com/blog/meilisearch-integration",
+              "note": "Meilisearch integration. Check version compatibility."
+            },
+            "vendure": {
+              "status": "extension",
+              "source": "https://docs.vendure.io/current/community-plugins/elasticsearch-plugin",
+              "note": "Elasticsearch community plugin."
+            },
+            "sylius": {
+              "status": "extension",
+              "source": "https://addons.sylius.com/en_US/products/bitbag-elasticsearch-plugin",
+              "note": "BitBag Elasticsearch plugin."
+            },
+            "saleor": {
+              "status": "extension",
+              "source": "https://apps.saleor.io/apps/search",
+              "note": "The Search app synchronizes products to Algolia."
+            },
+            "oro": {
+              "status": "commercial",
+              "source": "https://doc.oroinc.com/bundles/platform/ElasticSearchBundle/",
+              "note": "Elasticsearch is documented for the Enterprise edition."
+            },
+            "spree": {
+              "status": "extension",
+              "source": "https://spreecommerce.org/ecommerce-site-search-meilisearch/",
+              "note": "Spree describes a separate Meilisearch integration."
+            }
+          }
+        },
+        {
+          "name": "Background processing",
+          "description": "Implementation or transport to investigate",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Symfony Messenger handlers and queue infrastructure.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/MessageQueue",
+              "value": "Messenger"
+            },
+            "woo": {
+              "status": "value",
+              "note": "The WooCommerce queue wraps Action Scheduler.",
+              "source": "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/includes/queue",
+              "value": "Scheduler"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Message queue consumers process jobs.",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/MessageQueue",
+              "value": "Consumers"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Select and configure a queue connection.",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/config/queue.php",
+              "value": "Laravel"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Asynchronous consumers handle pricing work.",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PricingBundle/Async",
+              "value": "Oro MQ"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "A Redis-backed engine runs distributed workflows.",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/workflow-engine-redis",
+              "value": "Redis"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Configure Celery workers and task routing.",
+              "source": "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/celeryconf.py",
+              "value": "Celery"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Vendure provides a dedicated worker process.",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/worker",
+              "value": "Worker"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Configure Symfony Messenger and its transports.",
+              "source": "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/CoreBundle/Resources/config/app/messenger.yaml",
+              "value": "Messenger"
+            },
+            "spree": {
+              "status": "value",
+              "note": "The deployment guide details the worker setup.",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/deployment/background_jobs.mdx",
+              "value": "Rails jobs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "name": "Maintenance",
+      "rows": [
+        {
+          "name": "Commits · 30 days",
+          "description": "Default branch, including merges",
+          "metric": "month"
+        },
+        {
+          "name": "Commits · 90 days",
+          "description": "Rolling window ending at the snapshot",
+          "metric": "quarter"
+        },
+        {
+          "name": "Latest commit",
+          "description": "Default branch head, UTC",
+          "metric": "lastCommit"
+        },
+        {
+          "name": "GitHub release",
+          "description": "Release marked as latest on GitHub",
+          "metric": "release"
+        },
+        {
+          "name": "Release date",
+          "description": "Published on GitHub, UTC",
+          "metric": "published"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "Company & analysts",
+      "rows": [
+        {
+          "name": "Company behind the project",
+          "description": "Steward or product team, not ultimate ownership",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "shopware AG · Shopware. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://www.shopware.com/en/",
+              "value": "shopware AG"
+            },
+            "woo": {
+              "status": "value",
+              "note": "Automattic · WooCommerce. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://woocommerce.com/about/",
+              "value": "Automattic"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Adobe · Magento. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://experienceleague.adobe.com/en/docs/commerce-operations/release/packages/magento-open-source",
+              "value": "Adobe"
+            },
+            "presta": {
+              "status": "value",
+              "note": "PrestaShop · PrestaShop. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://prestashop.com/",
+              "value": "PrestaShop"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Webkul · Bagisto. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://bagisto.com/en/",
+              "value": "Webkul"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Oro Inc. · OroCommerce. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://oroinc.com/",
+              "value": "Oro Inc."
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Medusa · Medusa. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://medusajs.com/",
+              "value": "Medusa"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Saleor Commerce · Saleor. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://saleor.io/",
+              "value": "Saleor Commerce"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Vendure GmbH · Vendure. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://vendure.io/",
+              "value": "Vendure GmbH"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Sylius · Sylius. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://sylius.com/",
+              "value": "Sylius"
+            },
+            "spree": {
+              "status": "value",
+              "note": "Vendo · Spree. The named organization develops or sponsors the product. Community contributions are tracked separately.",
+              "source": "https://spreecommerce.org/",
+              "value": "Vendo"
+            }
+          }
+        },
+        {
+          "name": "Core license",
+          "description": "Public code only, see edition details",
+          "metric": "license"
+        },
+        {
+          "name": "Gartner® Magic Quadrant™",
+          "description": "Digital Commerce Platforms · 19 Oct 2026",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Shopware was positioned as a Visionary. This is a vendor assessment covering its commercial offering.",
+              "source": "https://www.shopware.com/en/gartner-magic-quadrant/",
+              "value": "Visionary",
+              "also": "https://www.gartner.com/en/documents/8518677"
+            },
+            "woo": {
+              "status": "value",
+              "note": "WooCommerce was positioned as a Niche Player. The vendor assessment covers more than the public codebase.",
+              "source": "https://www.bestit.de/de/insights/gartner-magic-quadrant-2026",
+              "value": "Niche Player",
+              "also": "https://www.gartner.com/en/documents/8518677"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Adobe is a Leader. This is the vendor position for Adobe Commerce. Magento Open Source has no separate position.",
+              "source": "https://www.bestit.de/de/insights/gartner-magic-quadrant-2026",
+              "value": "Adobe · Leader¹",
+              "also": "https://www.gartner.com/en/documents/8518677"
+            },
+            "presta": {
+              "status": "value",
+              "note": "The vendor does not appear in the 14 vendor profiles in the public report index. This has no bearing on product quality.",
+              "source": "https://www.gartner.com/en/documents/8518677",
+              "value": "Not listed"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "The vendor does not appear in the 14 vendor profiles in the public report index. This has no bearing on product quality.",
+              "source": "https://www.gartner.com/en/documents/8518677",
+              "value": "Not listed"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Oro was positioned as a Niche Player. The vendor assessment covers more than the public codebase.",
+              "source": "https://www.bestit.de/de/insights/gartner-magic-quadrant-2026",
+              "value": "Niche Player",
+              "also": "https://www.gartner.com/en/documents/8518677"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "The vendor does not appear in the 14 vendor profiles in the public report index. This has no bearing on product quality.",
+              "source": "https://www.gartner.com/en/documents/8518677",
+              "value": "Not listed"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "The vendor does not appear in the 14 vendor profiles in the public report index. This has no bearing on product quality.",
+              "source": "https://www.gartner.com/en/documents/8518677",
+              "value": "Not listed"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "The vendor does not appear in the 14 vendor profiles in the public report index. This has no bearing on product quality.",
+              "source": "https://www.gartner.com/en/documents/8518677",
+              "value": "Not listed"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "The vendor does not appear in the 14 vendor profiles in the public report index. This has no bearing on product quality.",
+              "source": "https://www.gartner.com/en/documents/8518677",
+              "value": "Not listed"
+            },
+            "spree": {
+              "status": "value",
+              "note": "The vendor does not appear in the 14 vendor profiles in the public report index. This has no bearing on product quality.",
+              "source": "https://www.gartner.com/en/documents/8518677",
+              "value": "Not listed"
+            }
+          }
+        },
+        {
+          "name": "Commercial offering",
+          "description": "An example outside the public core",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Eligible plans include B2B Components.",
+              "source": "https://www.shopware.com/en/products/b2b-components/",
+              "value": "Plans"
+            },
+            "woo": {
+              "status": "value",
+              "note": "The marketplace sells B2B extensions.",
+              "source": "https://woocommerce.com/products/b2b-ecommerce-for-woocommerce/",
+              "value": "Extensions"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Adobe Commerce B2B is separate from Magento Open Source.",
+              "source": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/introduction",
+              "value": "Commerce"
+            },
+            "presta": {
+              "status": "value",
+              "note": "The Addons store lists paid modules.",
+              "source": "https://addons.prestashop.com/",
+              "value": "Modules"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Consulting and implementation services.",
+              "source": "https://bagisto.com/en/services/",
+              "value": "Services"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Oro offers commercial editions alongside the public bundles.",
+              "source": "https://oroinc.com/b2b-ecommerce/orocommerce-pricing/",
+              "value": "Enterprise"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Medusa Cloud provides managed environments and a hosted MCP connector.",
+              "source": "https://github.com/medusajs/medusa-mcp-plugin",
+              "value": "Cloud"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Saleor offers hosted infrastructure and support.",
+              "source": "https://saleor.io/pricing",
+              "value": "Cloud"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Commercial plans add B2B functionality.",
+              "source": "https://vendure.io/pricing",
+              "value": "Plans"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Sylius Plus adds commercial modules.",
+              "source": "https://sylius.com/plus/",
+              "value": "Plus"
+            },
+            "spree": {
+              "status": "value",
+              "note": "Enterprise adds approvals, support and connectors.",
+              "source": "https://github.com/spree/spree",
+              "value": "Enterprise"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "Community",
+      "rows": [
+        {
+          "name": "GitHub stars",
+          "description": "Repository bookmarks, not merchant count",
+          "metric": "stars"
+        },
+        {
+          "name": "Forks",
+          "description": "Public repository forks",
+          "metric": "forks"
+        },
+        {
+          "name": "Recent PR authors",
+          "description": "90 days · latest 100 updated merged PRs",
+          "metric": "prAuthors"
+        },
+        {
+          "name": "Community channel",
+          "description": "A public entry point for contributors and users",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Shopware community chat.",
+              "source": "https://chat.shopware.com/",
+              "value": "Discord"
+            },
+            "woo": {
+              "status": "value",
+              "note": "WooCommerce support on WordPress.org.",
+              "source": "https://wordpress.org/support/plugin/woocommerce/",
+              "value": "Forum"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Magento community forums.",
+              "source": "https://community.magento.com/",
+              "value": "Forum"
+            },
+            "presta": {
+              "status": "value",
+              "note": "PrestaShop project Slack.",
+              "source": "https://www.prestashop-project.org/slack/",
+              "value": "Slack"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Bagisto community forum.",
+              "source": "https://forums.bagisto.com/",
+              "value": "Forum"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Public source and contributions.",
+              "source": "https://github.com/oroinc/orocommerce",
+              "value": "GitHub"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Medusa developer chat.",
+              "source": "https://discord.gg/medusajs",
+              "value": "Discord"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Saleor developer chat.",
+              "source": "https://saleor.io/discord",
+              "value": "Discord"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Vendure community.",
+              "source": "https://vendure.io/community",
+              "value": "Discord"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Sylius community Slack.",
+              "source": "https://sylius.com/slack/",
+              "value": "Slack"
+            },
+            "spree": {
+              "status": "value",
+              "note": "Spree community chat.",
+              "source": "https://discord.spreecommerce.org",
+              "value": "Discord"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecosystem",
+      "name": "Ecosystem",
+      "rows": [
+        {
+          "name": "Primary language",
+          "description": "Implementation language used for this comparison",
+          "metric": "lang"
+        },
+        {
+          "name": "Framework",
+          "description": "Main application stack",
+          "metric": "framework"
+        },
+        {
+          "name": "Extensions & apps",
+          "description": "Browse integrations in the project ecosystem",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Browse Shopware integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://store.shopware.com/en/",
+              "value": "Store"
+            },
+            "woo": {
+              "status": "value",
+              "note": "Browse WooCommerce integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://woocommerce.com/products/",
+              "value": "Marketplace"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Browse Magento integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://commercemarketplace.adobe.com/",
+              "value": "Marketplace"
+            },
+            "presta": {
+              "status": "value",
+              "note": "Browse PrestaShop integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://addons.prestashop.com/",
+              "value": "Addons"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Browse Bagisto integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://bagisto.com/en/extensions/",
+              "value": "Extensions"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Browse OroCommerce integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://extensions.oroinc.com/",
+              "value": "Extensions"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Browse Medusa integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://medusajs.com/integrations/",
+              "value": "Integrations"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Browse Saleor integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://apps.saleor.io/",
+              "value": "App Store"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Browse Vendure integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://docs.vendure.io/plugins",
+              "value": "Plugins"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Browse Sylius integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://addons.sylius.com/",
+              "value": "Addons"
+            },
+            "spree": {
+              "status": "value",
+              "note": "Browse Spree integrations. Check edition, price and version support with each maintainer.",
+              "source": "https://spreecommerce.org/integrations/",
+              "value": "Integrations"
+            }
+          }
+        },
+        {
+          "name": "Extension model",
+          "description": "Primary customization mechanism",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Manifest-based apps and PHP plugins.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/App",
+              "value": "Apps"
+            },
+            "woo": {
+              "status": "value",
+              "note": "WordPress plugins extend the store.",
+              "source": "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce",
+              "value": "Plugins"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Magento modules package functionality.",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento",
+              "value": "Modules"
+            },
+            "presta": {
+              "status": "value",
+              "note": "PrestaShop modules extend shop behavior.",
+              "source": "https://github.com/PrestaShop/PrestaShop/tree/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/module",
+              "value": "Modules"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Laravel packages compose the shop.",
+              "source": "https://github.com/bagisto/bagisto/tree/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul",
+              "value": "Packages"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Symfony bundles group application features.",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle",
+              "value": "Bundles"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Commerce modules and providers.",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules",
+              "value": "Modules"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Separate apps use GraphQL and webhooks.",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/app",
+              "value": "Apps"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "NestJS-based plugins extend Vendure.",
+              "source": "https://docs.vendure.io/current/framework/developer-guide/plugins",
+              "value": "Plugins"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Symfony bundles and optional plugins.",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle",
+              "value": "Bundles"
+            },
+            "spree": {
+              "status": "value",
+              "note": "Rails extensions and provider packages.",
+              "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/providers",
+              "value": "Providers"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "partners",
+      "name": "Partner agencies",
+      "rows": [
+        {
+          "name": "Agency finder",
+          "description": "Where to find an implementation partner",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Agency directory with partner profiles.",
+              "source": "https://www.shopware.com/en/partner/agencies/",
+              "value": "Agencies"
+            },
+            "woo": {
+              "status": "value",
+              "note": "Woo reviews agency engineering and design.",
+              "source": "https://woocommerce.com/development-services/",
+              "value": "Woo Partners"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Adobe Solution Partner directory. Confirm Magento Open Source experience directly.",
+              "source": "https://partners.adobe.com/s/directory/",
+              "value": "Adobe"
+            },
+            "presta": {
+              "status": "value",
+              "note": "Browse certified PrestaShop agencies.",
+              "source": "https://experts.prestashop.com/",
+              "value": "Experts"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "The Solution Partners section lists implementers.",
+              "source": "https://bagisto.com/en/partners/",
+              "value": "Solutions"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Oro distinguishes solution integrators from technology partners.",
+              "source": "https://oroinc.com/partners/",
+              "value": "Integrators"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Medusa Experts lists project examples and regions.",
+              "source": "https://medusajs.com/experts",
+              "value": "Experts"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Filter agencies by language, market and service portfolio.",
+              "source": "https://saleor.io/partners",
+              "value": "Agencies"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Browse vetted agencies and independent experts.",
+              "source": "https://vendure.io/partners",
+              "value": "Partners"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Filter by country, partner type and certification.",
+              "source": "https://sylius.com/find-a-partner/",
+              "value": "Partners"
+            },
+            "spree": {
+              "status": "value",
+              "note": "Historical partner program announcement. A current vetted directory has not been verified.",
+              "source": "https://spreecommerce.org/spree-partner-network-expert-e-commerce-developers-in-high-demand/",
+              "value": "Historical"
+            }
+          }
+        },
+        {
+          "name": "Example partner",
+          "description": "One documented example, not a recommendation",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Agency profile in the Shopware directory.",
+              "source": "https://www.shopware.com/en/partner/agencies/pixeleyes-gmbh/",
+              "value": "Pixeleyes"
+            },
+            "woo": {
+              "status": "value",
+              "note": "Example from the Woo Agency Partners page.",
+              "source": "https://woocommerce.com/development-services/",
+              "value": "Built Mighty"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Adobe Solution Partner. Confirm edition support with the agency.",
+              "source": "https://partners.adobe.com/s/directory/solution/lemundo",
+              "value": "Lemundo"
+            },
+            "presta": {
+              "status": "value",
+              "note": "PrestaShop certified agency profile.",
+              "source": "https://experts.prestashop.com/en/agencies/137-waynet",
+              "value": "Waynet"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Listed as a Bagisto solution partner.",
+              "source": "https://bagisto.com/en/partners/",
+              "value": "Synapse Code"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Oro implementation partner in Germany.",
+              "source": "https://oroinc.com/partner/creativestyle/",
+              "value": "creativestyle"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Agency profile with Medusa project references.",
+              "source": "https://medusajs.com/experts",
+              "value": "Rigby"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Headless commerce implementation agency.",
+              "source": "https://saleor.io/partners/trieb-work",
+              "value": "TRWK"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Vendure partner profile.",
+              "source": "https://vendure.io/partners/haus",
+              "value": "Haus"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Listed implementation partner.",
+              "source": "https://sylius.com/find-a-partner/",
+              "value": "BitBag"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "name": "Integrations",
+      "rows": [
+        {
+          "name": "API style",
+          "description": "A public integration surface, not an exhaustive list",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Admin API and Store API for separate roles.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Api",
+              "value": "REST"
+            },
+            "woo": {
+              "status": "value",
+              "note": "The REST API exposes management resources.",
+              "source": "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/docs/apis/rest-api",
+              "value": "REST"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Magento provides GraphQL alongside REST APIs.",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/GraphQl",
+              "value": "GraphQL"
+            },
+            "presta": {
+              "status": "value",
+              "note": "Admin API resources.",
+              "source": "https://github.com/PrestaShop/PrestaShop/tree/3650393c0613654d26c93c45946b8a7ed4bf35c7/admin-api",
+              "value": "REST"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Install the API package separately.",
+              "source": "https://github.com/bagisto/bagisto-api",
+              "value": "REST"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Product API resources in the public bundle.",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ProductBundle/Api",
+              "value": "REST"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Store and admin API routes.",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/medusa/src/api",
+              "value": "REST"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "GraphQL queries and mutations.",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/graphql",
+              "value": "GraphQL"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Separate Shop and Admin GraphQL APIs.",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/api",
+              "value": "GraphQL"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Sylius API Platform bundle.",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/ApiBundle",
+              "value": "REST"
+            },
+            "spree": {
+              "status": "value",
+              "note": "REST API engine.",
+              "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/api",
+              "value": "REST"
+            }
+          }
+        },
+        {
+          "name": "Stripe",
+          "description": "Payment provider or connector",
+          "cells": {
+            "shopware": {
+              "status": "extension",
+              "note": "Stripe Payments for Shopware 6.",
+              "source": "https://store.shopware.com/de/strip58358613686f/stripe-payments-fuer-shopware-6-plugin.html"
+            },
+            "woo": {
+              "status": "extension",
+              "note": "Separate WooCommerce Stripe gateway.",
+              "source": "https://github.com/woocommerce/woocommerce-gateway-stripe"
+            },
+            "magento": {
+              "status": "extension",
+              "note": "Stripe module for Magento 2.",
+              "source": "https://marketplace.stripe.com/apps/payments-for-magento-2"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "Stripe Payments Pro module.",
+              "source": "https://addons.prestashop.com/en/payment-card-wallet/17856-stripe-payment-pro-sca-ready.html"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "A Stripe package is in the public source tree.",
+              "source": "https://github.com/bagisto/bagisto/tree/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Stripe"
+            },
+            "oro": {
+              "status": "extension",
+              "note": "Stripe payment extension.",
+              "source": "https://extensions.oroinc.com/orocommerce/extension/stripe-for-orocommerce/"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "The repository includes a Stripe payment provider.",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/providers/payment-stripe"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "The source includes a Stripe gateway. Check current payment app guidance before deployment.",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/payment/gateways/stripe"
+            },
+            "vendure": {
+              "status": "extension",
+              "note": "Community Stripe plugin.",
+              "source": "https://docs.vendure.io/current/community-plugins/stripe-plugin"
+            },
+            "sylius": {
+              "status": "extension",
+              "note": "Stripe Checkout and Web Elements plugin.",
+              "source": "https://github.com/Sylius/StripePlugin"
+            },
+            "spree": {
+              "status": "core",
+              "note": "The public repository includes a Stripe provider.",
+              "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/providers/stripe"
+            }
+          }
+        },
+        {
+          "name": "PayPal",
+          "description": "Payment provider or connector",
+          "cells": {
+            "shopware": {
+              "status": "extension",
+              "note": "Shopware PayPal extension.",
+              "source": "https://github.com/shopware/SwagPayPal"
+            },
+            "woo": {
+              "status": "extension",
+              "note": "PayPal Payments for WooCommerce.",
+              "source": "https://github.com/woocommerce/woocommerce-paypal-payments"
+            },
+            "magento": {
+              "status": "core",
+              "note": "PayPal module in Magento Open Source.",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Paypal"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "Separate PayPal module.",
+              "source": "https://github.com/PrestaShopCorp/paypal"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "PayPal package.",
+              "source": "https://github.com/bagisto/bagisto/tree/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Paypal"
+            },
+            "oro": {
+              "status": "core",
+              "note": "PayPal bundle.",
+              "source": "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PayPalBundle"
+            },
+            "sylius": {
+              "status": "extension",
+              "note": "PayPal Commerce Platform plugin.",
+              "source": "https://github.com/Sylius/PayPalPlugin"
+            },
+            "spree": {
+              "status": "core",
+              "note": "PayPal provider in the public repository.",
+              "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/providers/paypal"
+            }
+          }
+        },
+        {
+          "name": "Outbound webhooks",
+          "description": "Send shop events to an external URL",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Framework webhook dispatcher",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Webhook"
+            },
+            "woo": {
+              "status": "core",
+              "note": "Webhook resource",
+              "source": "https://github.com/woocommerce/woocommerce/blob/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/includes/class-wc-webhook.php"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Webhook subscriptions",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/webhook"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Webhook event documentation",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/webhooks.mdx"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "translations",
+      "name": "Translations",
+      "rows": [
+        {
+          "name": "Catalog translations",
+          "description": "Localized product data in one installation",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Product fields are stored per language.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductTranslation"
+            },
+            "woo": {
+              "status": "extension",
+              "note": "Weglot adds translation to a WooCommerce site.",
+              "source": "https://woocommerce.com/products/weglot-translate-woocommerce/"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Localize individual store views.",
+              "source": "https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-localize"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Multilingual fields on the product model.",
+              "source": "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Product.php"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Attributes can have locale-specific values.",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Models/ProductAttributeValue.php"
+            },
+            "oro": {
+              "status": "core",
+              "note": "Product names are localized values.",
+              "source": "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ProductBundle/Entity/ProductName.php"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Translation module in core.",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/translation"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "GraphQL translation operations.",
+              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/graphql/translations"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Product translation entities.",
+              "source": "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/product/product-translation.entity.ts"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "Translated product fields.",
+              "source": "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Core/Model/ProductTranslation.php"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Spree translation models and locales.",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/translations.mdx"
+            }
+          }
+        },
+        {
+          "name": "Interface localization",
+          "description": "Source of interface strings or language packs",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "note": "Translation files are synchronized from Crowdin.",
+              "source": "https://github.com/shopware/translations",
+              "value": "Crowdin"
+            },
+            "woo": {
+              "status": "value",
+              "note": "Contribute languages and inspect completion per locale.",
+              "source": "https://translate.wordpress.org/projects/wp-plugins/woocommerce/",
+              "value": "WordPress"
+            },
+            "magento": {
+              "status": "value",
+              "note": "Magento language packages and dictionaries.",
+              "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/i18n",
+              "value": "Dictionaries"
+            },
+            "presta": {
+              "status": "value",
+              "note": "Install language and localization packs.",
+              "source": "https://devdocs.prestashop-project.org/9/development/internationalization/localization-packs/",
+              "value": "Packs"
+            },
+            "bagisto": {
+              "status": "value",
+              "note": "Translation files in the administration package.",
+              "source": "https://github.com/bagisto/bagisto/tree/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Admin/src/Resources/lang",
+              "value": "Laravel"
+            },
+            "oro": {
+              "status": "value",
+              "note": "Manage languages, translations and localizations.",
+              "source": "https://doc.oroinc.com/user/concept-guides/localization/",
+              "value": "Language packs"
+            },
+            "medusa": {
+              "status": "value",
+              "note": "Dashboard interface translations.",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/admin/dashboard/src/i18n",
+              "value": "Dashboard"
+            },
+            "saleor": {
+              "status": "value",
+              "note": "Locale selection lives in the separate dashboard project.",
+              "source": "https://github.com/saleor/saleor-dashboard/blob/main/src/components/Locale/Locale.tsx",
+              "value": "Dashboard"
+            },
+            "vendure": {
+              "status": "value",
+              "note": "Dashboard locale catalogs.",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/dashboard/src/i18n/locales",
+              "value": "Dashboard"
+            },
+            "sylius": {
+              "status": "value",
+              "note": "Translation catalogs in the main repository.",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/AdminBundle/Resources/translations",
+              "value": "Symfony"
+            },
+            "spree": {
+              "status": "value",
+              "note": "Dashboard translation resources and customization.",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/dashboard/customization/translations.mdx",
+              "value": "Dashboard"
+            }
+          }
+        },
+        {
+          "name": "Currency handling",
+          "description": "Currency metadata, prices or channel configuration",
+          "cells": {
+            "shopware": {
+              "status": "core",
+              "note": "Currency configuration",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/System/Currency"
+            },
+            "woo": {
+              "status": "core",
+              "note": "Store currency settings, not simultaneous currencies",
+              "source": "https://github.com/woocommerce/woocommerce/blob/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/includes/wc-core-functions.php"
+            },
+            "magento": {
+              "status": "core",
+              "note": "Store currency model",
+              "source": "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Directory/Model/Currency.php"
+            },
+            "presta": {
+              "status": "core",
+              "note": "Currency model",
+              "source": "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Currency.php"
+            },
+            "bagisto": {
+              "status": "core",
+              "note": "Currency model",
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Core/src/Models/Currency.php"
+            },
+            "oro": {
+              "status": "core",
+              "note": "Currencies by price list",
+              "source": "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PricingBundle/Entity/PriceListCurrency.php"
+            },
+            "medusa": {
+              "status": "core",
+              "note": "Currency module",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/currency"
+            },
+            "saleor": {
+              "status": "core",
+              "note": "Currency per channel",
+              "source": "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/channel/models.py"
+            },
+            "vendure": {
+              "status": "core",
+              "note": "Channel currency configuration",
+              "source": "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/channel/channel.entity.ts"
+            },
+            "sylius": {
+              "status": "core",
+              "note": "Currency component",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Currency"
+            },
+            "spree": {
+              "status": "core",
+              "note": "Pricing by currency",
+              "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/pricing.mdx"
+            }
+          }
+        },
+        {
+          "name": "Locale files",
+          "description": "Localized resources in a specified part of the source tree",
+          "cells": {
+            "shopware": {
+              "status": "value",
+              "source": "https://github.com/shopware/translations/tree/49868666728ea0d009879dd4ea157faa0e0afa87/translations",
+              "note": "Translation repository locale resources, including regional variants. File presence does not indicate translation completeness. ach-UG, af-ZA, ar-SA, bg-BG, bs-BA, ca-ES, cs-CZ, da-DK, de-AT, de-CH, de-DE, el-GR, en-GB, en-US, es-AR, es-ES, et-EE, fi-FI, fr-FR, hi-IN, hr-HR, hu-HU, hy-AM, id-ID, it-IT, ja-JP, ko-KR, lt-LT, lv-LV, nl-NL, nn-NO, pl-PL, pt-BR, pt-PT, ro-RO, ru-RU, sk-SK, sl-SI, sq-AL, sr-RS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN",
+              "value": "45 · Translation repository"
+            },
+            "saleor": {
+              "status": "value",
+              "source": "https://github.com/saleor/saleor-dashboard/tree/ea202e9d9bac5e5e2b65e3a991f960c01be4a5f4/locale",
+              "note": "Dashboard locale resources, including regional variants. File presence does not indicate translation completeness. ar, az, bg, bn, ca, cs, da, de, el, es, es_CO, et, fa, fr, hi, hu, hy, id, is, it, ja, ko, mn, nb, nl, pl, pt-BR, pt, ro, ru, sk, sl, sq, sr, sv, th, tr, uk, vi, zh-Hans, zh-Hant",
+              "value": "41 · Dashboard"
+            },
+            "vendure": {
+              "status": "value",
+              "source": "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/dashboard/src/i18n/locales",
+              "note": "Dashboard locale resources, including regional variants. File presence does not indicate translation completeness. ar, bg, cs, de, en, es, fa, fr, he, hr, hu, it, ja, ko, nb, ne, nl, pl, pt_BR, pt_PT, ro, ru, sv, tr, uk, uz, zh_Hans, zh_Hant",
+              "value": "28 · Dashboard"
+            },
+            "sylius": {
+              "status": "value",
+              "source": "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/AdminBundle/Resources/translations",
+              "note": "Admin messages locale resources, including regional variants. File presence does not indicate translation completeness. af, ar, be, bg, ca, cs, da, de, de_AT, de_CH, el, en, en_GB, es, et, fa, fi, fr, fr_BE, fr_CA, he, hi, hr, hu, id, is, it, ja, ko, lt, lv, mn, nl, no, pl, pt, pt_BR, ro, ru, sk, sl, sq, sr, sr_CS, sv, th, tr, uk, vi, zh_CN, zh_TW",
+              "value": "51 · Admin messages"
+            },
+            "medusa": {
+              "status": "value",
+              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/admin/dashboard/src/i18n/translations",
+              "note": "Dashboard locale resources, including regional variants. File presence does not indicate translation completeness. ar, bg, bs, cs, de, el, en, enGB, es, fa, fi, fr, he, hr, hu, id, it, ja, ko, lt, mk, mn, nl, pl, ptBR, ptPT, ro, ru, sv, th, tr, uk, vi, zhCN, zhTW",
+              "value": "35 · Dashboard"
+            },
+            "bagisto": {
+              "status": "value",
+              "source": "https://github.com/bagisto/bagisto/tree/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Admin/src/Resources/lang",
+              "note": "Admin locale resources, including regional variants. File presence does not indicate translation completeness. ar, bn, ca, de, en, es, fa, fr, he, hi_IN, id, it, ja, nl, pl, pt_BR, ro, ru, sin, sw, tr, uk, zh_CN",
+              "value": "23 · Admin"
+            },
+            "spree": {
+              "status": "value",
+              "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/config/locales",
+              "note": "Core locale resources, including regional variants. File presence does not indicate translation completeness. ar, be, bg, ca, cs, da, de-CH, de, el, en, es-CL, es-EC, es-MX, es, et, fa, fi, fr, hu, id, it, ja, km, ko, ku, lt, lv, nb, ne, nl, pl, pt-BR, pt, ro, ru, sk, sl-SI, sv, th, tr, uk, vi, zh-CN, zh-TW",
+              "value": "44 · Core"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

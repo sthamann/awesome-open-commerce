@@ -1,0 +1,161 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+import {
+  directory,
+  ids,
+  sections,
+  count,
+  licenseUrl,
+  asOf,
+  reviewed,
+  catalog,
+} from "../scripts/model.mjs";
+import stats from "../data/github.json" with { type: "json" };
+import shots from "../data/screenshots.json" with { type: "json" };
+
+const read = (file) => readFileSync(file, "utf8");
+const doc = read("README.md");
+const unique = (xs) => assert.equal(xs.length, new Set(xs).size);
+const utc = (s) => assert.ok(Number.isFinite(Date.parse(s)), String(s));
+function https(url) {
+  assert.equal(new URL(url).protocol, "https:");
+  assert.doesNotMatch(url, /[\s"<>|]/);
+}
+
+test("directory entries match a complete GitHub snapshot", () => {
+  utc(asOf);
+  utc(reviewed);
+  unique(directory.map((p) => p.repo.toLowerCase()));
+  unique(directory.map((p) => p.id));
+  assert.deepEqual(
+    directory.map((p) => p.id).sort(),
+    Object.keys(stats.repos).sort(),
+  );
+  for (const p of directory) {
+    assert.match(p.repo, /^[a-z0-9._-]+\/[a-z0-9._-]+$/i);
+    assert.ok(
+      p.licenseFile && p.license && p.description && p.lang && p.name,
+      p.id,
+    );
+    assert.ok(doc.includes(licenseUrl(p)), p.name);
+    const s = p.stats;
+    assert.match(s.revision, /^[a-f0-9]{40}$/);
+    utc(s.lastCommit);
+    if (s.release) {
+      utc(s.release.publishedAt);
+      https(s.release.url);
+    }
+    https(s.avatar);
+    for (const key of [
+      "stars",
+      "forks",
+      "month",
+      "quarter",
+      "prAuthors",
+      "sampleSize",
+    ])
+      assert.ok(Number.isInteger(s[key]) && s[key] >= 0, p.id + " " + key);
+    assert.ok(
+      s.month <= s.quarter &&
+        s.prAuthors <= s.sampleSize &&
+        s.sampleSize <= 100,
+      p.id,
+    );
+  }
+});
+
+test("every result has a source and note, unknowns stay empty", () => {
+  unique(ids);
+  unique(sections.map((s) => s.id));
+  for (const id of ids) assert.ok(catalog[id], id);
+  let populated = 0;
+  for (const section of sections) {
+    unique(section.rows.map((r) => r.name));
+    for (const r of section.rows) {
+      if (r.metric) assert.deepEqual(Object.keys(r.cells), ids);
+      for (const [id, c] of Object.entries(r.cells)) {
+        assert.ok(ids.includes(id), id);
+        assert.ok(
+          ["core", "commercial", "extension", "preview", "value"].includes(
+            c.status,
+          ),
+          r.name,
+        );
+        if (c.status === "value")
+          assert.ok(String(c.value ?? "").length > 0, r.name);
+        assert.ok(c.note?.trim(), r.name);
+        https(c.source);
+        const source = c.source.replaceAll("(", "%28").replaceAll(")", "%29");
+        assert.ok(
+          doc.includes("](" + source + ' "'),
+          r.name + " " + id + " " + source,
+        );
+        populated++;
+      }
+    }
+  }
+  assert.ok(doc.includes(populated + " of " + ids.length * count + " cells"));
+  const tables = doc.split("\n\n").filter((t) => t.startsWith("| Platform |"));
+  assert.equal(tables.length, sections.length + 1);
+  const cells = tables.flatMap((t) =>
+    t
+      .split("\n")
+      .slice(2)
+      .flatMap((row) =>
+        row
+          .split(" | ")
+          .slice(1)
+          .map((c) => c.replace(/ \|$/, "")),
+      ),
+  );
+  assert.equal(cells.length, count * ids.length);
+  assert.equal(cells.filter((c) => c === "—").length, cells.length - populated);
+});
+
+test("each compared platform has a linked, captioned screenshot", () => {
+  unique(shots.map((s) => s.id));
+  for (const id of ids)
+    assert.ok(
+      shots.some((s) => s.id === id),
+      id,
+    );
+  for (const s of shots) {
+    https(s.image);
+    assert.ok(catalog[s.id] && s.caption);
+    assert.ok(doc.includes('src="' + s.image + '"'));
+    assert.ok(doc.includes('href="' + s.image + '"'));
+    assert.ok(doc.includes(s.caption));
+  }
+});
+
+test("navigation and local links resolve", () => {
+  const anchors = Array.from(doc.matchAll(/<a id="([^"]+)">/g), (m) => m[1]);
+  unique(anchors);
+  for (const [, url] of doc.matchAll(/\]\(([^ )]+)[ )]/g)) {
+    if (url.startsWith("#")) assert.ok(anchors.includes(url.slice(1)), url);
+    else if (url.startsWith("https://")) https(url);
+    else assert.ok(existsSync(url), url);
+  }
+});
+
+test("graphics are self-contained and use the same platform labels as the tables", () => {
+  for (const name of ["cover", "agentic", "capabilities", "activity"]) {
+    const file = "assets/" + name + ".svg";
+    const svg = read(file);
+    assert.ok(doc.includes("](" + file + ")"));
+    assert.doesNotMatch(
+      svg,
+      /undefined|NaN|Infinity|<script|<foreignObject|href=|onload=/i,
+    );
+    assert.match(svg, /<title>.+<\/title>/);
+    if (name === "cover") continue;
+    for (const id of ids) {
+      const p = catalog[id];
+      assert.ok(svg.includes(">" + p.name + "</text>"), p.name);
+      if (name === "activity")
+        for (const v of [p.stats.month, p.stats.quarter])
+          assert.ok(svg.includes(">" + v + "</text>"));
+    }
+  }
+});

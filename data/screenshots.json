@@ -1,0 +1,62 @@
+[
+  {
+    "id": "shopware",
+    "image": "https://docs.shopware.com/assets/en/shopware-6/configuration/catalogues/product-overview/v1-4-1-0/produktuebersicht_en.png",
+    "caption": "Product overview"
+  },
+  {
+    "id": "medusa",
+    "image": "https://res.cloudinary.com/dza7lstvk/image/upload/v1/User%20Guide/Screenshot_2025-02-14_at_1.01.35_PM_ecyltl.png",
+    "caption": "Product catalog"
+  },
+  {
+    "id": "woo",
+    "image": "https://raw.githubusercontent.com/woocommerce/woocommerce/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/.wordpress-org/screenshot-2.png",
+    "caption": "Product list in WordPress"
+  },
+  {
+    "id": "bagisto",
+    "image": "https://raw.githubusercontent.com/bagisto/user-guide/3ed703c67707dc230b0926de0b2515f97f55942a/src/public/images/products/products-grid.png",
+    "caption": "Product grid"
+  },
+  {
+    "id": "magento",
+    "image": "https://raw.githubusercontent.com/AdobeDocs/commerce-admin.en/29c5024299505f6f0dcbb5e66c8e1f9c5b5da076/help/catalog/assets/products-grid.png",
+    "caption": "Adobe Commerce admin guide \u00b7 product grid"
+  },
+  {
+    "id": "saleor",
+    "image": "https://raw.githubusercontent.com/saleor/saleor-docs/c1bc25502c240a9d2e633adb2c8b1f7dee1b6a84/public/assets/dashboard-catalog/1.jpg",
+    "caption": "Products in the dashboard"
+  },
+  {
+    "id": "spree",
+    "image": "https://raw.githubusercontent.com/spree/spree/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/images/user/products/products/1-products-overview.png",
+    "caption": "Products and inventory"
+  },
+  {
+    "id": "vendure",
+    "image": "https://raw.githubusercontent.com/vendurehq/vendure/24ae6389744fa492dcf92155717f3076898508f9/docs/docs/guides/extending-the-dashboard/customizing-pages/action-bar-button.webp",
+    "caption": "Product editor with a custom action"
+  },
+  {
+    "id": "presta",
+    "image": "https://raw.githubusercontent.com/PrestaShop/user-documentation-en/8cf8f5312fa4b7a0a9e9ea12721adb18b4d666ef/.gitbook/assets/57081940%20%283%29%20%283%29.png",
+    "caption": "Product settings"
+  },
+  {
+    "id": "oro",
+    "image": "https://raw.githubusercontent.com/oroinc/documentation/a104d0e5629b06a29bbb3fea62227b4c28be97bf/user/img/products/products/ProductsCategories.png",
+    "caption": "Product grid and categories"
+  },
+  {
+    "id": "sylius",
+    "image": "https://sylius.com/wp-content/uploads/2024/12/2.0-blog-02.png",
+    "caption": "Sylius 2 admin dashboard"
+  },
+  {
+    "id": "shopnex",
+    "image": "https://raw.githubusercontent.com/shopnex-ai/shopnex/766a04a853722589e91ba0a40d40e843b428c1d4/docs/images/dashboard.png",
+    "caption": "Directory extra \u00b7 store dashboard"
+  }
+]
