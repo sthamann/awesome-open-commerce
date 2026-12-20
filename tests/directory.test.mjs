@@ -169,7 +169,8 @@ test("delivery, maturity and limited scope survive generation", () => {
   }
   assert.equal(row("WebMCP").shopware.status, "extension");
   assert.equal(row("UCP").shopware.status, "extension");
-  assert.equal(row("UCP").presta.limited, true);
+  assert.equal(row("Agent checkout").presta.limited, true);
+  assert.match(row("UCP").presta.source, /xpaysh/);
   assert.equal(row("Merchant MCP server").woo.status, "extension");
   const svg = read("assets/agentic.svg");
   for (const flag of ["†", "‡"]) {
@@ -213,5 +214,48 @@ test("UCP detail table covers exactly the sourced implementations", () => {
     );
   function projectName(id) {
     return "[**" + catalog[id].name + "**]";
+  }
+});
+
+test("every locale count matches the distinct resources named in its note", () => {
+  const locales = sections.find((s) => s.id === "translations").rows.at(-1);
+  assert.equal(locales.name, "Locale files");
+  for (const [id, c] of Object.entries(locales.cells)) {
+    const names = c.note.split(". ").at(-1).split(", ");
+    unique(names);
+    assert.equal(parseInt(c.value, 10), names.length, id);
+    for (const name of names) assert.match(name, /^[a-zA-Z]+([-_][a-zA-Z]+)*$/);
+  }
+});
+
+test("retired services and seller reviews stay outside the active comparisons", () => {
+  const row = (name) =>
+    sections.flatMap((s) => s.rows).find((r) => r.name === name).cells;
+  assert.equal(row("Stripe").saleor.status, "extension");
+  assert.match(row("PayPal").presta.source, /PrestaShopCorp\/ps_checkout\//);
+  assert.doesNotMatch(
+    doc,
+    /PrestaShopCorp\/(?:cronjobs|paypal)\b|Module-Meili-Search-for-Prestashop/,
+  );
+  assert.notEqual(row("Background jobs").presta?.status, "core");
+  assert.doesNotMatch(
+    row("Order approvals").woo?.source ?? "",
+    /order-approval-for-woocommerce/,
+  );
+});
+
+test("each star count links to the compared repository only", () => {
+  const stars = sections
+    .find((s) => s.id === "community")
+    .rows.find((r) => r.metric === "stars");
+  const table = doc
+    .split("\n\n")
+    .find((t) => t.startsWith("| Platform | Stars |"));
+  for (const id of ids) {
+    const p = catalog[id];
+    const expected = p.stats.stars.toLocaleString("en-US");
+    assert.equal(stars.cells[id].value, expected);
+    assert.equal(stars.cells[id].source, p.url + "/stargazers");
+    assert.ok(table.includes("[" + expected + "](" + p.url + "/stargazers "));
   }
 });

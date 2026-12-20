@@ -58,7 +58,7 @@
             },
             "vendure": {
               "status": "extension",
-              "note": "Install the first-party MCP plugin. Its admin endpoint can manage products, orders and stock.",
+              "note": "Vendure 3.8.0+ supports the optional @vendure/mcp-plugin. The admin toolset manages products, orders, customers and stock.",
               "source": "https://docs.vendure.io/current/framework/mcp-server/quick-start"
             },
             "sylius": {
@@ -100,18 +100,21 @@
             },
             "presta": {
               "status": "extension",
-              "note": "Fondouk exposes read-only catalog search through MCP.",
-              "source": "https://fondouk.dev/guides/implement-ucp-prestashop/"
+              "note": "Fondouk exposes catalog search via MCP. The cited implementation covers read-only discovery.",
+              "source": "https://fondouk.dev/guides/implement-ucp-prestashop/",
+              "limited": true
             },
             "bagisto": {
               "status": "extension",
               "note": "HeyGeeks exposes product search, cart preview and order status. Cart editing is not listed.",
-              "source": "https://github.com/HeyGeeks/bagisto-mcp"
+              "source": "https://github.com/HeyGeeks/bagisto-mcp",
+              "limited": true
             },
             "oro": {
               "status": "commercial",
               "note": "OroCommerce 7.0 documents a separate Enterprise storefront MCP bundle. Check its configured tools.",
-              "source": "https://doc.oroinc.com/bundles/commerce/FrontendCommerceMcpBundle/"
+              "source": "https://doc.oroinc.com/bundles/commerce/FrontendCommerceMcpBundle/",
+              "limited": true
             },
             "vendure": {
               "status": "extension",
@@ -122,6 +125,12 @@
               "status": "extension",
               "note": "The storefront plugin handles product queries and sends shoppers to a checkout URL.",
               "source": "https://github.com/Sylius/McpServerPlugin"
+            },
+            "woo": {
+              "status": "preview",
+              "note": "CartAgent documents a demo endpoint for product lookup, cart preparation and a checkout handoff. No built-in shopper endpoint is inferred.",
+              "source": "https://github.com/Oakhampton1111/cartagent/blob/af88e50b0b691b47df751a37eb2842570aef4f05/README.md",
+              "value": "Demo"
             }
           }
         },
@@ -212,7 +221,7 @@
             },
             "saleor": {
               "status": "extension",
-              "note": "The Google Merchant Center app generates channel-specific product feeds.",
+              "note": "The Google Merchant Center app generates a feed per sales channel and requires Saleor 3.23 or later.",
               "source": "https://docs.saleor.io/developer/app-store/apps/google-merchant-center"
             },
             "vendure": {
@@ -233,7 +242,7 @@
           "cells": {
             "shopware": {
               "status": "extension",
-              "note": "Official Agentic Commerce 1.6.0 implements UCP 2026-08-25. Catalog, cart, checkout, orders, discounts, identity linking and payment tokenization depend on channel configuration and available handlers.",
+              "note": "Official Agentic Commerce 1.6.0 implements UCP 2026-08-25 for catalog, cart, checkout, orders, discounts and identity linking. Tokenization requires a compatible payment handler.",
               "source": "https://github.com/shopware/agentic-commerce/tree/1.6.0/src/Ucp/Capability",
               "value": "Official add-on"
             },
@@ -245,14 +254,14 @@
             "magento": {
               "status": "extension",
               "note": "Independent xpay sidecar supports catalog, carts, checkout and order lookup. The storefront handles payment.",
-              "source": "https://github.com/xpaysh/agentic-commerce-for-magento"
+              "source": "https://github.com/xpaysh/agentic-commerce-for-magento/blob/37aefa17321374d6fff6af867fe45df03f2826f7/README.md",
+              "value": "xpay"
             },
             "presta": {
               "status": "extension",
-              "note": "Fondouk documents discovery and catalog search. Transactional capabilities remain unverified.",
-              "source": "https://fondouk.dev/guides/implement-ucp-prestashop/",
-              "value": "Catalog only",
-              "limited": true
+              "note": "The independent xpay service documents catalog search, cart, checkout and order lookup. It returns a storefront URL for payment.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/README.md",
+              "value": "xpay"
             },
             "medusa": {
               "status": "extension",
@@ -273,8 +282,10 @@
           "cells": {
             "magento": {
               "status": "extension",
-              "note": "The third-party adapter describes ACP checkout session routes.",
-              "source": "https://github.com/xpaysh/agentic-commerce-for-magento"
+              "note": "The independent xpay service exposes ACP checkout sessions. Its adapter hands payment to the storefront.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-magento/blob/37aefa17321374d6fff6af867fe45df03f2826f7/README.md",
+              "value": "xpay",
+              "limited": true
             },
             "medusa": {
               "status": "extension",
@@ -283,16 +294,29 @@
             },
             "saleor": {
               "status": "extension",
-              "note": "The Instant Checkout beta provides ACP feed generation. This evidence covers the feed only.",
-              "source": "https://saleor.io/blog/instant-checkout",
-              "value": "Feed only",
-              "experimental": true,
+              "note": "The independent xpay service exposes ACP checkout sessions. Its adapter hands payment to the storefront.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-saleor/blob/eb190dd04b9abc67e82c3b28b58f405e473b9ae2/README.md",
+              "value": "xpay",
               "limited": true
             },
             "shopware": {
-              "status": "preview",
-              "source": "https://github.com/sthamann/ACP-shopware",
-              "note": "Independent reference implementation by the maintainer of this directory. Check protocol version before use."
+              "status": "extension",
+              "note": "Separate plugin by the directory maintainer. It targets the 2025-09-29 API version and documents checkout session creation, updates, completion and cancellation. Current client compatibility is unverified.",
+              "source": "https://github.com/sthamann/ACP-shopware/blob/ded4ce8400abe017d0169c5284f7997fd3c4774b/README.md",
+              "value": "2025 API",
+              "limited": true
+            },
+            "presta": {
+              "status": "extension",
+              "note": "The independent xpay service exposes ACP checkout sessions. Its adapter hands payment to the storefront.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/README.md",
+              "value": "xpay",
+              "limited": true
+            },
+            "woo": {
+              "status": "extension",
+              "note": "Independent WooCommerce plugin registers ACP checkout session routes. Service onboarding and payment processing require separate verification.",
+              "source": "https://github.com/webvijayi/instant-checkout-via-acp-agentic-commerce-for-woocommerce/blob/1e8e33a22ef631ed582fa6ba52443390fb53725e/includes/class-icvaac-api-endpoints.php"
             }
           }
         },
@@ -315,6 +339,40 @@
               "status": "core",
               "note": "The bundled storefront declares browser tools. The browser also needs to implement WebMCP.",
               "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Shop/src/Resources/views/components/layouts/webmcp.blade.php"
+            },
+            "magento": {
+              "status": "extension",
+              "note": "The independent Angeo module provides catalog search and cart tools in a compatible browser.",
+              "source": "https://github.com/angeo-dev/module-webmcp/blob/7b87be89d36ae59f6d419252427af089f34244f8/README.md"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "FeedTrix exposes product and cart tools in the browser. The author reports testing on 8.2.9 and lists PrestaShop 9 testing as pending.",
+              "source": "https://github.com/feedtrix/feedtrix-prestashop/blob/8d53fa5d0370a5dcdf03cc598f235fbc08c07c8a/README.md"
+            },
+            "sylius": {
+              "status": "extension",
+              "note": "Independent storefront plugin for Sylius 2.2/2.3. Product search requires a separate feed endpoint.",
+              "source": "https://github.com/ohartwig/sylius-webmcp/blob/c207de053e5e87a9deb15a9aaf7e2a99a5f05fe3/README.md",
+              "limited": true
+            },
+            "spree": {
+              "status": "extension",
+              "note": "The separate first-party Next.js storefront registers snapshot, query and act tools. Payment and placing the order remain with the shopper.",
+              "source": "https://github.com/spree/storefront/blob/952ad9e101c2bdb72e02f6b9a8dfb3fa34885011/README.md",
+              "value": "Storefront"
+            },
+            "saleor": {
+              "status": "preview",
+              "note": "Signett demo on Saleor Paper. An agent prepares a checkout for merchant review.",
+              "source": "https://github.com/signettai/storefront-webmcp/blob/143740ec13eedf86062c861194ad2038599fe4b6/README.md",
+              "value": "Demo"
+            },
+            "medusa": {
+              "status": "extension",
+              "note": "Independent Nuxt storefront for Medusa v2. Browser tools act within the shopper session.",
+              "source": "https://github.com/gurvancampion/nuxt-shop-medusa/blob/187a8dd3decc28bf2cd90a85bb06498a6b950fc7/README.md",
+              "value": "Storefront"
             }
           }
         },
@@ -335,18 +393,22 @@
           "cells": {
             "shopware": {
               "status": "extension",
-              "note": "The official plugin implements checkout sessions and order placement. Available payment handlers depend on the merchant configuration.",
-              "source": "https://github.com/shopware/agentic-commerce/tree/1.6.0/tests/Functional/Ucp"
+              "note": "Checkout can place orders. The plugin registers invoice, prepayment and cash-on-delivery handlers. The sales channel determines which can be used.",
+              "source": "https://github.com/shopware/agentic-commerce/blob/1.6.0/src/Resources/config/services.php"
             },
             "woo": {
               "status": "core",
               "note": "The assistant can start checkout. The documented shopping flow sends the shopper to the store to complete the order.",
-              "source": "https://woocommerce.com/document/woocommerce-ai/agentic-commerce/"
+              "source": "https://woocommerce.com/document/woocommerce-ai/agentic-commerce/",
+              "limited": true,
+              "value": "Handoff"
             },
             "magento": {
               "status": "extension",
               "note": "The sidecar hands off a prefilled cart to the storefront for payment.",
-              "source": "https://github.com/xpaysh/agentic-commerce-for-magento"
+              "source": "https://github.com/xpaysh/agentic-commerce-for-magento/blob/37aefa17321374d6fff6af867fe45df03f2826f7/src/adapter.ts",
+              "limited": true,
+              "value": "Handoff"
             },
             "medusa": {
               "status": "extension",
@@ -361,12 +423,21 @@
             "sylius": {
               "status": "extension",
               "note": "The plugin starts checkout and returns a URL for the shopper to finish.",
-              "source": "https://github.com/Sylius/McpServerPlugin"
+              "source": "https://github.com/Sylius/McpServerPlugin",
+              "limited": true,
+              "value": "Handoff"
             },
             "saleor": {
               "status": "extension",
               "note": "Nimara implements checkout creation, updates, completion and cancellation in the storefront.",
               "source": "https://github.com/mirumee/nimara-ecommerce/blob/main/apps/docs/versioned_docs/version-1.15.0/ucp-integration.md"
+            },
+            "presta": {
+              "status": "extension",
+              "note": "The xpay adapter prepares a cart and returns the storefront checkout URL for payment.",
+              "source": "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/src/adapter.ts",
+              "value": "Handoff",
+              "limited": true
             }
           }
         },
@@ -405,9 +476,9 @@
               "note": "The AI Smart Agent is part of the Enterprise offering."
             },
             "medusa": {
-              "status": "preview",
-              "source": "https://medusajs.com/kb/agentic-commerce/build-ai-shopping-assistant",
-              "note": "Medusa provides an implementation guide."
+              "status": "extension",
+              "note": "The independent Nuxt storefront includes optional shopping chat using WebMCP. Enable it with a model key in a compatible browser.",
+              "source": "https://github.com/gurvancampion/nuxt-shop-medusa/blob/187a8dd3decc28bf2cd90a85bb06498a6b950fc7/README.md"
             },
             "sylius": {
               "status": "extension",
@@ -739,8 +810,8 @@
           "cells": {
             "shopware": {
               "status": "commercial",
-              "note": "Employee management is in B2B Components on eligible plans.",
-              "source": "https://www.shopware.com/en/products/b2b-components/"
+              "note": "Employee Management supports company roles and subaccounts. Requires Shopware Commercial on Evolve or higher.",
+              "source": "https://docs.shopware.com/en/shopware-6/features/shopware-evolve/b2b-components/"
             },
             "woo": {
               "status": "extension",
@@ -781,11 +852,6 @@
               "status": "core",
               "note": "Spree core models companies, contacts and locations.",
               "source": "https://spreecommerce.org/docs/developer/core-concepts/companies"
-            },
-            "saleor": {
-              "status": "preview",
-              "note": "Saleor describes organization and customer accounts in a composable B2B solution. Multi-user access needs implementation review.",
-              "source": "https://saleor.io/solutions/b2b-commerce"
             }
           }
         },
@@ -795,8 +861,8 @@
           "cells": {
             "shopware": {
               "status": "commercial",
-              "note": "Quote management is part of B2B Components.",
-              "source": "https://www.shopware.com/en/products/b2b-components/"
+              "note": "Merchants can prepare quotes for buyers to review. Requires Shopware Commercial on Evolve or higher.",
+              "source": "https://docs.shopware.com/en/shopware-6/features/shopware-evolve/b2b-components/"
             },
             "woo": {
               "status": "extension",
@@ -828,15 +894,10 @@
               "note": "An implementation guide supplies custom models and workflows.",
               "source": "https://docs.medusajs.com/resources/examples/guides/quote-management"
             },
-            "saleor": {
-              "status": "preview",
-              "note": "Saleor describes designing a quote workflow. A packaged feature has not been verified.",
-              "source": "https://saleor.io/solutions/b2b-commerce"
-            },
             "vendure": {
               "status": "commercial",
               "note": "The commercial B2B offering supports quote requests.",
-              "source": "https://docs.vendure.io/capabilities/company-accounts"
+              "source": "https://docs.vendure.io/current/guides/capabilities/quote-requests"
             },
             "sylius": {
               "status": "commercial",
@@ -847,27 +908,22 @@
         },
         {
           "name": "Order approvals",
-          "description": "Route purchases to an authorized reviewer",
+          "description": "A reviewer at the purchasing company can approve a purchase",
           "cells": {
             "shopware": {
               "status": "commercial",
-              "note": "Order approval rules are available in B2B Components.",
-              "source": "https://www.shopware.com/en/products/b2b-components/"
+              "note": "Purchasing permissions and approval workflows are configurable. Requires Shopware Commercial on Evolve or higher.",
+              "source": "https://docs.shopware.com/en/shopware-6/features/shopware-evolve/b2b-components/"
             },
             "magento": {
               "status": "commercial",
               "note": "Company purchase orders and approvals require Adobe Commerce B2B.",
               "source": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/introduction"
             },
-            "saleor": {
-              "status": "preview",
-              "note": "The solution page describes building review and approval flows.",
-              "source": "https://saleor.io/solutions/b2b-commerce"
-            },
             "vendure": {
               "status": "commercial",
               "note": "Paid B2B plans support approval rules for company orders.",
-              "source": "https://docs.vendure.io/capabilities/company-accounts"
+              "source": "https://docs.vendure.io/capabilities/order-approvals"
             },
             "sylius": {
               "status": "commercial",
@@ -878,24 +934,19 @@
               "status": "commercial",
               "note": "The Enterprise edition adds role-based approval chains.",
               "source": "https://github.com/spree/spree"
-            },
-            "woo": {
-              "status": "extension",
-              "note": "The merchant reviews orders by role or cart contents. This does not establish a buyer-side managerial approval chain.",
-              "source": "https://woocommerce.com/products/order-approval-for-woocommerce/",
-              "value": "Merchant review",
-              "limited": true
             }
           }
         },
         {
           "name": "Buyer-specific pricing",
-          "description": "Customer, group or contract prices",
+          "description": "Group, customer or contract prices. Group-only evidence is marked separately.",
           "cells": {
             "shopware": {
               "status": "core",
-              "note": "Advanced prices use rules, including customer groups. Individual company contracts may require additional features.",
-              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductPrice"
+              "note": "Core rules support customer groups. The separate customer-specific pricing feature is in Beyond.",
+              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductPrice",
+              "value": "Core · groups",
+              "limited": true
             },
             "woo": {
               "status": "extension",
@@ -905,7 +956,9 @@
             "magento": {
               "status": "core",
               "note": "Tier pricing includes customer group scope.",
-              "source": "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Catalog/Model/Product/Attribute/Backend/Tierprice.php"
+              "source": "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Catalog/Model/Product/Attribute/Backend/Tierprice.php",
+              "value": "Core · groups",
+              "limited": true
             },
             "presta": {
               "status": "core",
@@ -915,7 +968,9 @@
             "bagisto": {
               "status": "core",
               "note": "Product prices can target a customer group.",
-              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Models/ProductCustomerGroupPrice.php"
+              "source": "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Models/ProductCustomerGroupPrice.php",
+              "value": "Core · groups",
+              "limited": true
             },
             "oro": {
               "status": "core",
@@ -925,17 +980,14 @@
             "medusa": {
               "status": "core",
               "note": "Price lists can target a customer group.",
-              "source": "https://docs.medusajs.com/resources/recipes/b2b"
-            },
-            "saleor": {
-              "status": "preview",
-              "note": "The solution guide describes custom pricing. Exact implementation depends on the project.",
-              "source": "https://saleor.io/solutions/b2b-commerce"
+              "source": "https://docs.medusajs.com/resources/recipes/b2b",
+              "value": "Core · groups",
+              "limited": true
             },
             "vendure": {
               "status": "commercial",
               "note": "Contract pricing is listed under the paid B2B offering.",
-              "source": "https://github.com/vendurehq/vendure"
+              "source": "https://docs.vendure.io/capabilities/contract-pricing"
             },
             "sylius": {
               "status": "commercial",
@@ -957,7 +1009,7 @@
       "rows": [
         {
           "name": "Background jobs",
-          "description": "Queue work outside the request path",
+          "description": "Process queued work outside the request",
           "cells": {
             "shopware": {
               "status": "core",
@@ -1008,12 +1060,6 @@
               "status": "core",
               "note": "Rails background jobs",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/deployment/background_jobs.mdx"
-            },
-            "presta": {
-              "status": "extension",
-              "note": "The Cronjobs module schedules web tasks separately. Check version support. This is a scheduler, not a durable queue.",
-              "source": "https://github.com/PrestaShopCorp/cronjobs/blob/HEAD/cronjobs.php",
-              "limited": true
             }
           }
         },
@@ -1129,8 +1175,8 @@
             },
             "presta": {
               "status": "extension",
-              "note": "Third-party Meilisearch module with product indexing. Confirm compatibility with the deployed PrestaShop version.",
-              "source": "https://github.com/Tanguy-SALMON/Module-Meili-Search-for-Prestashop"
+              "note": "The Doofinder integration connects the shop to a hosted search service. Verify plan and module compatibility.",
+              "source": "https://addons.prestashop.com/es/busquedas-filtros/30818-doofinder-search-discovery.html"
             }
           }
         },
@@ -1200,9 +1246,9 @@
             },
             "presta": {
               "status": "value",
-              "note": "Legacy module for scheduled tasks. Requires compatible module and scheduler setup.",
-              "source": "https://github.com/PrestaShopCorp/cronjobs/blob/HEAD/cronjobs.php",
-              "value": "Cron module"
+              "note": "PrestaShop documents user crontab setup on the host. This schedules tasks and does not establish a built-in queue worker.",
+              "source": "https://help-center.prestashop.com/hc/en-us/articles/16271958357394-Manage-scheduled-tasks-cronjobs",
+              "value": "Host cron"
             }
           }
         }
@@ -1878,7 +1924,7 @@
             "shopware": {
               "status": "value",
               "note": "Admin API and Store API for separate roles.",
-              "source": "https://github.com/shopware/shopware/tree/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Api",
+              "source": "https://developer.shopware.com/docs/concepts/api/",
               "value": "REST"
             },
             "woo": {
@@ -1979,13 +2025,13 @@
             },
             "medusa": {
               "status": "core",
-              "note": "The repository includes a Stripe payment provider.",
-              "source": "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/providers/payment-stripe"
+              "note": "The provider is a dependency of @medusajs/medusa. Register it and configure Stripe credentials.",
+              "source": "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/providers/payment-stripe/README.md"
             },
             "saleor": {
-              "status": "core",
-              "note": "The source includes a Stripe gateway. Check current payment app guidance before deployment.",
-              "source": "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/payment/gateways/stripe"
+              "status": "extension",
+              "note": "Saleor Commerce publishes a separate Stripe app. The older built-in Stripe plugin is deprecated.",
+              "source": "https://apps.saleor.io/apps/stripe"
             },
             "vendure": {
               "status": "extension",
@@ -2025,8 +2071,8 @@
             },
             "presta": {
               "status": "extension",
-              "note": "Separate PayPal module.",
-              "source": "https://github.com/PrestaShopCorp/paypal"
+              "note": "PrestaShop Checkout is the official module developed in partnership with PayPal.",
+              "source": "https://github.com/PrestaShopCorp/ps_checkout/blob/6ad96d476be9043e664bb460fdb4afe4d58c946c/README.md"
             },
             "bagisto": {
               "status": "core",
@@ -2109,6 +2155,18 @@
               "note": "The Finance District plugin sends callbacks to agents on order placement. This is specific to the integration.",
               "source": "https://medusajs.com/integrations/%40financedistrictmedusa-plugin-agentic-commerce",
               "value": "Agent callbacks",
+              "limited": true
+            },
+            "bagisto": {
+              "status": "extension",
+              "note": "Bagisto Automation sends signed product update events with retries. The cited plugin documents a single event.",
+              "source": "https://github.com/usman-shamim/bagisto-automation/blob/816dad29d58fbe00b1ce3951304a393942b4d774/README.md",
+              "limited": true
+            },
+            "sylius": {
+              "status": "extension",
+              "note": "Emporiqa sends product updates and order completion notifications to its configured webhook URL.",
+              "source": "https://github.com/emporiqa/sylius/blob/de0476ab62a4793bbe64968b7631238519a3e832/README.md",
               "limited": true
             }
           }
@@ -2363,7 +2421,7 @@
               "status": "value",
               "note": "Language package registrations in app/i18n/Magento. These folders do not measure translated strings. de_DE, en_US, es_ES, fr_FR, nl_NL, pt_BR, zh_Hans_CN",
               "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/i18n/Magento",
-              "value": "7 · Packages"
+              "value": "7 · Registrations"
             }
           }
         }

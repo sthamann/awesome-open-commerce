@@ -7,7 +7,7 @@
     "lang": "PHP",
     "framework": "Symfony",
     "license": "MIT",
-    "description": "Rule-driven checkout, visual page design and multiple sales channels in one admin.",
+    "description": "Shopware 6 with sales channels, visual page design and native Admin and Store API MCP endpoints (experimental in 6.7).",
     "note": "MIT covers the core. Paid plans and extensions may have different terms.",
     "licenseFile": "LICENSE"
   },
@@ -344,7 +344,7 @@
     "id": "storefront-ui",
     "name": "Storefront UI",
     "repo": "vuestorefront/storefront-ui",
-    "type": "Storefront",
+    "type": "UI library",
     "lang": "TypeScript",
     "framework": "Vue / React",
     "license": "MIT",
@@ -437,7 +437,7 @@
     "lang": "TypeScript",
     "framework": "Next.js",
     "license": "MIT",
-    "description": "A reference Next.js frontend using the Spree TypeScript SDK.",
+    "description": "Next.js storefront using the Spree SDK, with WebMCP support in compatible browsers.",
     "licenseFile": "LICENSE"
   },
   {
@@ -502,20 +502,20 @@
     "repo": "shopnex-ai/shopnex",
     "type": "Platform",
     "lang": "TypeScript",
-    "framework": "Astro",
+    "framework": "Astro storefront",
     "license": "MIT",
-    "description": "Self-host a shop with Liquid themes and a PostgreSQL backend.",
+    "description": "Liquid themes with embedded PGlite for evaluation and PostgreSQL for production.",
     "licenseFile": "LICENSE"
   },
   {
     "id": "spurt",
-    "name": "Spurtcommerce",
+    "name": "SpurtCommerce",
     "repo": "spurtcommerce/spurtcommerce",
-    "type": "Platform",
+    "type": "Backend",
     "lang": "TypeScript",
     "framework": "Node.js",
     "license": "MIT",
-    "description": "Build B2C and B2B stores on a TypeScript commerce stack.",
+    "description": "Node.js and TypeScript backend APIs for B2C and B2B commerce.",
     "licenseFile": "LICENSE"
   },
   {
@@ -537,7 +537,7 @@
     "lang": "PHP",
     "framework": "Laravel",
     "license": "MIT",
-    "description": "GP247 modules for shops with multiple vendors and stores.",
+    "description": "Laravel shop built on GP247. Multi-vendor and multi-store are separately offered Pro plugins.",
     "monogram": true,
     "licenseFile": "LICENSE"
   }

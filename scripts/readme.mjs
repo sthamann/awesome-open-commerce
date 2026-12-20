@@ -166,13 +166,13 @@ emit(
     populated +
     " of " +
     ids.length * count +
-    " cells have evidence. A dash (—) means no verified entry. Expand the notes below each editorial table for scope and setup.",
+    " cells link to evidence. A dash (—) means no verified entry. Expand the notes below each editorial table for scope and setup.",
 );
 emit(
-  "**Core** · public project &nbsp; **Add-on** · separate integration, possibly paid &nbsp; **Paid** · commercial edition or plan &nbsp; **Lab** · example or custom build &nbsp; **†** · experimental or beta &nbsp; **‡** · limited scope",
+  "**Core** · public platform or default starter &nbsp; **Add-on** · separate integration, possibly paid &nbsp; **Paid** · commercial edition or plan &nbsp; **Lab** · example or custom build &nbsp; **†** · experimental or beta &nbsp; **‡** · partial evidence or limited scope",
 );
 emit(
-  "Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware. Platform order is fixed across scorecards. There is no overall vendor ranking.",
+  "Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware. Platform order is fixed in comparison tables. The activity chart sorts by 90-day commits. There is no overall vendor ranking.",
 );
 section("agentic", "01 · Agentic commerce");
 emit(
@@ -233,16 +233,17 @@ table(
     }),
 );
 emit(
-  "Shopware’s [Agentic Commerce 1.6.0](https://github.com/shopware/agentic-commerce/tree/1.6.0) publishes a sales-channel profile at `/.well-known/ucp`. It supports REST, A2A, embedded checkout and [MCP on compatible versions](https://github.com/shopware/agentic-commerce/blob/1.6.0/docs/shopware-version-differences.md). The [protocol version](https://github.com/shopware/agentic-commerce/blob/1.6.0/src/Ucp/UcpProtocol.php) is fixed per release. The profile states what a particular store enables.",
+  "Shopware’s [Agentic Commerce 1.6.0](https://github.com/shopware/agentic-commerce/tree/1.6.0) publishes a sales-channel profile at `/.well-known/ucp`. It supports REST, A2A, embedded checkout and [MCP on compatible versions](https://github.com/shopware/agentic-commerce/blob/1.6.0/docs/shopware-version-differences.md). The [protocol version](https://github.com/shopware/agentic-commerce/blob/1.6.0/src/Ucp/UcpProtocol.php) is fixed per release. The profile states what a particular store enables. [Identity linking and tokenization](https://github.com/shopware/agentic-commerce/blob/1.6.0/src/Ucp/Capability/UcpExtensionAvailability.php) depend on registered adapters. The [bundled offline handler](https://github.com/shopware/agentic-commerce/blob/1.6.0/src/Ucp/Payment/ShopwareOfflinePaymentHandler.php) does not tokenize payment instruments.",
 );
 emit("### MCP access and checkout limits");
 
 emit(
   "- [Saleor MCP](https://github.com/saleor/saleor-mcp) exposes read-only data. [Vendure MCP](https://docs.vendure.io/current/framework/mcp-server/quick-start) separates admin permissions from shopper actions, including orders.",
   "- **Shopware** ships [Admin MCP](https://github.com/shopware/shopware/blob/v6.7.11.0/src/Core/Framework/Mcp/Controller/McpServerController.php) at `/api/_mcp` and [Store API MCP](https://github.com/shopware/shopware/blob/v6.7.12.0/src/Core/Framework/Mcp/Controller/StoreApiMcpServerController.php) at `/store-api/_mcp`. Both are experimental in 6.7. [Merchant Tools](https://github.com/shopware/SwagMcpMerchantTools) adds workflows such as bestseller reports.",
-  "- **WebMCP** for Shopware includes a [research plugin](https://github.com/agentic-commerce-lab/webmcp-plugin) for catalog and cart operations and an [independent plugin](https://github.com/R4ven/shopware-webmcp) that generates browser tools from the Store API schema. The [ACP example](https://github.com/sthamann/ACP-shopware) is an independent prototype by this directory’s maintainer.",
+  "- **WebMCP** for Shopware includes a [research plugin](https://github.com/agentic-commerce-lab/webmcp-plugin) for catalog and cart operations and an [independent plugin](https://github.com/R4ven/shopware-webmcp) that generates browser tools from the Store API schema. The [ACP integration](https://github.com/sthamann/ACP-shopware) is an independent plugin by this directory’s maintainer targeting the September 2025 API.",
   "- **WooCommerce** registers admin abilities. The [MCP Adapter or WordPress.com](https://github.com/woocommerce/woocommerce/blob/trunk/docs/features/mcp/README.md) connects them to a client. Its [AI shopping flow](https://woocommerce.com/document/woocommerce-ai/agentic-commerce/) lets the shopper finish checkout in the store.",
-  "- [Saleor’s ACP beta](https://saleor.io/blog/instant-checkout) documents a feed. [Sylius MCP](https://github.com/Sylius/McpServerPlugin) hands the shopper a checkout URL. Neither fact proves autonomous payment.",
+  "- The xpay integrations for Magento, PrestaShop and Saleor hand payment to the storefront. A checkout URL alone is insufficient evidence that an agent can settle payment.",
+  "- [Saleor’s ACP beta](https://saleor.io/blog/instant-checkout) documents a feed separately from the third-party ACP integration above. [Sylius MCP](https://github.com/Sylius/McpServerPlugin) hands the shopper a checkout URL. Neither fact proves autonomous payment.",
   "- [Medusa Cloud](https://github.com/medusajs/medusa-mcp-plugin) provides read access for operators. A [third-party Medusa plugin](" +
     agents[4].cells.medusa.source +
     ") separately advertises UCP and ACP checkout endpoints.",
@@ -273,7 +274,7 @@ graphic(
     [
       "Infrastructure",
       captions(scale.slice(0, 3), [
-        "Workers or scheduled tasks",
+        "Queue work for a worker",
         "Application or page caching",
         "Connect a dedicated search engine",
       ]),
@@ -291,12 +292,15 @@ emit(
   "**Procurement example** · A company wants several buyers to negotiate prices and a manager to approve the order. [Spree](https://github.com/spree/spree) publishes company accounts and price lists in its public project, with approval workflows in Enterprise. [Oro](https://github.com/oroinc/orocommerce) publishes the request and quote models. [Adobe B2B](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/introduction) belongs to Adobe Commerce. Its paid features are marked separately from Magento Open Source.",
 );
 emit(
-  "WooCommerce’s merchant review is distinct from approval by a manager at the buying company. Customer registration approval, purchase limits and the ability to save a draft are insufficient evidence of order approval.",
+  "Approvals require review by someone at the buying company. [WooCommerce merchant approval](https://woocommerce.com/products/order-approval-for-woocommerce/) covers the seller’s review. [Saleor’s B2B overview](https://saleor.io/solutions/b2b-commerce) outlines possible workflows without specifying an implementation for these four criteria.",
+);
+emit(
+  "Group pricing is marked separately from negotiated account prices. Shopware core can match a [customer group](https://github.com/shopware/shopware/blob/v6.7.17.1/src/Core/Checkout/Customer/Rule/CustomerGroupRule.php). Its dedicated [customer-specific pricing](https://docs.shopware.com/en/shopware-6/features/shopware-beyond/customer-specific-pricing/) requires Beyond.",
 );
 section("scale", "04 · Scalability");
 grid(["Async jobs", "Cache", "External search", "Job infrastructure"], scale);
 emit(
-  "A scheduled task runs at intervals. A separate worker can process a backlog while the shop serves requests. External search can move queries off the transactional database. Each introduces its own operating cost.",
+  "PrestaShop [retired its webcron service](https://cron.prestashop.com/) in December 2025. Host cron schedules tasks at intervals. A separate worker can process a backlog while the shop serves requests. External search can move queries off the transactional database. Each introduces its own operating cost.",
 );
 emit(
   "**No throughput ranking.** Requests per second depend on product count, pricing rules, cache state, write volume, hardware and latency targets. These rows document mechanisms. No common load test was performed.",
@@ -312,7 +316,7 @@ grid(
   maint,
 );
 emit(
-  "GitHub data is refreshed on Mondays. The selected branch includes merges and automation. Repositories that squash changes, mirror other systems or publish in batches can look less busy. “GitHub release” means the release GitHub marks as latest, which may be older than a tag or include preview code.",
+  "The GitHub refresh is scheduled for Mondays. The selected branch includes merges and automation. Repositories that squash changes, mirror other systems or publish in batches can look less busy. “GitHub release” means the release GitHub marks as latest, which may be older than a tag or include preview code.",
 );
 section("company", "06 · Company and analyst coverage");
 grid(["Steward", "Core license", "Gartner 2026", "Commercial offer"], company);
@@ -327,6 +331,9 @@ grid(["Stars", "Forks", "PR authors¹", "Community"], community);
 emit(
   "¹ Number of distinct GitHub user accounts on PRs merged within 90 days among each repository’s 100 most recently updated merged PRs. GitHub bot accounts are excluded. This is a sample. Stars measure interest. They reveal little about the number of active merchants.",
 );
+emit(
+  "Stars belong to a single repository. [Shopware 6 moved from shopware/platform](https://www.shopware.com/de/news/shopware-github-repository-will-move/) to shopware/shopware in 2023. [Shopware 5](https://github.com/shopware5/shopware) has its own history. The same account can star both. We report only the linked repository for each platform and never sum stars across repositories.",
+);
 section("ecosystem", "08 · Ecosystem");
 grid(["Language", "Framework", "Catalog", "Extension model"], ecosystem);
 emit(
@@ -340,7 +347,7 @@ emit(
 section("integrations", "10 · Integrations");
 grid(["API example", "Stripe", "PayPal", "Webhooks"], integrations);
 emit(
-  "Each API cell shows one integration surface. The webhook column requires outbound delivery to an external URL. In-process events alone do not qualify. Payment providers still require merchant accounts, region checks and credentials.",
+  "Each API cell shows one integration surface. The webhook column requires outbound delivery to an external URL. A connector limited to its own service or one event is marked ‡. In-process events alone do not qualify. Payment providers still require merchant accounts, region checks and credentials. Saleor [deprecated its built-in Stripe plugin](https://docs.saleor.io/developer/app-store/legacy-plugins/stripe) in favor of its app.",
 );
 section("translations", "11 · Translations and currencies");
 grid(
@@ -464,7 +471,7 @@ section("method", "Methodology and contributions");
 for (const [k, v] of Object.entries(definitions))
   emit("**" + labels[k] + "** · " + v);
 emit(
-  "Each result records one documented implementation path. A link can point to source code, a vendor document, a module listing or a working example. No independent production certification is implied. Project repositories may contain multiple editions. An unverified cell never counts as a rejection.",
+  "Each result records one documented implementation path. A separate storefront counts as an add-on. A limited checkout entry may only hand the buyer a URL. An unmarked entry carries no stability guarantee. A link can point to source code, a vendor document, a module listing or a working example. No independent production certification is implied. Project repositories may contain multiple editions. An unverified cell never counts as a rejection.",
 );
 emit(
   "**[Full evidence with notes](data/scorecard.json)** · [Project data](data/projects.json) · [GitHub snapshot](data/github.json) · [Suggest a project](" +
