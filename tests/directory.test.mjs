@@ -159,3 +159,59 @@ test("graphics are self-contained and use the same platform labels as the tables
     }
   }
 });
+
+test("delivery, maturity and limited scope survive generation", () => {
+  const agents = sections.find((s) => s.id === "agents").rows;
+  const row = (name) => agents.find((r) => r.name === name).cells;
+  for (const name of ["Merchant MCP server", "Storefront MCP"]) {
+    assert.equal(row(name).shopware.status, "core");
+    assert.equal(row(name).shopware.experimental, true);
+  }
+  assert.equal(row("WebMCP").shopware.status, "extension");
+  assert.equal(row("UCP").shopware.status, "extension");
+  assert.equal(row("UCP").presta.limited, true);
+  assert.equal(row("Merchant MCP server").woo.status, "extension");
+  const svg = read("assets/agentic.svg");
+  for (const flag of ["†", "‡"]) {
+    const key = flag === "†" ? "experimental" : "limited";
+    const flagged = agents
+      .flatMap((r) => Object.values(r.cells))
+      .filter((c) => c[key]);
+    assert.equal(svg.split(flag).length - 1, flagged.length + 1);
+    for (const c of flagged) {
+      assert.equal(c[key], true);
+      const suffix = (c.experimental ? "†" : "") + (c.limited ? "‡" : "");
+      assert.ok(
+        doc
+          .split("\n")
+          .some(
+            (line) =>
+              line.startsWith("- [") &&
+              line.includes(suffix + "](" + c.source + ")"),
+          ),
+      );
+    }
+  }
+});
+
+test("UCP detail table covers exactly the sourced implementations", () => {
+  const ucp = sections
+    .find((s) => s.id === "agents")
+    .rows.find((r) => r.name === "UCP");
+  const table = doc.split("\n\n").find((t) => t.startsWith("| UCP platform |"));
+  assert.equal(table.split("\n").length, Object.keys(ucp.cells).length + 2);
+  for (const [id, c] of Object.entries(ucp.cells))
+    assert.ok(
+      table
+        .split("\n")
+        .some(
+          (line) =>
+            line.includes(projectName(id)) &&
+            line.includes(c.source) &&
+            line.endsWith(c.note + " |"),
+        ),
+    );
+  function projectName(id) {
+    return "[**" + catalog[id].name + "**]";
+  }
+});

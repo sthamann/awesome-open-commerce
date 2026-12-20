@@ -23,18 +23,18 @@ export const labels = {
   core: "Built-in",
   extension: "Add-on",
   commercial: "Commercial",
-  preview: "Preview / custom",
+  preview: "Example / custom",
   unknown: "Unverified",
   value: "Details",
 };
 export const definitions = {
-  core: "Included in the public project. Some capabilities still need configuration, infrastructure or an external account.",
+  core: "Included in the public platform or its default starter. Some capabilities still need configuration, infrastructure or an external account.",
   extension:
     "A separately installed module, app or connector. It may be third-party or paid. Check the linked project for compatibility.",
   commercial:
     "The documented route uses a commercial edition, hosted service or plan outside the public core.",
   preview:
-    "An experiment, beta, limited prototype or development guide. Production support has not been established.",
+    "A prototype, guide or custom implementation. A separately documented beta can also ship in core or as an add-on.",
   unknown:
     "No sufficiently specific evidence was recorded for this criterion. This does not imply the feature is missing.",
 };

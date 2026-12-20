@@ -116,6 +116,14 @@ export function matrix(title, parts) {
       cy = i < 3 ? 140 : 175;
     a += shape(k, x, cy) + t(x + 18, cy + 6, labels[k], 16, 500);
   });
+  const experimental = parts.some(([, rows]) =>
+    rows.some((r) => ids.some((id) => r.cells[id]?.experimental)),
+  );
+  const limited = parts.some(([, rows]) =>
+    rows.some((r) => ids.some((id) => r.cells[id]?.limited)),
+  );
+  if (experimental) a += t(210, 111, "† Preview", 14, 600, sub);
+  if (limited) a += t(288, 111, "‡ Limited", 14, 600, sub);
   ids.forEach((id, i) => {
     const x = x0 + w * (i + 0.5);
     a += t(
@@ -153,6 +161,10 @@ export function matrix(title, parts) {
           x0 + w * (i + 0.5),
           y + 29,
         );
+        const cell = r.cells[id];
+        const flags =
+          (cell?.experimental ? "†" : "") + (cell?.limited ? "‡" : "");
+        if (flags) a += t(x0 + w * (i + 0.5) + 13, y + 23, flags, 16, 700, ink);
       });
       y += 59;
     }

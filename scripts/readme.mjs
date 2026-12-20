@@ -41,7 +41,12 @@ const mark = {
 const render = (r, id) => {
   const v = r.cells[id];
   if (!v) return "—";
-  return link(v.value || mark[v.status], v.source, v.note);
+  const label = v.value || mark[v.status];
+  return link(
+    label + (v.experimental ? "†" : "") + (v.limited ? "‡" : ""),
+    v.source,
+    v.note,
+  );
 };
 function table(headers, rows) {
   if (rows.some((r) => r.length !== headers.length))
@@ -54,6 +59,31 @@ function grid(headers, rows) {
     ["Platform", ...headers],
     ids.map((k) => [project(k), ...rows.map((r) => render(r, k))]),
   );
+  const editorial = rows.filter((r) => !r.metric);
+  if (!editorial.length) return;
+  emit("<details><summary>Implementation notes and sources</summary>");
+  for (const id of ids) {
+    const notes = editorial
+      .filter((r) => r.cells[id])
+      .map((r) => {
+        const c = r.cells[id];
+        const kind = c.status === "value" ? "" : " · " + mark[c.status];
+        return (
+          "- " +
+          link(
+            r.name +
+              kind +
+              (c.experimental ? "†" : "") +
+              (c.limited ? "‡" : ""),
+            c.source,
+          ) +
+          " — " +
+          clean(c.note)
+        );
+      });
+    if (notes.length) emit("**" + catalog[id].name + "**", "", ...notes);
+  }
+  emit("</details>");
 }
 function section(id, name) {
   emit('<a id="' + id + '"></a>', "", "## " + name);
@@ -136,17 +166,17 @@ emit(
     populated +
     " of " +
     ids.length * count +
-    " cells have evidence. A dash (—) means we could not verify the feature.",
+    " cells have evidence. A dash (—) means no verified entry. Expand the notes below each editorial table for scope and setup.",
 );
 emit(
-  "**Core** · public project &nbsp; **Add-on** · separate integration, possibly paid &nbsp; **Paid** · commercial edition or plan &nbsp; **Lab** · preview or custom build",
+  "**Core** · public project &nbsp; **Add-on** · separate integration, possibly paid &nbsp; **Paid** · commercial edition or plan &nbsp; **Lab** · example or custom build &nbsp; **†** · experimental or beta &nbsp; **‡** · limited scope",
 );
 emit(
-  "Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware. The order of columns is fixed across scorecards. There is no overall vendor ranking.",
+  "Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware. Platform order is fixed across scorecards. There is no overall vendor ranking.",
 );
 section("agentic", "01 · Agentic commerce");
 emit(
-  "A merchant assistant can read orders while a shopper still has no way to add a product to a cart. The comparison separates the two roles and shows which protocols are documented.",
+  "Admin MCP lets an assistant work for a merchant. Storefront MCP serves shoppers. WebMCP exposes tools inside a browser session. An agent that starts checkout may still need the shopper to finish payment.",
 );
 graphic(
   "agentic",
@@ -181,15 +211,37 @@ graphic(
 );
 emit("### Tools and discovery");
 grid(
-  ["Admin MCP", "Shop MCP", "Coding", "Feeds", "Assistant"],
+  ["Admin MCP", "Storefront MCP", "Coding", "Feeds", "Assistant"],
   select(agents, [0, 1, 2, 3, 9]),
 );
 emit("### Protocols and checkout");
-grid(["UCP", "ACP", "WebMCP", "MCP Apps", "Checkout"], agents.slice(4, 9));
-emit("**What the labels hide**");
+grid(
+  ["UCP", "ACP", "WebMCP", "MCP Apps", "Start checkout"],
+  agents.slice(4, 9),
+);
+emit("### UCP coverage");
+emit(
+  "The published integrations differ in scope. Each entry describes the linked implementation. Payment availability depends on the shop, provider and connecting service.",
+);
+table(
+  ["UCP platform", "Integration", "Documented scope"],
+  ids
+    .filter((id) => agents[4].cells[id])
+    .map((id) => {
+      const cell = agents[4].cells[id];
+      return [project(id), render(agents[4], id), clean(cell.note)];
+    }),
+);
+emit(
+  "Shopware’s [Agentic Commerce 1.6.0](https://github.com/shopware/agentic-commerce/tree/1.6.0) publishes a sales-channel profile at `/.well-known/ucp`. It supports REST, A2A, embedded checkout and [MCP on compatible versions](https://github.com/shopware/agentic-commerce/blob/1.6.0/docs/shopware-version-differences.md). The [protocol version](https://github.com/shopware/agentic-commerce/blob/1.6.0/src/Ucp/UcpProtocol.php) is fixed per release. The profile states what a particular store enables.",
+);
+emit("### MCP access and checkout limits");
+
 emit(
   "- [Saleor MCP](https://github.com/saleor/saleor-mcp) exposes read-only data. [Vendure MCP](https://docs.vendure.io/current/framework/mcp-server/quick-start) separates admin permissions from shopper actions, including orders.",
-  "- [WooCommerce UCP](https://woocommerce.com/document/woocommerce-ai/agentic-commerce/) requires activation and compatible payment onboarding. [Shopware UCP](https://github.com/shopware/agentic-commerce) ships separately. Its [ACP example](https://github.com/sthamann/ACP-shopware) is an independent prototype by this directory’s maintainer.",
+  "- **Shopware** ships [Admin MCP](https://github.com/shopware/shopware/blob/v6.7.11.0/src/Core/Framework/Mcp/Controller/McpServerController.php) at `/api/_mcp` and [Store API MCP](https://github.com/shopware/shopware/blob/v6.7.12.0/src/Core/Framework/Mcp/Controller/StoreApiMcpServerController.php) at `/store-api/_mcp`. Both are experimental in 6.7. [Merchant Tools](https://github.com/shopware/SwagMcpMerchantTools) adds workflows such as bestseller reports.",
+  "- **WebMCP** for Shopware includes a [research plugin](https://github.com/agentic-commerce-lab/webmcp-plugin) for catalog and cart operations and an [independent plugin](https://github.com/R4ven/shopware-webmcp) that generates browser tools from the Store API schema. The [ACP example](https://github.com/sthamann/ACP-shopware) is an independent prototype by this directory’s maintainer.",
+  "- **WooCommerce** registers admin abilities. The [MCP Adapter or WordPress.com](https://github.com/woocommerce/woocommerce/blob/trunk/docs/features/mcp/README.md) connects them to a client. Its [AI shopping flow](https://woocommerce.com/document/woocommerce-ai/agentic-commerce/) lets the shopper finish checkout in the store.",
   "- [Saleor’s ACP beta](https://saleor.io/blog/instant-checkout) documents a feed. [Sylius MCP](https://github.com/Sylius/McpServerPlugin) hands the shopper a checkout URL. Neither fact proves autonomous payment.",
   "- [Medusa Cloud](https://github.com/medusajs/medusa-mcp-plugin) provides read access for operators. A [third-party Medusa plugin](" +
     agents[4].cells.medusa.source +
@@ -221,7 +273,7 @@ graphic(
     [
       "Infrastructure",
       captions(scale.slice(0, 3), [
-        "Process work outside the request",
+        "Workers or scheduled tasks",
         "Application or page caching",
         "Connect a dedicated search engine",
       ]),
@@ -239,12 +291,12 @@ emit(
   "**Procurement example** · A company wants several buyers to negotiate prices and a manager to approve the order. [Spree](https://github.com/spree/spree) publishes company accounts and price lists in its public project, with approval workflows in Enterprise. [Oro](https://github.com/oroinc/orocommerce) publishes the request and quote models. [Adobe B2B](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/introduction) belongs to Adobe Commerce. Its paid features are marked separately from Magento Open Source.",
 );
 emit(
-  "Customer registration approval, purchase limits and the ability to save a draft are insufficient evidence of order approval.",
+  "WooCommerce’s merchant review is distinct from approval by a manager at the buying company. Customer registration approval, purchase limits and the ability to save a draft are insufficient evidence of order approval.",
 );
 section("scale", "04 · Scalability");
 grid(["Async jobs", "Cache", "External search", "Job infrastructure"], scale);
 emit(
-  "The relevant question is where work runs when traffic grows. A separate worker can process a backlog while the shop serves requests. External search can move queries off the transactional database. Each introduces its own operating cost.",
+  "A scheduled task runs at intervals. A separate worker can process a backlog while the shop serves requests. External search can move queries off the transactional database. Each introduces its own operating cost.",
 );
 emit(
   "**No throughput ranking.** Requests per second depend on product count, pricing rules, cache state, write volume, hardware and latency targets. These rows document mechanisms. No common load test was performed.",
@@ -265,7 +317,7 @@ emit(
 section("company", "06 · Company and analyst coverage");
 grid(["Steward", "Core license", "Gartner 2026", "Commercial offer"], company);
 emit(
-  "¹ **Scope matters.** The [Gartner® Magic Quadrant™ for Digital Commerce Platforms](https://www.gartner.com/en/documents/8518677) dated October 19, 2026 covers vendors. The [public position summary](https://www.bestit.de/de/insights/gartner-magic-quadrant-2026) describes Adobe as a Leader. Magento Open Source has no separate placement. “Not listed” means absent from the 14 vendor profiles in the public index. It is not a negative assessment or a statement about honorable mentions.",
+  "¹ **Scope matters.** The [Gartner® Magic Quadrant™ for Digital Commerce Platforms](https://www.gartner.com/en/documents/8518677) dated October 19, 2026 covers vendors. The [public position summary](https://www.bestit.de/de/insights/gartner-magic-quadrant-2026) describes Adobe as a Leader. Magento Open Source has no separate placement. “Not listed” means absent from the 14 placements in that summary. It is not a negative assessment or a statement about honorable mentions.",
 );
 emit(
   "The steward column names the project team or sponsor. License labels describe the public core. Check [Medusa’s enterprise exclusions](https://github.com/medusajs/medusa/blob/HEAD/LICENSE), [Vendure’s dual license](https://github.com/vendurehq/vendure/blob/HEAD/LICENSE.md) and [PrestaShop’s module terms](https://github.com/PrestaShop/PrestaShop/blob/HEAD/LICENSE.md) when evaluating an edition.",

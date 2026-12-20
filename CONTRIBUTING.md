@@ -13,8 +13,10 @@ Each cell in [data/scorecard.json](data/scorecard.json) describes one route a te
 | `core` | The public project contains the implementation. Name any external infrastructure it needs. |
 | `extension` | A separate module or connector provides it. Mention the publisher and known fees. |
 | `commercial` | The documented implementation requires a paid edition, plan or service. |
-| `preview` | A beta, prototype or custom build illustrates the approach. Explain the limitation. |
+| `preview` | A guide, prototype or custom build illustrates the approach. Explain the limitation. |
 | `value` | A short factual label, such as a framework or partner name. Include the `value` field. |
+
+Keep delivery and maturity separate. Mark a shipped beta with `experimental: true` alongside its delivery status. Use `limited: true` when only part of the criterion is evidenced, such as a feed without transactions. Explain the scope in the note.
 
 All populated cells require a concise `note` and an HTTPS `source`. Leave the platform key absent if evidence is missing. Cite analyst coverage by year and vendor, and keep it separate from open-source edition features. Leave copyrighted report graphics with their publisher.
 
