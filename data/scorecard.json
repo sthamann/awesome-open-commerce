@@ -1282,6 +1282,12 @@
               "status": "extension",
               "note": "The Doofinder integration connects the shop to a hosted search service. Verify plan and module compatibility.",
               "source": "https://addons.prestashop.com/es/busquedas-filtros/30818-doofinder-search-discovery.html"
+            },
+            "veyndo": {
+              "status": "extension",
+              "note": "The Algolia connector submits up to 50 selected catalog records per request. It does not automatically sync the full catalog or confirm indexing completion.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/service-integrations.md",
+              "limited": true
             }
           }
         },
