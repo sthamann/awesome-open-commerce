@@ -1,8 +1,8 @@
-![Open Commerce · 49 commerce projects · 12 detailed platform comparisons · 50 criteria](assets/cover.svg)
+![Open Commerce · 49 commerce projects · 12 detailed platform comparisons · 171 criteria](assets/cover.svg)
 
 # Awesome Open Commerce
 
-**[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)
+**[Full comparison](#comparison)** &nbsp; / &nbsp; **[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)
 
 Which platforms let an AI agent start checkout? Where can a buyer negotiate a quote? How active is the project? Compare open-source commerce platforms and extensions, with [source-available projects](#source-available) labeled separately.
 
@@ -15,11 +15,58 @@ Which platforms let an AI agent start checkout? Where can a buyer negotiate a qu
 | [03 · B2B capabilities](#b2b) | [07 · Community](#community) | [11 · Translations](#translations) |
 | [04 · Scalability](#scale) | [08 · Ecosystem](#ecosystem) | [12 · Project directory](#directory) |
 
-**Click a value for its source.** 544 of 600 cells link to evidence. A dash (—) in a scorecard means no verified entry. Expand the notes below each editorial table for scope and setup.
+**50 quick checks** · Click a value for its source. 544 of 600 cells link to evidence. A dash (—) in a scorecard means no verified entry. Expand the notes below each editorial table for scope and setup.
 
 **Core** · public platform or default starter &nbsp; **Add-on** · separate integration, possibly paid &nbsp; **Paid** · commercial edition or plan &nbsp; **Lab** · example or custom build &nbsp; **†** · experimental or beta &nbsp; **‡** · partial evidence or limited scope
 
 Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware and creator of Veyndo. Scorecards list platforms alphabetically. The activity chart sorts by 90-day commits.
+
+<a id="comparison"></a>
+
+## Compare complex commerce platforms
+
+**171 criteria across 12 platforms** · 1,071 of 2,052 fields link to evidence. The 50 quick checks are included. Missing evidence is shown as a dash. [Six commercial alternatives](guide/commercial.md) have a separate comparison.
+
+| Chapter | Checks | What to test |
+| --- | --- | --- |
+| [Agentic commerce](guide/agents.md) | 22 | Can an agent discover a product, submit a cart and read the resulting order? |
+| [Core commerce](guide/core.md) | 15 | Trace a discounted order from cart to shipment, refund and return. |
+| [Complex commerce](guide/complex.md) | 18 | Try a distributor with two brands, three markets and shared inventory. |
+| [B2B purchasing](guide/b2b.md) | 15 | Have a branch buyer request a quote and submit a purchase order above their spending limit. |
+| [Extensibility](guide/extensions.md) | 14 | Add a customer field and a checkout validation, then upgrade. |
+| [Enterprise readiness](guide/enterprise.md) | 15 | Request the edition, contract and operating procedures for a recovery exercise, an access review and a high-volume import. |
+| [Ecosystem and adoption](guide/ecosystem.md) | 12 | Check the local implementation market and the upgrade path for required extensions. |
+| [Integrations](guide/integrations.md) | 30 | Confirm version, publisher, fees and data direction. |
+| [Engineering and maintenance](guide/engineering.md) | 12 | Look for recent releases and active reviewers. |
+| [Company and market position](guide/company.md) | 10 | Identify the contracting entity, licensing boundaries and public track record. |
+| [Internationalization](guide/international.md) | 8 | Run one catalog across two currencies, translated URLs and country-specific tax settings. |
+
+![Selected capabilities for complex commerce](assets/complex.svg)
+
+### Ecosystem and adoption
+
+Counts use each directory’s own units. For example, Shopware lists 234 public agency results and [reports 1,200+ partner agencies worldwide](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/). [Counting methods and release examples](guide/ecosystem.md) · Reviewed 2026-12-21.
+
+| Project | Catalog | Version filter | Partners | Live stores · Store Leads |
+| --- | --- | --- | --- | --- |
+| Bagisto | [225 extension URLs](https://bagisto.com/extensions-sitemap.xml) | — | [70 website links across partner types](https://bagisto.com/en/partners/) | — |
+| Magento | [Shared Adobe catalog](https://commercemarketplace.adobe.com/sitemap.xml) | — | — | [97,673 · Dec 11 2026](https://storeleads.app/reports/magento) |
+| Medusa | [202 integration links](https://medusajs.com/integrations/) | — | [28 expert cards](https://medusajs.com/experts) | — |
+| OroCommerce | — | — | — | [59 · Jul 31 2026](https://storeleads.app/reports/oro) |
+| PrestaShop | [2,400+ modules](https://prestashop.com/discover-prestashop/) | — | — | [136,733 · Dec 11 2026](https://storeleads.app/reports/prestashop) |
+| Saleor | [27 app links](https://apps.saleor.io/) | — | [14 partner profiles](https://saleor.io/partners) | — |
+| Shopware | [3,838 extensions](https://store.shopware.com/en/extensions/) | [3,337 for 6.7.17.1](https://store.shopware.com/en/extensions/?properties=83878240c0ace36ff6101da6b6672acb) | [234 agency results](https://www.shopware.com/en/partner/agencies/) | [29,804 · Dec 11 2026](https://storeleads.app/reports/shopware) |
+| Spree | — | — | — | [1,237 · Jul 24 2026](https://storeleads.app/reports/spreecommerce) |
+| Sylius | [568 plugins](https://addons.sylius.com/en_US/taxons/plugins) | [115 for 2.3](https://addons.sylius.com/en_US/taxons/plugins) | [75 worldwide](https://sylius.com/) | — |
+| Vendure | [47 plugins](https://docs.vendure.io/plugins) | — | [24 partners](https://vendure.io/partners) | — |
+| Veyndo | [40 bundled app manifests](https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/app-library.md) | — | — | — |
+| WooCommerce | [1,632 product URLs incl. themes](https://woocommerce.com/sitemap.xml) | — | [184 partners](https://woocommerce.com/development-services/) | [4,311,835 · Dec 11 2026](https://storeleads.app/reports/woocommerce) |
+
+![Declared extension compatibility](assets/depth.svg)
+
+![GitHub stars and detected live stores](assets/adoption.svg)
+
+The chart uses the four projects with Store Leads reports for the same December date. Headless systems can be hard to detect. [Other reports, publishers and BuiltWith estimates](guide/ecosystem.md) · [Repository timeline](guide/company.md).
 
 <a id="use-cases"></a>
 

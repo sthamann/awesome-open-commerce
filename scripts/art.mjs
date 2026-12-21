@@ -1,10 +1,11 @@
+import guide from "../data/guide.json" with { type: "json" };
 import {
   ids,
+  sections,
   directory,
   catalog,
   asOf,
   reviewed,
-  count,
   labels,
   date,
 } from "./model.mjs";
@@ -67,7 +68,7 @@ export function cover() {
  ${t(50, 153, "Open Commerce", 77, 700, white, "start", 'letter-spacing="-3.7"')}
  ${t(54, 201, "E-commerce platforms, side by side.", 27, 400, "#d7dcf3")}
  ${rect(55, 238, 551, 1, "#434768")}
- ${t(55, 282, directory.length + " projects", 22, 700, white)}${t(198, 282, "/", 22, 400, "#7c80a7")}${t(231, 282, ids.length + " platforms", 22, 700, white)}${t(407, 282, "/", 22, 400, "#7c80a7")}${t(440, 282, count + " criteria", 22, 700, white)}
+ ${t(55, 282, directory.length + " projects", 22, 700, white)}${t(198, 282, "/", 22, 400, "#7c80a7")}${t(231, 282, ids.length + " platforms", 22, 700, white)}${t(407, 282, "/", 22, 400, "#7c80a7")}${t(440, 282, guide.chapters.flatMap((s) => s.rows).length + " criteria", 22, 700, white)}
  <g transform="translate(920 164)">
  <path d="M-267 30 -202-4 -253-32 -184-68 M195 52 260 19 200-13 258-43 M-190 100 -143 75 M130-87 192-119" stroke="#837ae1" stroke-width="2" stroke-dasharray="5 6" fill="none"/>
  ${tile(42, "#6655e8", "#4635a0", "#8272ff")}${tile(8, "#a69bfc", "#685bd6", "#c3bcff")}${tile(-26, "#eeeefe", "#b5b4dd", "#fefeff")}
@@ -87,11 +88,7 @@ export function cover() {
  <path d="M156-63 203-88v48l-47 25Z" fill="#ffd18c"/><path d="m168-48 9 5 15-27" fill="none" stroke-width="4"/>
  <path d="M-188 29l-34-18v38l34 18 34-18V11Z" fill="#aa9bff"/><path d="M-222 11l34-18 34 18-34 18Z" fill="#ddd9ff"/><path d="M-188 29v38" fill="none"/>
  </g></g>`;
-  return svg(
-    "Open Commerce · A commerce platform directory",
-    330,
-    art,
-  );
+  return svg("Open Commerce · A commerce platform directory", 330, art);
 }
 export function matrix(title, parts) {
   const x0 = 365,
@@ -203,4 +200,172 @@ export function activityChart() {
       t(1155, y + 19, s.quarter, 19, 700, ink, "end");
   });
   return svg("Commits to the default branch by time window", h, a);
+}
+
+function frame(title, subtitle, h, body) {
+  return svg(
+    title,
+    h,
+    rect(0, 0, 1200, h, paper, 18) +
+      t(36, 47, title, 30, 700, ink) +
+      t(36, 82, subtitle, 18, 400, sub) +
+      body,
+  );
+}
+export function adoption(reports) {
+  const keys = ids.filter((k) => reports[k]?.[0].endsWith("Dec 11 2026"));
+  const stars = (k) => catalog[k].stats.stars;
+  const stores = (k) => parseInt(reports[k][0].replaceAll(",", ""));
+  let body =
+    t(280, 133, "GitHub stars · " + date(asOf), 19, 700, violet) +
+    t(725, 133, "Live stores · 11 Dec 2026", 19, 700, "#087f68");
+  for (const [i, k] of keys.entries()) {
+    const y = 165 + i * 56;
+    body += t(36, y + 17, catalog[k].name, 20, 600, ink);
+    for (const [x, measure, color] of [
+      [280, stars, violet],
+      [725, stores, "#087f68"],
+    ]) {
+      const w = (308 * measure(k)) / Math.max(...keys.map(measure));
+      body +=
+        rect(x, y, 308, 20, "#eff2f8", 4) +
+        rect(x, y, w, 20, color, Math.min(w / 2, 4)) +
+        t(
+          x + 425,
+          y + 17,
+          measure(k).toLocaleString("en-US"),
+          18,
+          600,
+          ink,
+          "end",
+        );
+    }
+  }
+  return frame(
+    "Developer interest and storefront adoption",
+    "Each column has its own linear scale. Store Leads estimates can include multiple stores per merchant.",
+    165 + 56 * keys.length,
+    body,
+  );
+}
+export function depth(eco) {
+  let body = "";
+  const keys = ids.filter((k) => eco[7].links[k]);
+  for (const [i, k] of keys.entries()) {
+    const a = eco[6].links[k][0],
+      b = eco[7].links[k][0],
+      parse = (s) => parseInt(s.replaceAll(",", ""));
+    const y = 118 + i * 73;
+    body +=
+      t(36, y + 19, catalog[k].name, 20, 600, ink) +
+      rect(221, y, 570, 25, muted, 6) +
+      rect(221, y, (570 * parse(b)) / parse(a), 25, "#087f68", 6) +
+      t(819, y + 18, b + " of " + a, 17, 600, ink);
+  }
+  return frame(
+    "Declared version compatibility",
+    "Share of each catalog tagged for the indicated version on 21 Dec 2026. Check release history separately.",
+    120 + keys.length * 73,
+    body,
+  );
+}
+export function timeline(links) {
+  let body = "";
+  const sorted = [...ids].sort((a, b) =>
+    links[a][0].localeCompare(links[b][0]),
+  );
+  const x = (year) => 226 + 43 * (year - 2008);
+  for (let yr = 2008; yr <= 2026; yr += 3)
+    body +=
+      rect(x(yr), 127, 1, 411, muted) +
+      t(x(yr), 116, yr, 15, 500, sub, "middle");
+  sorted.forEach((k, i) => {
+    const y = 145 + 34 * i,
+      d = links[k][0],
+      xx = x(+d.slice(0, 4) + (+d.slice(5, 7) - 1) / 12);
+    body +=
+      t(36, y + 6, catalog[k].name, 18, 600, ink) +
+      rect(226, y - 2, xx - 226, 4, "#dbd6ff", 2) +
+      '<circle cx="' +
+      xx +
+      '" cy="' +
+      y +
+      '" r="7" fill="' +
+      violet +
+      '"/>' +
+      t(1160, y + 6, d, 17, 500, ink, "end");
+  });
+  return frame(
+    "When each GitHub repository was created",
+    "Dates refer to the current repository. Product history and previous generations may go back further.",
+    556,
+    body,
+  );
+}
+export function complexMap(chapters, cell) {
+  const rows = chapters.flatMap((s) => s.rows);
+  const cols = [
+    "Multiple channels",
+    "Multiple stock locations",
+    "Company accounts",
+    "Negotiated quotes",
+    "Order approvals",
+    "Buyer-specific pricing",
+    "Workflow orchestration",
+    "Inventory reservations",
+  ].map((n) => rows.find((r) => r.name === n));
+  const captions = [
+    "Channels",
+    "Locations",
+    "Accounts",
+    "Quotes",
+    "Approvals",
+    "Pricing",
+    "Workflows",
+    "Reserves",
+  ];
+  let body = "";
+  cols.forEach((r, j) => {
+    const x = 251 + 120 * j;
+    body += t(x, 125, captions[j], 17, 600, ink, "middle");
+    ids.forEach((k, i) => {
+      const y = 158 + 35 * i,
+        c = cell(r, k);
+      if (!j)
+        body +=
+          rect(22, y - 20, 1156, 34, i % 2 ? "#f4f6fb" : paper) +
+          t(36, y + 5, catalog[k].name, 17, 600, ink);
+      const kind = sections.flatMap((s) => s.rows)[r.base]?.cells[k]?.status;
+      const label =
+        {
+          core: "Core",
+          extension: "Add-on",
+          commercial: "Paid",
+          preview: "Lab",
+        }[kind] ||
+        c?.[0] ||
+        "—";
+      body += t(
+        x,
+        y + 5,
+        label + (c?.[0].endsWith("‡") ? "‡" : ""),
+        16,
+        600,
+        !c
+          ? "#8891a2"
+          : kind === "commercial"
+            ? "#995006"
+            : kind === "core"
+              ? "#087f68"
+              : violet,
+        "middle",
+      );
+    });
+  });
+  return frame(
+    "Complex commerce · selected evidence",
+    "File and Docs identify implementation leads. A dash means unverified. ‡ marks limited scope. See the linked chapters for details.",
+    581,
+    body,
+  );
 }

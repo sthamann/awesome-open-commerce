@@ -1,0 +1,3938 @@
+{
+  "commercial": {
+    "shopify": "Shopify",
+    "adobe": "Adobe Commerce",
+    "ct": "commercetools",
+    "bc": "BigCommerce",
+    "scayle": "SCAYLE",
+    "sf": "Salesforce Commerce Cloud"
+  },
+  "chapters": [
+    {
+      "id": "agents",
+      "title": "Agentic commerce",
+      "question": "Can an agent discover a product, submit a cart and read the resulting order? Verify who can authorize payment and revoke access.",
+      "rows": [
+        {
+          "base": 0,
+          "name": "Merchant MCP server",
+          "links": {
+            "ct": [
+              "Commerce MCP",
+              "https://docs.commercetools.com/dev-tooling/mcp/commerce-mcp"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/api-reference/mcp/store-management"
+            ]
+          }
+        },
+        {
+          "base": 1,
+          "name": "Storefront MCP",
+          "links": {
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/dev-tooling/mcp/shopper-mcp"
+            ],
+            "sf": [
+              "Docs",
+              "https://developer.salesforce.com/docs/commerce/sfra/guide/agentic-mcp-shopper-tools-quick-start.html"
+            ]
+          }
+        },
+        {
+          "base": 2,
+          "name": "Coding agent guidance",
+          "links": {}
+        },
+        {
+          "base": 3,
+          "name": "Product feeds",
+          "links": {}
+        },
+        {
+          "base": 4,
+          "name": "UCP",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://shopify.dev/docs/agents/ucp"
+            ],
+            "ct": [
+              "Cart",
+              "https://docs.commercetools.com/agentic-commerce/ai-hub/google/ucp-cart"
+            ],
+            "sf": [
+              "Docs",
+              "https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-index.html"
+            ]
+          }
+        },
+        {
+          "base": 5,
+          "name": "ACP",
+          "links": {}
+        },
+        {
+          "base": 6,
+          "name": "WebMCP",
+          "links": {
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/api-reference/mcp/webmcp"
+            ]
+          }
+        },
+        {
+          "base": 7,
+          "name": "MCP Apps",
+          "links": {}
+        },
+        {
+          "base": 8,
+          "name": "Agent checkout",
+          "links": {}
+        },
+        {
+          "base": 9,
+          "name": "Shopping assistant",
+          "links": {}
+        },
+        {
+          "name": "UCP discovery profile",
+          "links": {
+            "shopware": [
+              "Add-on",
+              "https://github.com/shopware/agentic-commerce/blob/1.6.0/README.md#ucp"
+            ],
+            "veyndo": [
+              "Core",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/ucp/README.md"
+            ]
+          }
+        },
+        {
+          "name": "UCP catalog",
+          "links": {
+            "shopware": [
+              "Add-on",
+              "https://github.com/shopware/agentic-commerce/blob/1.6.0/README.md#ucp"
+            ],
+            "woo": [
+              "Core",
+              "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/src/StoreApi/Routes/V1/Ucp"
+            ],
+            "magento": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-magento/blob/37aefa17321374d6fff6af867fe45df03f2826f7/README.md"
+            ],
+            "presta": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/README.md"
+            ],
+            "medusa": [
+              "Add-on",
+              "https://medusajs.com/integrations/%40financedistrictmedusa-plugin-agentic-commerce"
+            ],
+            "saleor": [
+              "Add-on",
+              "https://github.com/mirumee/nimara-ecommerce/blob/main/apps/docs/versioned_docs/version-1.15.0/ucp-integration.md"
+            ]
+          }
+        },
+        {
+          "name": "UCP cart",
+          "links": {
+            "shopware": [
+              "Add-on",
+              "https://github.com/shopware/agentic-commerce/blob/1.6.0/README.md#ucp"
+            ],
+            "woo": [
+              "Core",
+              "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/src/StoreApi/Routes/V1/Ucp"
+            ],
+            "magento": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-magento/blob/37aefa17321374d6fff6af867fe45df03f2826f7/README.md"
+            ],
+            "presta": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/README.md"
+            ],
+            "saleor": [
+              "Add-on",
+              "https://github.com/mirumee/nimara-ecommerce/blob/main/apps/docs/versioned_docs/version-1.15.0/ucp-integration.md"
+            ],
+            "veyndo": [
+              "Core",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/ucp/README.md"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/agentic-commerce/ai-hub/google/ucp-cart"
+            ],
+            "shopify": [
+              "Docs",
+              "https://shopify.dev/docs/agents/carts-and-checkout"
+            ]
+          }
+        },
+        {
+          "name": "UCP checkout sessions",
+          "links": {
+            "shopware": [
+              "Add-on",
+              "https://github.com/shopware/agentic-commerce/blob/1.6.0/README.md#ucp"
+            ],
+            "woo": [
+              "Core",
+              "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/plugins/woocommerce/src/StoreApi/Routes/V1/Ucp"
+            ],
+            "magento": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-magento/blob/37aefa17321374d6fff6af867fe45df03f2826f7/README.md"
+            ],
+            "presta": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/README.md"
+            ],
+            "medusa": [
+              "Add-on",
+              "https://medusajs.com/integrations/%40financedistrictmedusa-plugin-agentic-commerce"
+            ],
+            "saleor": [
+              "Add-on",
+              "https://github.com/mirumee/nimara-ecommerce/blob/main/apps/docs/versioned_docs/version-1.15.0/ucp-integration.md"
+            ],
+            "veyndo": [
+              "Core",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/ucp/README.md"
+            ],
+            "shopify": [
+              "Docs",
+              "https://shopify.dev/docs/agents/carts-and-checkout"
+            ]
+          }
+        },
+        {
+          "name": "UCP order lookup or events",
+          "links": {
+            "shopware": [
+              "Add-on",
+              "https://github.com/shopware/agentic-commerce/blob/1.6.0/README.md#ucp"
+            ],
+            "magento": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-magento/blob/37aefa17321374d6fff6af867fe45df03f2826f7/README.md"
+            ],
+            "presta": [
+              "Add-on",
+              "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/README.md"
+            ],
+            "medusa": [
+              "Add-on",
+              "https://medusajs.com/integrations/%40financedistrictmedusa-plugin-agentic-commerce"
+            ],
+            "saleor": [
+              "Add-on",
+              "https://github.com/mirumee/nimara-ecommerce/blob/main/apps/docs/versioned_docs/version-1.15.0/ucp-integration.md"
+            ],
+            "sf": [
+              "Docs",
+              "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-order-post-processing-events.html"
+            ]
+          }
+        },
+        {
+          "name": "AP2 payment mandates",
+          "links": {
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/ucp/ap2.rs"
+            ]
+          }
+        },
+        {
+          "name": "Merchant AI assistant",
+          "links": {
+            "shopware": [
+              "Copilot",
+              "https://www.shopware.com/en/products/shopware-intelligence/"
+            ],
+            "shopify": [
+              "Sidekick",
+              "https://www.shopify.com/sidekick"
+            ]
+          }
+        },
+        {
+          "name": "Agent activity log",
+          "links": {
+            "veyndo": [
+              "Tool trace",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/intelligence/src/domain/tool_trace.rs"
+            ]
+          }
+        },
+        {
+          "name": "Agent consent",
+          "links": {
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/ucp/consent.rs"
+            ]
+          }
+        },
+        {
+          "name": "Agent tool permissions",
+          "links": {
+            "shopware": [
+              "Allowlist",
+              "https://developer.shopware.com/docs/products/tools/mcp-server/oauth.html"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/agent-authority-controls.md"
+            ],
+            "saleor": [
+              "Read-only",
+              "https://github.com/saleor/saleor-mcp"
+            ],
+            "medusa": [
+              "Read-only",
+              "https://github.com/medusajs/medusa-mcp-plugin"
+            ]
+          }
+        },
+        {
+          "name": "Machine-readable developer guide",
+          "links": {
+            "spree": [
+              "llms.txt",
+              "https://spreecommerce.org/docs/llms.txt"
+            ],
+            "medusa": [
+              "llms.txt",
+              "https://docs.medusajs.com/llms.txt"
+            ],
+            "vendure": [
+              "llms.txt",
+              "https://docs.vendure.io/llms.txt"
+            ],
+            "saleor": [
+              "llms.txt",
+              "https://docs.saleor.io/llms.txt"
+            ],
+            "ct": [
+              "llms.txt",
+              "https://docs.commercetools.com/llms.txt"
+            ],
+            "shopify": [
+              "llms.txt",
+              "https://shopify.dev/llms.txt"
+            ],
+            "bc": [
+              "llms.txt",
+              "https://developer.bigcommerce.com/llms.txt"
+            ],
+            "scayle": [
+              "llms.txt",
+              "https://scayle.dev/llms.txt"
+            ]
+          }
+        },
+        {
+          "name": "MCP authentication",
+          "links": {
+            "shopware": [
+              "OAuth",
+              "https://developer.shopware.com/docs/products/tools/mcp-server/oauth.html"
+            ],
+            "sylius": [
+              "OAuth + PKCE",
+              "https://github.com/Sylius/AdminMcpServerPlugin"
+            ],
+            "vendure": [
+              "Storefront",
+              "https://docs.vendure.io/current/framework/mcp-server/quick-start"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "Core commerce",
+      "question": "Trace a discounted order from cart to shipment, refund and return. Check which steps require external services.",
+      "rows": [
+        {
+          "base": 10,
+          "name": "Product variants",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/products/variants"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/commerce/variants-overview"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/api-reference/rest/admin/catalog/product-variants"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/api-guides/storefront-api/resources/variants/list-variants"
+            ]
+          }
+        },
+        {
+          "base": 11,
+          "name": "Promotions",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/discounts/discount-methods/automatic-discounts"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/learning-price-and-discount-your-products/discount-codes/discount-codes-and-cart-predicates"
+            ],
+            "bc": [
+              "Docs",
+              "https://www.bigcommerce.com/product/promos-and-coupons/"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/advanced/pricing-and-promotions/promotions/setting-up-promotions-per-type/automatic-discounts"
+            ],
+            "sf": [
+              "Docs",
+              "https://help.salesforce.com/s/articleView?id=sf.comm_promotions_get_to_know.htm&language=en_US&type=5"
+            ]
+          }
+        },
+        {
+          "base": 13,
+          "name": "Stock tracking",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/inventory-and-locations/fundamentals/inventory-states"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/de/docs/commerce-admin/config/catalog/inventory"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/merchant-center/inventory"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/api-reference/rest/admin/management/inventory"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/the-basics/products/products-in-scayle-panel/inventory"
+            ]
+          }
+        },
+        {
+          "name": "Product categories",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Category/src/Models/Category.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Catalog/Model/Category.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/product/src/models/product-category.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/CatalogBundle/Entity/Category.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Category.php"
+            ],
+            "saleor": [
+              "File",
+              "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/graphql/product/filters/category.py"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Category/CategoryDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/category.rb"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/catalog/src/types/category.rs"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/src/Blocks/BlockTypes/ProductCategory.php"
+            ]
+          }
+        },
+        {
+          "name": "Shopping cart",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Checkout/src/Models/Cart.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Checkout/Model/Cart.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/cart/src/models/cart.ts"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Cart.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Cart/Cart.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/cart.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/ShopBundle/Resources/config/routing/cart.yml"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/ucp/cart.rs"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/includes/class-wc-cart.php"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/commerce/carts-orders-overview"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/the-basics/basket-and-wishlist/basket"
+            ],
+            "sf": [
+              "Docs",
+              "https://developer.salesforce.com/docs/commerce/salesforce-commerce/guide/b2b-comm-headless-cart.html"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/core-concepts/cart.md"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/checkout/lifecycle"
+            ]
+          }
+        },
+        {
+          "name": "Checkout",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Checkout/Controller/Index/Index.php"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/CheckoutBundle/Entity/Checkout.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/themes/_core/js/checkout.js"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/checkout/overview"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Checkout.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/packages/sdk/flows/checkout.ts"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/ShopBundle/Resources/config/routing/checkout.yml"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/checkout.md"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/docs/apis/store-api/resources-endpoints/checkout.md"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/storefront/checkout-flow.md"
+            ]
+          }
+        },
+        {
+          "name": "Customer accounts",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Shop/src/Listeners/Customer.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Customer/Model/Customer.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/customer/src/models/customer.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/TaxBundle/Resources/doc/api/customer.md"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Customer.php"
+            ],
+            "saleor": [
+              "File",
+              "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/attribute/models/customer.py"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Customer/CustomerDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/customer.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Core/Model/Customer.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/customer/customer.entity.ts"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/customer.rs"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/includes/class-wc-customer.php"
+            ]
+          }
+        },
+        {
+          "name": "Tax calculation",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Tax/src/Tax.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Tax/Model/Calculation.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/tax/src/models/tax-rate.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/TaxBundle/Entity/Tax.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Pricing/ValueObject/TaxRate.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/System/Tax/TaxDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/tax_rate.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Core/Model/TaxRate.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/tax-rate/tax-rate.entity.ts"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/commerce/tax.rs"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/includes/class-wc-tax.php"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/taxes"
+            ]
+          }
+        },
+        {
+          "name": "Shipping methods",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Dhl/Model/Carrier.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/cart/src/models/shipping-method.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/CheckoutBundle/Resources/views/layouts/default/oro_checkout_frontend_checkout/ajax/shipping_method.yml"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Domain/Carrier/ValueObject/ShippingMethod.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Shipping/ShippingMethodDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/shipping_method.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Core/Model/ShippingMethod.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/docs/docs/reference/typescript-api/entities/shipping-method.mdx"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/commerce/shipping-delivery-overview"
+            ],
+            "bc": [
+              "Docs",
+              "https://support.bigcommerce.com/s/article/Shipping-Methods?language=en_US"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/shipping/shipping-method"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/includes/abstracts/abstract-wc-shipping-method.php"
+            ]
+          }
+        },
+        {
+          "name": "Payment methods",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Payment/Model/PaymentMethod.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/payment/src/models/payment-provider.ts"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Payment/PaymentMethodDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/payment_method.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Core/Model/PaymentMethod.php"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/core-concepts/payment.md"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/extensions/services/app-storage/model/src/payment_provider.rs"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/templates/checkout/payment-method.php"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/payments/payment-apps"
+            ]
+          }
+        },
+        {
+          "name": "Orders",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Sales/src/Models/Order.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Sales/Model/Order.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/order/src/models/order.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/OrderBundle/Entity/Order.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/order/Order.php"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/order/overview"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Order/OrderDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/order.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Core/Model/Order.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/order/order.entity.ts"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/includes/class-wc-order.php"
+            ],
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/fulfillment/managing-orders"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/basics/order-status"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/learning-implement-checkout/custom-checkout/order-creation"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/add-on-guide/scayle-extensions/customer-service-add-on/orders"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/orders/README.md"
+            ]
+          }
+        },
+        {
+          "name": "Shipments",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Sales/src/Models/Shipment.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Sales/Model/Order/Shipment.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/fulfillment/src/models/fulfillment.ts"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/PrestaShopBundle/Entity/Shipment.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Order/Aggregate/OrderDelivery/OrderDeliveryDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/shipment.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Core/Model/Shipment.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/fulfillment/fulfillment.entity.ts"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/commerce/fulfillment.rs"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/src/Admin/Features/Fulfillments/Fulfillment.php"
+            ],
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/fulfillment"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/orders/shipments"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/advanced/logistic-and-fulfilment/shipments-and-returns"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/order/order-fulfillment"
+            ]
+          }
+        },
+        {
+          "name": "Returns",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/RMA/src/Models/RMA.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/admin/dashboard/src/lib/rma.ts"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/order/OrderReturn.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/user/orders/returns.mdx"
+            ],
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/fulfillment/managing-orders/returns"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/advanced/logistic-and-fulfilment/shipments-and-returns"
+            ],
+            "sf": [
+              "Docs",
+              "https://help.salesforce.com/s/articleView?id=commerce.om_return_order_types.htm&language=en_US&type=5"
+            ]
+          }
+        },
+        {
+          "name": "Refunds",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Sales/src/Models/Refund.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Sales/Model/RefundOrder.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/payment/src/models/refund.ts"
+            ],
+            "saleor": [
+              "File",
+              "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/graphql/order/mutations/order_refund.py"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/refund.rb"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/refund/refund.entity.ts"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/src/Admin/Overrides/OrderRefund.php"
+            ],
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/fulfillment/managing-orders/refunding-orders"
+            ],
+            "bc": [
+              "Docs",
+              "https://support.bigcommerce.com/s/article/Processing-Refunds?language=en_US"
+            ]
+          }
+        },
+        {
+          "name": "Coupon codes",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/CartRule/src/Models/CartRule.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/SalesRule/Model/Coupon.php"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PromotionBundle/Entity/Coupon.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Domain/Cart/QueryResult/CartForOrderCreation/CartRule.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Promotion/Util/PromotionCodeService.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/coupon_code.rb"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/src/Blocks/BlockTypes/CouponCode.php"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/learning-price-and-discount-your-products/discount-codes/discount-codes-and-cart-predicates"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/discounts/apply-vouchers"
+            ],
+            "shopify": [
+              "B2B",
+              "https://help.shopify.com/en/manual/b2b/catalogs"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "complex",
+      "title": "Complex commerce",
+      "question": "Try a distributor with two brands, three markets and shared inventory. Check how a contract price, split shipment and return propagate to the ERP.",
+      "rows": [
+        {
+          "base": 12,
+          "name": "Multiple channels",
+          "links": {}
+        },
+        {
+          "base": 14,
+          "name": "Multiple stock locations",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/inventory-and-locations/setup/multi-managed-inventory"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/docs/admin/catalog-and-inventory/inventory-locations"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/welcome-to-scayle/onboarding-guide/onboarding-backend/configure-your-warehouses"
+            ]
+          }
+        },
+        {
+          "name": "Multi-store configuration",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Theme/Model/Indexer/Design/Config/Plugin/StoreGroup.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/PrestaShopBundle/Entity/ShopGroup.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/stores.mdx"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/multi-sites/ms-overview"
+            ],
+            "bc": [
+              "Docs",
+              "https://support.bigcommerce.com/s/article/Multi-Storefront?language=en_US"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/multi-store"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/multi-store-manager/"
+            ]
+          }
+        },
+        {
+          "name": "Brand management",
+          "links": {
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ProductBundle/Entity/Brand.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Manufacturer.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductManufacturer/ProductManufacturerDefinition.php"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/loevgaard-sylius-brand-plugin"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/bulk-brand-manager/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/fme-shop-by-brand.html"
+            ]
+          }
+        },
+        {
+          "name": "Multiple legal entities",
+          "links": {
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/welcome-to-scayle/onboarding-guide/setup/single-vs.-multi-company-setup"
+            ]
+          }
+        },
+        {
+          "name": "Hybrid B2B and B2C",
+          "links": {
+            "shopware": [
+              "Combined store",
+              "https://www.shopware.com/en/news/best-b2b-ecommerce-platform/"
+            ],
+            "shopify": [
+              "Blended store",
+              "https://help.shopify.com/en/manual/b2b/getting-started/store-type"
+            ]
+          }
+        },
+        {
+          "name": "Price lists",
+          "links": {
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/pricing/src/models/price-list.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PricingBundle/Entity/PriceList.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/price_list.rb"
+            ],
+            "shopify": [
+              "Catalogs",
+              "https://help.shopify.com/en/manual/b2b/catalogs"
+            ],
+            "sf": [
+              "Price books",
+              "https://help.salesforce.com/s/articleView?id=commerce.comm_priority_pricing.htm&language=en_US&type=5"
+            ]
+          }
+        },
+        {
+          "name": "Quantity pricing",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Catalog/Model/Product/TierPrice.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductPrice/ProductPriceDefinition.php"
+            ],
+            "shopify": [
+              "Price breaks",
+              "https://help.shopify.com/en/manual/b2b/catalogs"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/magecomp-magento-2-tier-pricing.html"
+            ]
+          }
+        },
+        {
+          "name": "Business rules",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/SalesRule/Model/Rule.php"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/RuleBundle/Entity/Rule.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Rule/Rule.php"
+            ]
+          }
+        },
+        {
+          "name": "Workflow orchestration",
+          "links": {
+            "medusa": [
+              "Docs",
+              "https://docs.medusajs.com/learn/fundamentals/workflows"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Flow/Dispatching/FlowDispatcher.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/lib/spree/workflow.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/config/packages/workflow.yaml"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/studio/src/http/workflow.rs"
+            ]
+          }
+        },
+        {
+          "name": "Product bundles",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Helpers/BundleOption.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Bundle/Model/BundleOption.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Pack.php"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/products/types/product-create-bundle"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/the-basics/products/products-in-scayle-panel/add-products-bundles"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/product-bundle-plugin"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/product-bundles/"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/product-bundles"
+            ]
+          }
+        },
+        {
+          "name": "Configurable products",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Type/Configurable.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Swatches/Model/Plugin/Configurable.php"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/products/types/product-create-configurable"
+            ]
+          }
+        },
+        {
+          "name": "Inventory reservations",
+          "links": {
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/inventory/src/models/reservation-item.ts"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/stock_reservation.rb"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/client/blocks/docs/internal-developers/blocks/stock-reservation.md"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/stock/stock-reservation"
+            ]
+          }
+        },
+        {
+          "name": "Split shipments",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/GiftMessage/Model/Type/Plugin/Multishipping.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Domain/Shipment/Command/SplitShipment.php"
+            ]
+          }
+        },
+        {
+          "name": "Subscriptions",
+          "links": {
+            "shopware": [
+              "Paid",
+              "https://docs.shopware.com/en/shopware-6/commercial/subscriptions/"
+            ],
+            "shopify": [
+              "POS",
+              "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/payment-management/subscriptions"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/tavy315-sylius-product-subscriptions-plugin"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/woocommerce-subscriptions/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/paradoxlabs-subscriptions.html"
+            ]
+          }
+        },
+        {
+          "name": "Digital delivery",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Type/Downloadable.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Downloadable/Model/Product/CopyConstructor/Downloadable.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/PrestaShopBundle/Entity/ProductDownload.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/Aggregate/ProductDownload/ProductDownloadDefinition.php"
+            ],
+            "vendure": [
+              "Recipe",
+              "https://docs.vendure.io/current/framework/how-to/digital-products.md"
+            ],
+            "saleor": [
+              "Recipe",
+              "https://docs.saleor.io/recipes/digital-products"
+            ]
+          }
+        },
+        {
+          "name": "Point of sale",
+          "links": {
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/src/Internal/ProductFeed/Integrations/POSCatalog/POSIntegration.php"
+            ],
+            "shopify": [
+              "POS",
+              "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/payment-management/subscriptions"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-point-of-sale/"
+            ]
+          }
+        },
+        {
+          "name": "Multi-vendor marketplace",
+          "links": {
+            "bagisto": [
+              "Add-on",
+              "https://bagisto.com/en/extensions/laravel-multi-vendor-marketplace/"
+            ],
+            "vendure": [
+              "Recipe",
+              "https://docs.vendure.io/current/framework/how-to/multi-vendor-marketplaces.md"
+            ],
+            "saleor": [
+              "Recipe",
+              "https://docs.saleor.io/recipes/marketplace"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/multi-vendor-marketplace/"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/multi-vendor-marketplace"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2b",
+      "title": "B2B purchasing",
+      "question": "Have a branch buyer request a quote and submit a purchase order above their spending limit. Test the approver’s permissions.",
+      "rows": [
+        {
+          "base": 15,
+          "name": "Company accounts",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/b2b/getting-started/features"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/b2b/company-accounts"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/commerce/business-units-and-associates-overview"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/learn/courses/b2b-core/company/company-entities"
+            ],
+            "sf": [
+              "Docs",
+              "https://trailhead.salesforce.com/ko/content/learn/modules/b2b2c-commerce-basics/b2b2c-data-model"
+            ]
+          }
+        },
+        {
+          "base": 16,
+          "name": "Negotiated quotes",
+          "links": {
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/de/docs/commerce-admin/b2b/quotes/quotes"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/learning-model-b2b-commerce/implement-b2b-purchase-flows/quotes-price-locking-and-renegotiation"
+            ],
+            "bc": [
+              "B2B",
+              "https://docs.bigcommerce.com/developer/learn/courses/b2b-core/purchasing/purchasing-entities"
+            ]
+          }
+        },
+        {
+          "base": 17,
+          "name": "Order approvals",
+          "links": {
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/purchase-orders/account-dashboard-approval-rules"
+            ],
+            "ct": [
+              "Rules",
+              "https://docs.commercetools.com/learning-model-b2b-commerce/configure-approval-workflows/approval-rules-predicates-and-requesters"
+            ]
+          }
+        },
+        {
+          "base": 18,
+          "name": "Buyer-specific pricing",
+          "links": {
+            "shopify": [
+              "Catalogs",
+              "https://help.shopify.com/en/manual/b2b/catalogs"
+            ]
+          }
+        },
+        {
+          "name": "Company hierarchy",
+          "links": {
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/commerce/business-units-and-associates-overview"
+            ],
+            "shopware": [
+              "Units · paid",
+              "https://docs.shopware.com/en/shopware-6/commercial/b2b-components/"
+            ],
+            "oro": [
+              "Customers",
+              "https://doc.oroinc.com/user/concept-guides/customers-sales/customers/"
+            ]
+          }
+        },
+        {
+          "name": "Buyer roles",
+          "links": {
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/companies/users/account-company-roles-permissions"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/learning-model-b2b-commerce/configure-associate-access/associate-roles-and-permissions"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/learn/courses/b2b-core/users/user-types"
+            ],
+            "shopware": [
+              "Paid",
+              "https://docs.shopware.com/en/shopware-6/features/shopware-evolve/b2b-components/"
+            ],
+            "oro": [
+              "Docs",
+              "https://doc.oroinc.com/user/concept-guides/customers-sales/customers/"
+            ],
+            "spree": [
+              "Paid",
+              "https://spreecommerce.org/cpt_faq/how-do-buyer-organizations-and-approval-workflows-work-in-b2b-ecommerce/"
+            ],
+            "sylius": [
+              "B2B Suite",
+              "https://sylius.com/blog/exploring-the-new-features-of-sylius-b2b-suite/"
+            ],
+            "vendure": [
+              "Paid",
+              "https://docs.vendure.io/capabilities/company-accounts"
+            ],
+            "medusa": [
+              "B2B starter",
+              "https://medusajs.com/blog/b2b-starter-update-mar25"
+            ]
+          }
+        },
+        {
+          "name": "Purchase orders",
+          "links": {
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/purchase_order.rb"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/woocommerce-gateway-purchase-order/"
+            ]
+          }
+        },
+        {
+          "name": "Spend limits",
+          "links": {
+            "shopware": [
+              "Budgets · paid",
+              "https://docs.shopware.com/en/shopware-6/commercial/b2b-components/"
+            ],
+            "spree": [
+              "Paid",
+              "https://spreecommerce.org/cpt_faq/how-do-buyer-organizations-and-approval-workflows-work-in-b2b-ecommerce/"
+            ],
+            "vendure": [
+              "Approval threshold",
+              "https://docs.vendure.io/capabilities/company-accounts"
+            ]
+          }
+        },
+        {
+          "name": "Payment terms",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Sales/src/Traits/PaymentTerm.php"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/PaymentTermBundle/Entity/PaymentTerm.php"
+            ],
+            "shopify": [
+              "B2B",
+              "https://help.shopify.com/en/manual/b2b/checkout-and-orders/payment-terms"
+            ]
+          }
+        },
+        {
+          "name": "Credit limits",
+          "links": {
+            "adobe": [
+              "B2B",
+              "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/companies/credit-company"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/extend-b2b-credit-limits"
+            ],
+            "woo": [
+              "Add-on",
+              "https://woocommerce.com/products/quarkcode-b2b-commerce-suite/"
+            ]
+          }
+        },
+        {
+          "name": "Customer groups",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Customer/src/Models/CustomerGroup.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/CustomerGraphQl/Model/Resolver/CustomerGroup.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/customer/src/models/customer-group.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/TaxBundle/Resources/doc/api/customer_group.md"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/PrestaShopBundle/Controller/Admin/Configure/ShopParameters/CustomerGroupsController.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Customer/Aggregate/CustomerGroup/CustomerGroupDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/customer_group.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Customer/Model/CustomerGroup.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/docs/docs/reference/typescript-api/entities/customer-group.mdx"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/commerce/customer_groups.rs"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/the-basics/customer/manage-customers-via-api/customer-groups"
+            ],
+            "sf": [
+              "Buyer groups",
+              "https://help.salesforce.com/s/articleView?id=commerce.comm_priority_pricing.htm&language=en_US&type=5"
+            ]
+          }
+        },
+        {
+          "name": "Restricted catalogs",
+          "links": {
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/VisibilityBundle/Entity/Visibility/CustomerProductVisibility.php"
+            ],
+            "shopify": [
+              "Catalogs",
+              "https://help.shopify.com/en/manual/b2b/catalogs"
+            ],
+            "sf": [
+              "Entitlements",
+              "https://help.salesforce.com/s/articleView?id=commerce.comm_buyergroup_entitlements_pricebooks.htm&language=en_US&type=5"
+            ]
+          }
+        },
+        {
+          "name": "Reorder",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Sales/Model/Reorder/Reorder.php"
+            ],
+            "spree": [
+              "Paid",
+              "https://spreecommerce.org/cpt_faq/how-do-buyer-organizations-work-in-b2b-wholesale-ecommerce/"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/akawakaweb-customer-reorder-plugin"
+            ]
+          }
+        },
+        {
+          "name": "Shopping lists",
+          "links": {
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ShoppingListBundle/Entity/ShoppingList.php"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/webkul-shopping-list.html"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/commerce/business-units-and-associates-overview"
+            ],
+            "bc": [
+              "B2B",
+              "https://docs.bigcommerce.com/developer/learn/courses/b2b-graphql/quotes-lists/shopping-lists"
+            ],
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/gbmed44486717964m/shopping-lists-memos-for-your-customers.html"
+            ]
+          }
+        },
+        {
+          "name": "Quick order by SKU",
+          "links": {
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ProductBundle/Controller/Frontend/QuickAddController.php"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/b2b/src/service/quick_order.rs"
+            ],
+            "shopware": [
+              "Paid",
+              "https://docs.shopware.com/en/shopware-6/commercial/b2b-components/"
+            ],
+            "spree": [
+              "Paid",
+              "https://spreecommerce.org/cpt_faq/how-do-buyer-organizations-work-in-b2b-wholesale-ecommerce/"
+            ],
+            "vendure": [
+              "Paid",
+              "https://docs.vendure.io/current/guides/capabilities/b2b-storefront"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/quick-order-for-woocommerce/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/meetanshi-magento-2-order-by-sku.html"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/quick-order-by-sku"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "extensions",
+      "title": "Extensibility",
+      "question": "Add a customer field and a checkout validation, then upgrade. Establish who maintains each customization.",
+      "rows": [
+        {
+          "base": 39,
+          "name": "Extension model",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/apps/extensions-and-functions"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/frontend-development/extensions"
+            ]
+          }
+        },
+        {
+          "base": 42,
+          "name": "API style",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://www.shopify.com/sg/enterprise/blog/ecommerce-api"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce/information-center/explore-platforms-and-services/commerce-apis"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/api/graphql"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/welcome-to-scayle/readme/apis/"
+            ],
+            "sf": [
+              "Docs",
+              "https://developer.salesforce.com/docs/commerce/commerce-api/guide/custom-apis.html"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/docs/admin/checkout-and-cart/custom-checkouts/graphql-storefront"
+            ]
+          }
+        },
+        {
+          "base": 45,
+          "name": "Outbound webhooks",
+          "links": {
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/api-reference/rest/integrations/webhooks"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/architecture/webhooks"
+            ]
+          }
+        },
+        {
+          "name": "Custom fields",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Admin/src/Http/Controllers/Sales/RMA/CustomFieldController.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/System/CustomField/Xml/CustomFields.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/custom_field.rb"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/docs/docs/reference/typescript-api/custom-fields/custom-field-config.mdx"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/custom-fields.md"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/api/projects/custom-fields"
+            ]
+          }
+        },
+        {
+          "name": "Custom entities",
+          "links": {
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/System/DependencyInjection/custom_entity.php"
+            ]
+          }
+        },
+        {
+          "name": "Plugin lifecycle",
+          "links": {
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Module/ModuleManager.php"
+            ],
+            "medusa": [
+              "Docs",
+              "https://docs.medusajs.com/learn/fundamentals/plugins/create"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/developer-guide/plugins.md"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Plugin/PluginLifecycleService.php"
+            ]
+          }
+        },
+        {
+          "name": "App manifests",
+          "links": {
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/extensions/apps/email/manifest.json"
+            ],
+            "shopware": [
+              "Docs",
+              "https://developer.shopware.com/docs/guides/plugins/apps/app-base-guide.html"
+            ]
+          }
+        },
+        {
+          "name": "Event subscribers",
+          "links": {
+            "medusa": [
+              "Docs",
+              "https://docs.medusajs.com/learn/fundamentals/events-and-subscribers"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Module/EventSubscriber.php"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/developer-guide/events.md"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Event/NestedEventDispatcher.php"
+            ]
+          }
+        },
+        {
+          "name": "GraphQL schema",
+          "links": {
+            "magento": [
+              "API",
+              "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/GraphQl"
+            ],
+            "saleor": [
+              "API",
+              "https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/graphql"
+            ],
+            "vendure": [
+              "API",
+              "https://github.com/vendurehq/vendure/tree/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/api"
+            ],
+            "veyndo": [
+              "API",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/graphql.md"
+            ],
+            "shopify": [
+              "Docs",
+              "https://www.shopify.com/ie/enterprise/blog/graphql-vs-rest"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/graphql-rest/intro-graphql"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/api/graphql"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/docs/admin/checkout-and-cart/custom-checkouts/graphql-storefront"
+            ]
+          }
+        },
+        {
+          "name": "REST endpoints",
+          "links": {
+            "woo": [
+              "API",
+              "https://github.com/woocommerce/woocommerce/tree/b7a6a362903721549743da53edfd2912c8ba8d43/docs/apis/rest-api"
+            ],
+            "shopware": [
+              "API",
+              "https://developer.shopware.com/docs/concepts/api/"
+            ],
+            "presta": [
+              "API",
+              "https://github.com/PrestaShop/PrestaShop/tree/3650393c0613654d26c93c45946b8a7ed4bf35c7/admin-api"
+            ],
+            "medusa": [
+              "API",
+              "https://github.com/medusajs/medusa/tree/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/medusa/src/api"
+            ],
+            "spree": [
+              "API",
+              "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/api"
+            ],
+            "sylius": [
+              "API",
+              "https://github.com/Sylius/Sylius/tree/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Bundle/ApiBundle"
+            ],
+            "bagisto": [
+              "API",
+              "https://github.com/bagisto/bagisto-api"
+            ],
+            "oro": [
+              "API",
+              "https://github.com/oroinc/orocommerce/tree/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ProductBundle/Api"
+            ]
+          }
+        },
+        {
+          "name": "SDK",
+          "links": {
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/packages/cli/src/commands/sdk.ts"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/templates/storefront-starter/src/sdk.ts"
+            ]
+          }
+        },
+        {
+          "name": "Checkout customization",
+          "links": {
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/src/Blocks/Domain/Services/CheckoutFields.php"
+            ],
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/checkout-settings/checkout-customization"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout"
+            ],
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/checkout/customizing-checkout"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/storefront/checkout/look-and-feel/customize-checkout-in-scayle-panel"
+            ],
+            "sf": [
+              "Docs",
+              "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-customizing-checkout.html"
+            ]
+          }
+        },
+        {
+          "name": "Theme customization",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Theme/src/Theme.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Theme/Model/Theme.php"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/CMSBundle/Resources/views/layouts/optimized/theme.yml"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Addon/Theme/Theme.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Storefront/Theme/ThemeService.php"
+            ],
+            "bc": [
+              "Docs",
+              "https://docs.bigcommerce.com/developer/docs/storefront/headless/theme-files"
+            ]
+          }
+        },
+        {
+          "name": "CLI tooling",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/lib/internal/Magento/Framework/Console/Cli.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/cli/medusa-cli/cli.js"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/bin/console"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/cli/src/cli.ts"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/cli.md"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "enterprise",
+      "title": "Enterprise readiness",
+      "question": "Request the edition, contract and operating procedures for a recovery exercise, an access review and a high-volume import.",
+      "rows": [
+        {
+          "name": "Self-hosting instructions",
+          "links": {
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/cli/installation.mdx"
+            ],
+            "medusa": [
+              "Docs",
+              "https://docs.medusajs.com/learn/installation/docker"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/getting-started/installation.md"
+            ],
+            "shopware": [
+              "Install",
+              "https://docs.shopware.com/en/shopware-6/getting-started/installing-shopware-6/"
+            ]
+          }
+        },
+        {
+          "name": "Managed cloud",
+          "links": {
+            "shopware": [
+              "PaaS",
+              "https://www.shopware.com/en/products/hosting/shopware-paas/"
+            ],
+            "medusa": [
+              "Docs",
+              "https://medusajs.com/pricing"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/cloud/overview"
+            ],
+            "vendure": [
+              "Docs",
+              "https://vendure.io/cloud"
+            ]
+          }
+        },
+        {
+          "name": "PaaS",
+          "links": {
+            "shopware": [
+              "PaaS",
+              "https://www.shopware.com/en/products/hosting/shopware-paas/"
+            ]
+          }
+        },
+        {
+          "name": "Published SLA",
+          "links": {
+            "ct": [
+              "SLA",
+              "https://docs.commercetools.com/offering/sla"
+            ],
+            "medusa": [
+              "Enterprise",
+              "https://medusajs.com/enterprise"
+            ],
+            "saleor": [
+              "Cloud",
+              "https://saleor.io/legal/sla"
+            ]
+          }
+        },
+        {
+          "name": "Security reporting",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/SECURITY.md"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/SECURITY.md"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/SECURITY.md"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/security.md"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/.github/SECURITY.md"
+            ],
+            "saleor": [
+              "File",
+              "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/SECURITY.md"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/SECURITY.md"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/.github/SECURITY.md"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/SECURITY.md"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/SECURITY.md"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/security.md"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/SECURITY.md"
+            ]
+          }
+        },
+        {
+          "name": "Long-term support",
+          "links": {
+            "sylius": [
+              "1.14 policy",
+              "https://sylius.com/blog/sylius-2-is-live/"
+            ]
+          }
+        },
+        {
+          "name": "Single sign-on",
+          "links": {
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Sso/SsoService.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/providers/sso.mdx"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/app-store/plugins/oidc"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-ecommerce-azure-sso-single-sign-on/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/webkul-single-sign-on.html"
+            ],
+            "medusa": [
+              "Enterprise",
+              "https://medusajs.com/enterprise"
+            ]
+          }
+        },
+        {
+          "name": "Roles and permissions",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Core/src/Acl.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Authorization/Model/Role.php"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/OrderBundle/Resources/config/oro/permissions.yml"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Security/Permission.php"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/permissions"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Service/Api/PermissionController.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/role.rb"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/core-concepts/permissions.md"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/auth/permissions.rs"
+            ],
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/your-account/users/roles"
+            ],
+            "scayle": [
+              "Roles",
+              "https://scayle.dev/documentation/the-basics/scayle-panel/settings/user-and-roles"
+            ],
+            "medusa": [
+              "Enterprise",
+              "https://medusajs.com/enterprise"
+            ]
+          }
+        },
+        {
+          "name": "Audit log",
+          "links": {
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/audit/src/models/audit-log.ts"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/apps/src/store/action_log.rs"
+            ],
+            "scayle": [
+              "Logs",
+              "https://scayle.dev/documentation/the-basics/scayle-panel/settings/general/audit-logs"
+            ],
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/saffe30545088859m/audit-logs-restore-for-shopware-6.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/audit-log"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/audit-log"
+            ]
+          }
+        },
+        {
+          "name": "Data export",
+          "links": {
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/ImportExport/Model/Export.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/core/types/src/workflow/product/export-products.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/ProductBundle/Controller/Frontend/ExportController.php"
+            ],
+            "saleor": [
+              "File",
+              "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/csv/utils/export.py"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/DependencyInjection/product_export.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/export.rb"
+            ]
+          }
+        },
+        {
+          "name": "Bulk import",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Listeners/Import.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/ImportExport/Model/Import.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/core/types/src/workflow/product/import-products.ts"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Import/Importer.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/import.rb"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/developer-guide/importing-data.md"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/includes/import/class-wc-product-csv-importer.php"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/bulks/bulk-products"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/ImportExport/Service/ImportExportService.php"
+            ]
+          }
+        },
+        {
+          "name": "Rate limiting",
+          "links": {
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/search/src/utils/rate-limit.ts"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/RateLimiter/RateLimiter.php"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/core/src/rate_limit.rs"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/docs/apis/store-api/rate-limiting.md"
+            ],
+            "scayle": [
+              "Limits",
+              "https://scayle.dev/api-guides/storefront-api/getting-started/rate-limits"
+            ]
+          }
+        },
+        {
+          "name": "Health checks",
+          "links": {
+            "saleor": [
+              "File",
+              "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/asgi/health_check.py"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/DependencyInjection/health.php"
+            ]
+          }
+        },
+        {
+          "name": "Database migrations",
+          "links": {
+            "medusa": [
+              "Docs",
+              "https://docs.medusajs.com/learn/fundamentals/data-models/write-migration"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Framework/Migration/MigrationStep.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/lib/spree/migrations.rb"
+            ],
+            "vendure": [
+              "Docs",
+              "https://docs.vendure.io/current/framework/developer-guide/migrations.md"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/migrations.rs"
+            ],
+            "saleor": [
+              "Docs",
+              "https://docs.saleor.io/developer/community/zero-downtime-migrations"
+            ]
+          }
+        },
+        {
+          "name": "Search reindexing",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Product/src/Console/Commands/Indexer.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Indexer/Model/Indexer.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Product/DataAbstractionLayer/ProductIndexer.php"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecosystem",
+      "title": "Ecosystem and adoption",
+      "question": "Check the local implementation market and the upgrade path for required extensions. Confirm each publisher’s release history separately.",
+      "rows": [
+        {
+          "base": 32,
+          "name": "GitHub stars",
+          "links": {}
+        },
+        {
+          "base": 33,
+          "name": "Forks",
+          "links": {}
+        },
+        {
+          "base": 35,
+          "name": "Community channel",
+          "links": {}
+        },
+        {
+          "base": 38,
+          "name": "Extensions & apps",
+          "links": {
+            "bc": [
+              "Catalog",
+              "https://www.bigcommerce.com/apps/"
+            ],
+            "shopify": [
+              "Catalog",
+              "https://apps.shopify.com/"
+            ],
+            "ct": [
+              "Partners",
+              "https://commercetools.com/partners"
+            ],
+            "adobe": [
+              "Catalog",
+              "https://commercemarketplace.adobe.com/"
+            ],
+            "scayle": [
+              "Partners",
+              "https://www.scayle.com/partner/"
+            ]
+          }
+        },
+        {
+          "base": 40,
+          "name": "Agency finder",
+          "links": {}
+        },
+        {
+          "base": 41,
+          "name": "Example partner",
+          "links": {}
+        },
+        {
+          "name": "Catalog scope",
+          "links": {
+            "shopware": [
+              "3,838 extensions",
+              "https://store.shopware.com/en/extensions/"
+            ],
+            "woo": [
+              "1,632 product URLs incl. themes",
+              "https://woocommerce.com/sitemap.xml"
+            ],
+            "sylius": [
+              "568 plugins",
+              "https://addons.sylius.com/en_US/taxons/plugins"
+            ],
+            "bagisto": [
+              "225 extension URLs",
+              "https://bagisto.com/extensions-sitemap.xml"
+            ],
+            "medusa": [
+              "202 integration links",
+              "https://medusajs.com/integrations/"
+            ],
+            "saleor": [
+              "27 app links",
+              "https://apps.saleor.io/"
+            ],
+            "vendure": [
+              "47 plugins",
+              "https://docs.vendure.io/plugins"
+            ],
+            "bc": [
+              "1,200+ apps",
+              "https://www.bigcommerce.com/apps/"
+            ],
+            "shopify": [
+              "28,500 English app URLs",
+              "https://apps.shopify.com/sitemap_apps_en.xml"
+            ],
+            "veyndo": [
+              "40 bundled app manifests",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/app-library.md"
+            ],
+            "presta": [
+              "2,400+ modules",
+              "https://prestashop.com/discover-prestashop/"
+            ],
+            "adobe": [
+              "4,537 shared .html URLs",
+              "https://commercemarketplace.adobe.com/sitemap.xml"
+            ],
+            "magento": [
+              "Shared Adobe catalog",
+              "https://commercemarketplace.adobe.com/sitemap.xml"
+            ]
+          }
+        },
+        {
+          "name": "Version compatibility",
+          "links": {
+            "shopware": [
+              "3,337 for 6.7.17.1",
+              "https://store.shopware.com/en/extensions/?properties=83878240c0ace36ff6101da6b6672acb"
+            ],
+            "sylius": [
+              "115 for 2.3",
+              "https://addons.sylius.com/en_US/taxons/plugins"
+            ]
+          }
+        },
+        {
+          "name": "Publisher directory",
+          "links": {
+            "shopware": [
+              "534 manufacturer options",
+              "https://store.shopware.com/en/extensions/"
+            ],
+            "woo": [
+              "436 vendor URLs",
+              "https://woocommerce.com/wcpv_product_vendors-sitemap.xml"
+            ]
+          }
+        },
+        {
+          "name": "Partner footprint",
+          "links": {
+            "shopware": [
+              "234 agency results",
+              "https://www.shopware.com/en/partner/agencies/"
+            ],
+            "woo": [
+              "184 partners",
+              "https://woocommerce.com/development-services/"
+            ],
+            "vendure": [
+              "24 partners",
+              "https://vendure.io/partners"
+            ],
+            "saleor": [
+              "14 partner profiles",
+              "https://saleor.io/partners"
+            ],
+            "ct": [
+              "108 service and 198 technology URLs",
+              "https://commercetools.com/sitemap.xml"
+            ],
+            "scayle": [
+              "57 partner URLs excluding /de/",
+              "https://www.scayle.com/partner-sitemap.xml"
+            ],
+            "sylius": [
+              "75 worldwide",
+              "https://sylius.com/"
+            ],
+            "bc": [
+              "2,800+ agency and tech · FAQ",
+              "https://www.bigcommerce.com/company/careers/how-we-hire/faqs/"
+            ],
+            "medusa": [
+              "28 expert cards",
+              "https://medusajs.com/experts"
+            ],
+            "bagisto": [
+              "70 website links across partner types",
+              "https://bagisto.com/en/partners/"
+            ]
+          }
+        },
+        {
+          "name": "Live stores · Store Leads",
+          "links": {
+            "shopware": [
+              "29,804 · Dec 11 2026",
+              "https://storeleads.app/reports/shopware"
+            ],
+            "woo": [
+              "4,311,835 · Dec 11 2026",
+              "https://storeleads.app/reports/woocommerce"
+            ],
+            "magento": [
+              "97,673 · Dec 11 2026",
+              "https://storeleads.app/reports/magento"
+            ],
+            "presta": [
+              "136,733 · Dec 11 2026",
+              "https://storeleads.app/reports/prestashop"
+            ],
+            "oro": [
+              "59 · Jul 31 2026",
+              "https://storeleads.app/reports/oro"
+            ],
+            "spree": [
+              "1,237 · Jul 24 2026",
+              "https://storeleads.app/reports/spreecommerce"
+            ],
+            "shopify": [
+              "3,480,494 · Dec 18 2026",
+              "https://storeleads.app/reports/shopify"
+            ],
+            "bc": [
+              "35,081 · Dec 11 2026",
+              "https://storeleads.app/reports/bigcommerce"
+            ],
+            "scayle": [
+              "133 · Aug 7 2026",
+              "https://storeleads.app/reports/scayle"
+            ],
+            "sf": [
+              "5,306 · Dec 11 2026 · Demandware",
+              "https://storeleads.app/reports/demandware"
+            ]
+          }
+        },
+        {
+          "name": "Live sites · BuiltWith",
+          "links": {
+            "shopware": [
+              "14,503",
+              "https://trends.builtwith.com/shop/Shopware"
+            ],
+            "woo": [
+              "3,312,518 · Checkout",
+              "https://trends.builtwith.com/shop/WooCommerce-Checkout"
+            ],
+            "magento": [
+              "227,078",
+              "https://trends.builtwith.com/shop/Magento"
+            ],
+            "presta": [
+              "164,516",
+              "https://trends.builtwith.com/shop/PrestaShop/"
+            ],
+            "bagisto": [
+              "2,026",
+              "https://trends.builtwith.com/shop/Bagisto"
+            ],
+            "oro": [
+              "236",
+              "https://trends.builtwith.com/shop/OroCommerce"
+            ],
+            "medusa": [
+              "25",
+              "https://trends.builtwith.com/shop/Medusa"
+            ],
+            "saleor": [
+              "1",
+              "https://trends.builtwith.com/shop/Saleor"
+            ],
+            "sylius": [
+              "10,028",
+              "https://trends.builtwith.com/shop/Sylius"
+            ],
+            "spree": [
+              "804",
+              "https://trends.builtwith.com/shop/Spree"
+            ],
+            "shopify": [
+              "7,291,259",
+              "https://trends.builtwith.com/shop/Shopify"
+            ],
+            "ct": [
+              "2,430",
+              "https://trends.builtwith.com/shop/commercetools"
+            ],
+            "bc": [
+              "36,114",
+              "https://trends.builtwith.com/shop/BigCommerce"
+            ],
+            "scayle": [
+              "409",
+              "https://trends.builtwith.com/shop/SCAYLE"
+            ],
+            "sf": [
+              "6,192",
+              "https://trends.builtwith.com/shop/Salesforce-Commerce-Cloud"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "title": "Integrations",
+      "question": "Confirm version, publisher, fees and data direction. For an ERP, demonstrate retrying a failed order without creating a duplicate.",
+      "rows": [
+        {
+          "base": 43,
+          "name": "Stripe",
+          "links": {
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/stripe-stripe-payments.html"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/stripe"
+            ]
+          }
+        },
+        {
+          "base": 44,
+          "name": "PayPal",
+          "links": {
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/paypal-module-ppcp.html"
+            ],
+            "shopify": [
+              "Sync app",
+              "https://apps.shopify.com/paypal-palsync"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/paypal"
+            ],
+            "scayle": [
+              "Partner",
+              "https://www.scayle.com/partner/paypal/"
+            ]
+          }
+        },
+        {
+          "name": "SAP",
+          "links": {
+            "shopware": [
+              "B1 · through 6.7.17.0",
+              "https://store.shopware.com/en/fireb49163636770m/sap-business-one-integration-for-shopware-6.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/netable-module-sap.html"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/sap"
+            ]
+          }
+        },
+        {
+          "name": "Microsoft Dynamics",
+          "links": {
+            "shopware": [
+              "Business Central",
+              "https://store.shopware.com/en/ecomw47310327986m/dynamics-365-business-central-integration.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/ae-18th-digitech-pvt-ltd-connector-for-ms-dynamics-365-bc.html"
+            ]
+          }
+        },
+        {
+          "name": "Odoo",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/inter35668611412m/shopware-odoo-connector.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/odoo-for-woocommerce/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/meetanshi-magento-2-odoo-connector.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/fabit-sylius-odoo-core-plugin"
+            ],
+            "medusa": [
+              "Listing",
+              "https://medusajs.com/integrations/@vicacha-devsmedusa-plugin-odoo"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/odoo"
+            ]
+          }
+        },
+        {
+          "name": "NetSuite",
+          "links": {
+            "shopware": [
+              "Vendor listing",
+              "https://store.shopware.com/en/swag524881637528f/oracle-netsuite-integration-for-shopware.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/netsuite-connector/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/commercient-netsuite.html"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/oracle-netsuite"
+            ]
+          }
+        },
+        {
+          "name": "Xentral",
+          "links": {
+            "shopware": [
+              "Connector",
+              "https://help.xentral.com/hc/en-us/articles/14528018649244-Shopware6-Connector-%C3%9Cberblick"
+            ]
+          }
+        },
+        {
+          "name": "weclapp",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/wecla27500632504f/weclapp-merchandise-management-free-shopware-interface.html"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/weclapp-1"
+            ]
+          }
+        },
+        {
+          "name": "Akeneo",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/eikon26546946689f/akeneo-shopware-6-connector-by-eikona-media.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/opencartcity-akeneo.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/synolia-sylius-akeneo-plugin"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/akeneo-pim-app"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/akeneo"
+            ]
+          }
+        },
+        {
+          "name": "Pimcore",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/swag557797648178f/pimcore-integration-for-shopware-6.html"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/pimcore-connector-by-hamari-agency"
+            ]
+          }
+        },
+        {
+          "name": "Contentserv",
+          "links": {
+            "shopware": [
+              "Vendor listing",
+              "https://store.shopware.com/en/swag891958581824f/contentserv-integration-for-shopware.html"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/contentserv-gmbh"
+            ]
+          }
+        },
+        {
+          "name": "inriver",
+          "links": {
+            "shopware": [
+              "Vendor listing",
+              "https://store.shopware.com/en/swag923699468602f/inriver-integration-for-shopware.html"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/inriver-app"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/inriver"
+            ]
+          }
+        },
+        {
+          "name": "Salsify",
+          "links": {
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/salsify-integration/"
+            ]
+          }
+        },
+        {
+          "name": "Adyen",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/adyen70424242359f/adyen-payments-for-shopware-6.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/adyen-module-payment.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/adyen-plugin"
+            ],
+            "medusa": [
+              "Listing",
+              "https://medusajs.com/integrations/@medusajspayment-adyen"
+            ],
+            "saleor": [
+              "Listing",
+              "https://apps.saleor.io/apps/adyen"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/adyen"
+            ]
+          }
+        },
+        {
+          "name": "Mollie",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/molli23282346664f/mollie-payments-app-for-shopware.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/mollie-payments-for-woocommerce/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/mollie-magento2.html"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-ecommerce-mollie-payment-gateway/"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/mollie-plugin"
+            ],
+            "vendure": [
+              "Listing",
+              "https://docs.vendure.io/plugins/mollie-payment"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/mollie"
+            ]
+          }
+        },
+        {
+          "name": "Klarna",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/klarn97469362120f/klarna-payments-for-shopware-6.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/klarna-payments/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/klarna-m2-klarna.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/webgriffe-sylius-klarna-payments-plugin"
+            ],
+            "saleor": [
+              "Listing",
+              "https://apps.saleor.io/apps/klarna"
+            ],
+            "scayle": [
+              "Partner",
+              "https://www.scayle.com/partner/klarna/"
+            ],
+            "medusa": [
+              "Cloud",
+              "https://docs.medusajs.com/cloud/payments/storefront"
+            ]
+          }
+        },
+        {
+          "name": "Apple Pay",
+          "links": {
+            "adobe": [
+              "Adyen",
+              "https://docs.adyen.com/plugins/adobe-commerce/supported-payment-methods/"
+            ],
+            "woo": [
+              "WooPayments",
+              "https://woocommerce.com/document/woopayments/payment-methods/apple-pay/"
+            ],
+            "shopware": [
+              "Mollie",
+              "https://docs.mollie.com/docs/shopware-6-plugin-set-up-your-payment-options"
+            ],
+            "medusa": [
+              "Cloud",
+              "https://docs.medusajs.com/cloud/payments/storefront"
+            ],
+            "saleor": [
+              "Square",
+              "https://docs.saleor.io/developer/app-store/apps/square/supported-payment-methods"
+            ]
+          }
+        },
+        {
+          "name": "Klaviyo",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/klavi31418217175f/klaviyo.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/klaviyo-for-woocommerce/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/klaviyo-magento2-extension.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/setono-sylius-klaviyo-plugin"
+            ],
+            "medusa": [
+              "Listing",
+              "https://medusajs.com/integrations/@oak-digitalmedusa-plugin-klaviyo"
+            ],
+            "saleor": [
+              "Listing",
+              "https://apps.saleor.io/apps/klaviyo"
+            ],
+            "vendure": [
+              "Listing",
+              "https://docs.vendure.io/plugins/klaviyo"
+            ],
+            "shopify": [
+              "Reviews",
+              "https://apps.shopify.com/klaviyo-reviews"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/klaviyo"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/extensions/apps/klaviyo/manifest.json"
+            ]
+          }
+        },
+        {
+          "name": "HubSpot",
+          "links": {
+            "shopware": [
+              "Forms",
+              "https://store.shopware.com/en/moorl58842188211m/hubspot-forms-integration.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/eyemagine-hubspot.html"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/hubspot-2"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/extensions/apps/hubspot/manifest.json"
+            ]
+          }
+        },
+        {
+          "name": "Mailchimp",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/memo760489318503m/mailchimp-sync.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/mailchimp-for-woocommerce/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/mailchimp-mc-magento2.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/bitbag-mailchimp-plugin"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/mailchimp"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/mailchimp-by-nulogic"
+            ]
+          }
+        },
+        {
+          "name": "Salesforce",
+          "links": {
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/integration-with-salesforce-for-woocommerce/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/opencartcity-salesforce.html"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/salesforce-sync"
+            ]
+          }
+        },
+        {
+          "name": "Google Shopping",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/lenz515629532333m/google-shopping.html"
+            ],
+            "woo": [
+              "Review feed",
+              "https://woocommerce.com/products/woocommerce-google-product-review-feed-google-shopping-ads/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/webkul-google-shopping-feed.html"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-ecommerce-google-shopping-feed/"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/systemin-sylius-google-merchant-center"
+            ],
+            "medusa": [
+              "Listing",
+              "https://medusajs.com/integrations/@weareseeedmedusa-google-merchant-center-plugin"
+            ],
+            "saleor": [
+              "Listing",
+              "https://apps.saleor.io/apps/google-merchant-center"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/feed-google-shopping"
+            ],
+            "veyndo": [
+              "File",
+              "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/extensions/apps/google-merchant/manifest.json"
+            ]
+          }
+        },
+        {
+          "name": "DHL",
+          "links": {
+            "shopware": [
+              "Shipping",
+              "https://store.shopware.com/en/viiso52049132916f/dhl-shipping.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/dhl-shipping-m2.html"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-ecommerce-dhl-shipping/"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/bitbag-sylius-dhl-plugin"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/dhl-india"
+            ],
+            "ct": [
+              "Partner",
+              "https://commercetools.com/technology-partners/dhl-commercetools-connector"
+            ],
+            "magento": [
+              "Core",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Dhl/Model/Carrier.php"
+            ]
+          }
+        },
+        {
+          "name": "UPS",
+          "links": {
+            "shopware": [
+              "Labels",
+              "https://store.shopware.com/en/esmx612287275738m/ups-labels-for-shipping-and-returns.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/ups-shipping-method/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/ups-dashboard.html"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-saas-ups-shipping/"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/odiseoteam-sylius-ups-plugin"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/ups-shipping-dashboard"
+            ],
+            "magento": [
+              "Core",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Ups/Model/Carrier.php"
+            ]
+          }
+        },
+        {
+          "name": "FedEx",
+          "links": {
+            "shopware": [
+              "Rates",
+              "https://store.shopware.com/en/prems39955657649m/fedex-shipping-costs.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/fedex-shipping-module/"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-ecommerce-fedex-shipping/"
+            ],
+            "medusa": [
+              "Listing",
+              "https://medusajs.com/integrations/@blegautmedusa-v2-fedex-fulfillment"
+            ],
+            "shopify": [
+              "Duties",
+              "https://apps.shopify.com/fedex-duty-tax"
+            ],
+            "magento": [
+              "Core",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Fedex/Model/Carrier.php"
+            ]
+          }
+        },
+        {
+          "name": "DPD",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/crays36560620996m/dpd-shipping-with-mydpd.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/kooli-dpd.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/waaz-sylius-dpd-plugin"
+            ],
+            "medusa": [
+              "Listing",
+              "https://medusajs.com/integrations/@koda-plusmedusa-plugin-dpd"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/dpd-polska"
+            ]
+          }
+        },
+        {
+          "name": "Sendcloud",
+          "links": {
+            "shopware": [
+              "Listing",
+              "https://store.shopware.com/en/sendc34537872596f/sendcloud-shipping-returns-automation-for-shopware.html"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/sendcloud-sendcloud.html"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-ecommerce-sendcloud-shipping/"
+            ],
+            "medusa": [
+              "Listing",
+              "https://medusajs.com/integrations/@saphes-sendcloud-plugin"
+            ],
+            "vendure": [
+              "Listing",
+              "https://docs.vendure.io/plugins/sendcloud"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/sendcloud"
+            ]
+          }
+        },
+        {
+          "name": "Amazon",
+          "links": {
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/ced-amazon-fba-magento-2-integration.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/odiseoteam-sylius-amazon-fba-plugin"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/amazon-fba-shipr"
+            ],
+            "shopware": [
+              "Salestio",
+              "https://store.shopware.com/en/jetli43457710775m/salestio-amazon-ebay-kaufland-etsy-integration.html"
+            ]
+          }
+        },
+        {
+          "name": "eBay",
+          "links": {
+            "shopware": [
+              "Salestio",
+              "https://store.shopware.com/en/jetli43457710775m/salestio-amazon-ebay-kaufland-etsy-integration.html"
+            ],
+            "woo": [
+              "Importer",
+              "https://woocommerce.com/products/ebay-product-importer/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/m2e-ebay-amazon-magento2.html"
+            ],
+            "bagisto": [
+              "Listing",
+              "https://bagisto.com/en/extensions/laravel-ecommerce-ebay-connector/"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/ebay-sync"
+            ]
+          }
+        },
+        {
+          "name": "TikTok",
+          "links": {
+            "shopware": [
+              "Feed",
+              "https://store.shopware.com/en/jjide42420021329m/tiktok-automatic-product-feed.html"
+            ],
+            "woo": [
+              "Listing",
+              "https://woocommerce.com/products/tiktok-for-woocommerce/"
+            ],
+            "adobe": [
+              "Shared",
+              "https://commercemarketplace.adobe.com/tiktok-tiktok.html"
+            ],
+            "sylius": [
+              "Listing",
+              "https://addons.sylius.com/en_US/products/setono-sylius-tiktok-plugin"
+            ],
+            "shopify": [
+              "Listing",
+              "https://apps.shopify.com/tiktok"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering and maintenance",
+      "question": "Look for recent releases and active reviewers. Confirm the runtime and infrastructure needed to reproduce a production workload.",
+      "rows": [
+        {
+          "base": 19,
+          "name": "Background jobs",
+          "links": {}
+        },
+        {
+          "base": 20,
+          "name": "Cache layer",
+          "links": {}
+        },
+        {
+          "base": 21,
+          "name": "External search index",
+          "links": {}
+        },
+        {
+          "base": 22,
+          "name": "Background processing",
+          "links": {}
+        },
+        {
+          "base": 23,
+          "name": "Commits · 30 days",
+          "links": {}
+        },
+        {
+          "base": 24,
+          "name": "Commits · 90 days",
+          "links": {}
+        },
+        {
+          "base": 25,
+          "name": "Latest commit",
+          "links": {}
+        },
+        {
+          "base": 26,
+          "name": "GitHub release",
+          "links": {}
+        },
+        {
+          "base": 27,
+          "name": "Release date",
+          "links": {}
+        },
+        {
+          "base": 34,
+          "name": "Recent PR authors",
+          "links": {}
+        },
+        {
+          "base": 36,
+          "name": "Primary language",
+          "links": {}
+        },
+        {
+          "base": 37,
+          "name": "Framework",
+          "links": {}
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "title": "Company and market position",
+      "question": "Identify the contracting entity, licensing boundaries and public track record. Repository dates can differ from product launches.",
+      "rows": [
+        {
+          "base": 28,
+          "name": "Company behind the project",
+          "links": {}
+        },
+        {
+          "base": 29,
+          "name": "Core license",
+          "links": {}
+        },
+        {
+          "base": 30,
+          "name": "Gartner® Magic Quadrant™",
+          "links": {}
+        },
+        {
+          "base": 31,
+          "name": "Commercial offering",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce/information-center/explore-platforms-and-services/platform-and-services"
+            ],
+            "bc": [
+              "Docs",
+              "https://www.bigcommerce.com/pricing/"
+            ],
+            "sf": [
+              "Docs",
+              "https://www.salesforce.com/de/commerce/pricing/"
+            ]
+          }
+        },
+        {
+          "name": "Repository created",
+          "links": {
+            "bagisto": [
+              "2018-09-10",
+              "https://api.github.com/repos/bagisto/bagisto"
+            ],
+            "magento": [
+              "2011-11-30",
+              "https://api.github.com/repos/magento/magento2"
+            ],
+            "medusa": [
+              "2020-01-18",
+              "https://api.github.com/repos/medusajs/medusa"
+            ],
+            "oro": [
+              "2015-07-23",
+              "https://api.github.com/repos/oroinc/orocommerce"
+            ],
+            "presta": [
+              "2012-11-19",
+              "https://api.github.com/repos/PrestaShop/PrestaShop"
+            ],
+            "saleor": [
+              "2013-02-12",
+              "https://api.github.com/repos/saleor/saleor"
+            ],
+            "shopware": [
+              "2018-05-03",
+              "https://api.github.com/repos/shopware/shopware"
+            ],
+            "spree": [
+              "2008-03-10",
+              "https://api.github.com/repos/spree/spree"
+            ],
+            "sylius": [
+              "2011-11-05",
+              "https://api.github.com/repos/Sylius/Sylius"
+            ],
+            "vendure": [
+              "2018-06-11",
+              "https://api.github.com/repos/vendurehq/vendure"
+            ],
+            "veyndo": [
+              "2026-10-01",
+              "https://api.github.com/repos/veyndo/veyndo"
+            ],
+            "woo": [
+              "2011-08-09",
+              "https://api.github.com/repos/woocommerce/woocommerce"
+            ]
+          }
+        },
+        {
+          "name": "Founding year",
+          "links": {
+            "shopware": [
+              "2000",
+              "https://www.shopware.com/en/company/"
+            ],
+            "bc": [
+              "2009",
+              "https://www.bigcommerce.com/company/careers/how-we-hire/faqs/"
+            ],
+            "shopify": [
+              "2006",
+              "https://www.shopify.com/news/shopify-announces-15-million-series-b-funding"
+            ],
+            "oro": [
+              "2012",
+              "https://oroinc.com/oro-anniversary/"
+            ],
+            "presta": [
+              "2007",
+              "https://prestashop.com/about-us/"
+            ]
+          }
+        },
+        {
+          "name": "Ownership",
+          "links": {
+            "shopware": [
+              "Founders retained majority · 2022 round",
+              "https://www.shopware.com/en/press/press-releases/shopware-raises-usd-100-million-in-growth-capital-from-carlyle-and-paypal/"
+            ]
+          }
+        },
+        {
+          "name": "Team size",
+          "links": {
+            "shopware": [
+              "450 · careers page",
+              "https://careers.shopware.com/en/"
+            ],
+            "bc": [
+              "820+ · undated FAQ",
+              "https://www.bigcommerce.com/company/careers/how-we-hire/faqs/"
+            ]
+          }
+        },
+        {
+          "name": "Public customer examples",
+          "links": {
+            "shopware": [
+              "JACOB",
+              "https://www.shopware.com/en/customers/case-studies/how-shopware-enabled-jacob-elektroniks-b2b-relaunch-in-six-months/"
+            ]
+          }
+        },
+        {
+          "name": "Pricing",
+          "links": {
+            "bc": [
+              "Docs",
+              "https://www.bigcommerce.com/pricing/"
+            ],
+            "sf": [
+              "Docs",
+              "https://www.salesforce.com/de/commerce/pricing/"
+            ],
+            "medusa": [
+              "Plans",
+              "https://docs.medusajs.com/cloud/pricing"
+            ],
+            "saleor": [
+              "Plans",
+              "https://docs.saleor.io/cloud/plans-and-usage"
+            ],
+            "vendure": [
+              "Plans",
+              "https://vendure.io/blog/introducing-vendure-plans"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "Internationalization",
+      "question": "Run one catalog across two currencies, translated URLs and country-specific tax settings.",
+      "rows": [
+        {
+          "base": 46,
+          "name": "Catalog translations",
+          "links": {
+            "ct": [
+              "Docs",
+              "https://docs.commercetools.com/instore/use-the-instore-center/localization"
+            ]
+          }
+        },
+        {
+          "base": 47,
+          "name": "Interface localization",
+          "links": {}
+        },
+        {
+          "base": 48,
+          "name": "Currency handling",
+          "links": {
+            "shopify": [
+              "Docs",
+              "https://help.shopify.com/en/manual/payments/shopify-payments/store-currency/multi-currency"
+            ],
+            "adobe": [
+              "Docs",
+              "https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/currency/currency"
+            ],
+            "scayle": [
+              "Docs",
+              "https://scayle.dev/documentation/advanced/internationalization/currencies"
+            ],
+            "sf": [
+              "Docs",
+              "https://help.salesforce.com/s/articleView?id=sf.comm_currency_considerations.htm&language=en_US&type=5"
+            ]
+          }
+        },
+        {
+          "base": 49,
+          "name": "Locale files",
+          "links": {}
+        },
+        {
+          "name": "Country configuration",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Core/src/Models/Country.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Directory/Model/Country.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/region/src/models/country.ts"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/Country.php"
+            ],
+            "saleor": [
+              "File",
+              "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/saleor/core/utils/country.py"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/System/Country/CountryDefinition.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/country.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Addressing/Model/Country.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/packages/core/src/entity/region/country.entity.ts"
+            ],
+            "woo": [
+              "File",
+              "https://github.com/woocommerce/woocommerce/blob/c0b0f5612b14d1a2234e6494c69759e9250c46ef/plugins/woocommerce/includes/class-wc-countries.php"
+            ]
+          }
+        },
+        {
+          "name": "Exchange rates",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Core/src/Helpers/Exchange/ExchangeRate.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/Directory/Model/Data/ExchangeRate.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/src/Core/Domain/Currency/QueryResult/ExchangeRate.php"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Currency/Model/ExchangeRate.php"
+            ]
+          }
+        },
+        {
+          "name": "Localized URLs",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/FPC/src/Listeners/URLRewrite.php"
+            ],
+            "magento": [
+              "File",
+              "https://github.com/magento/magento2/blob/8a698c4f04050078bc73ee03877dc550e8522191/app/code/Magento/UrlRewrite/Model/UrlRewrite.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Content/Seo/SeoUrl/SeoUrlDefinition.php"
+            ]
+          }
+        },
+        {
+          "name": "Tax zones",
+          "links": {
+            "bagisto": [
+              "File",
+              "https://github.com/bagisto/bagisto/blob/e261fb10a69632fa3542d5acbb5b30897e4b6cdb/packages/Webkul/Tax/src/Models/TaxCategory.php"
+            ],
+            "medusa": [
+              "File",
+              "https://github.com/medusajs/medusa/blob/b4d5476c9c33a53bf14559c0d555205eef9dbf29/packages/modules/tax/src/models/tax-region.ts"
+            ],
+            "oro": [
+              "File",
+              "https://github.com/oroinc/orocommerce/blob/d2bd80628244d6f98592435b4f2eede1bd6024a6/src/Oro/Bundle/TaxBundle/Entity/TaxRule.php"
+            ],
+            "presta": [
+              "File",
+              "https://github.com/PrestaShop/PrestaShop/blob/3650393c0613654d26c93c45946b8a7ed4bf35c7/classes/tax/TaxRule.php"
+            ],
+            "shopware": [
+              "File",
+              "https://github.com/shopware/shopware/blob/10e8c28a944808f8b20dba316cef349ebf940b29/src/Core/Checkout/Cart/Tax/Struct/TaxRule.php"
+            ],
+            "spree": [
+              "File",
+              "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/tax_category.rb"
+            ],
+            "sylius": [
+              "File",
+              "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/src/Sylius/Component/Taxation/Model/TaxCategory.php"
+            ],
+            "vendure": [
+              "File",
+              "https://github.com/vendurehq/vendure/blob/24ae6389744fa492dcf92155717f3076898508f9/docs/docs/reference/typescript-api/entities/tax-category.mdx"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "reviewed": "2026-12-21"
+}

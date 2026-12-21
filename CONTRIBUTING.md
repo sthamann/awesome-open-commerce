@@ -47,3 +47,11 @@ If a repository moves or data is unavailable, the job stops before publishing. C
 ## Comparison scope
 
 Set `sourceAvailable: true` on projects with use restrictions. Link their license and explain their release status. Use cases combine existing criteria for all platforms. A missing cell or a lab example excludes the project from that use case. A commercial requirement takes precedence over an add-on. Keep preview and limited-scope markers visible.
+
+## Detailed comparisons
+
+Edit [data/guide.json](data/guide.json) for the extended chapters. The 50 quick checks inherit their values from the scorecards. Each additional link pairs a short label with a specific HTTPS source. Use the commercial project keys for paid platforms covered separately. Preserve the distinction between a partner, a catalog entry, a code reference and an implemented workflow.
+
+Give the observation date, counting unit, region, version filter and inclusion rules when changing a catalog count. Check older platform generations and translated listings. A vendor network estimate can differ from public directory results. Keep both definitions visible. Update the text and chart labels if the scope changes.
+
+Run `npm run build` and `npm test`. Include the generated files in `guide/`, `assets/` and the README.

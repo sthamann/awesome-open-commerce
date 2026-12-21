@@ -1,3 +1,4 @@
+import { generate, all } from "./guide.mjs";
 import { writeFileSync } from "node:fs";
 import shots from "../data/screenshots.json" with { type: "json" };
 import {
@@ -119,7 +120,7 @@ graphic(
     " commerce projects · " +
     ids.length +
     " detailed platform comparisons · " +
-    count +
+    all.length +
     " criteria",
 );
 const populated = sections
@@ -127,7 +128,7 @@ const populated = sections
   .reduce((n, r) => n + Object.keys(r.cells).length, 0);
 emit("# Awesome Open Commerce");
 emit(
-  "**[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)",
+  "**[Full comparison](#comparison)** &nbsp; / &nbsp; **[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)",
 );
 emit(
   "Which platforms let an AI agent start checkout? Where can a buyer negotiate a quote? How active is the project? Compare open-source commerce platforms and extensions, with [source-available projects](#source-available) labeled separately.",
@@ -165,7 +166,7 @@ table(
   ],
 );
 emit(
-  "**Click a value for its source.** " +
+  "**50 quick checks** · Click a value for its source. " +
     populated +
     " of " +
     ids.length * count +
@@ -177,6 +178,7 @@ emit(
 emit(
   "Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware and creator of Veyndo. Scorecards list platforms alphabetically. The activity chart sorts by 90-day commits.",
 );
+emit(generate());
 emit('<a id="use-cases"></a>', "", "## Find a platform by use case");
 emit(
   "Each row requires every listed capability. A commercial plan takes precedence over an add-on, which can also cost money. Missing evidence and examples alone do not qualify. Follow the row link to check versions and dependencies.",
