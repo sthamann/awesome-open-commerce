@@ -6,16 +6,14 @@ const asOf = new Date().toISOString();
 const since = (days) =>
   new Date(Date.parse(asOf) - days * 86400000).toISOString();
 const repos = {};
-const selection = `nameWithOwner isArchived stargazerCount forkCount
+const selection = `nameWithOwner isArchived createdAt forkCount
 owner{avatarUrl(size:96)}
 latestRelease{tagName url publishedAt}
 defaultBranchRef{name target{ ... on Commit {
  oid committedDate month:history(since:"${since(30)}",until:"${asOf}"){totalCount}
  quarter:history(since:"${since(90)}",until:"${asOf}"){totalCount}
 }}}
-pullRequests(states:MERGED,first:100,orderBy:{field:UPDATED_AT,direction:DESC}){
- nodes{mergedAt author{__typename login}}
-}`;
+`;
 async function query(q) {
   for (let attempt = 1; ; attempt++) {
     try {
@@ -48,15 +46,8 @@ for (let i = 0; i < projects.length; i += 6) {
       throw Error("Review renamed repository: " + repo);
     const branch = entry.defaultBranchRef;
     const head = branch.target;
-    const sample = entry.pullRequests.nodes;
-    const authors = sample.filter(
-      (p) =>
-        p.author?.__typename === "User" &&
-        p.mergedAt >= since(90) &&
-        p.mergedAt <= asOf,
-    );
     repos[id] = {
-      stars: entry.stargazerCount,
+      createdAt: entry.createdAt,
       forks: entry.forkCount,
       avatar: entry.owner.avatarUrl,
       archived: entry.isArchived,
@@ -66,11 +57,51 @@ for (let i = 0; i < projects.length; i += 6) {
       month: head.month.totalCount,
       quarter: head.quarter.totalCount,
       release: entry.latestRelease,
-      prAuthors: new Set(authors.map((p) => p.author.login)).size,
-      sampleSize: sample.length,
     };
     console.log(id, head.month.totalCount, head.quarter.totalCount);
   }
+}
+const platforms = JSON.parse(
+  readFileSync("data/scorecard.json", "utf8"),
+).platforms;
+const end = Date.parse(asOf.slice(0, 10) + "T00:00:00Z");
+const day = 86400000;
+for (const id of platforms) {
+  const [owner, name] = projects.find((p) => p.id === id).repo.split("/");
+  const periods = [new Set(), new Set()];
+  const prAuthors = new Set();
+  for (const kind of ["issues", "pullRequests"]) {
+    let cursor = null;
+    for (;;) {
+      const { repository } = await query(
+        `{repository(owner:"${owner}",name:"${name}"){${kind}(first:100,after:${JSON.stringify(cursor)},orderBy:{field:CREATED_AT,direction:DESC}){nodes{createdAt author{... on User{id}}} pageInfo{endCursor hasNextPage}}}}`,
+      );
+      const page = repository[kind];
+      for (const item of page.nodes) {
+        const age = end - Date.parse(item.createdAt);
+        if (age <= 0 || age > 180 * day || !item.author?.id) continue;
+        const period = age <= 90 * day ? 0 : 1;
+        periods[period].add(item.author.id);
+        if (!period && kind === "pullRequests") prAuthors.add(item.author.id);
+      }
+      if (
+        !page.pageInfo.hasNextPage ||
+        Date.parse(page.nodes.at(-1).createdAt) < end - 180 * day
+      )
+        break;
+      if (!page.pageInfo.endCursor || cursor === page.pageInfo.endCursor)
+        throw Error("Pagination stalled for " + id);
+      cursor = page.pageInfo.endCursor;
+    }
+  }
+  const [current, previous] = periods;
+  Object.assign(repos[id], {
+    participants: current.size,
+    previous: previous.size,
+    returning: [...current].filter((a) => previous.has(a)).length,
+    prAuthors: prAuthors.size,
+  });
+  console.log(id, previous.size, "->", current.size);
 }
 writeFileSync(
   "data/github.tmp",

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "medusa",
+    "guild": "Medusa Community",
+    "url": "https://discord.com/api/v10/invites/medusajs?with_counts=true",
+    "samples": {
+      "2026-12-21": {
+        "members": 13688
+      }
+    }
+  },
+  {
+    "id": "saleor",
+    "guild": "Saleor Community",
+    "url": "https://discord.com/api/v10/invites/Zrfb2TEuVt?with_counts=true",
+    "samples": {
+      "2026-12-21": {
+        "members": 1873
+      }
+    }
+  },
+  {
+    "id": "shopware",
+    "guild": "Shopware Community",
+    "url": "https://discord.com/api/v10/invites/shopware?with_counts=true",
+    "samples": {
+      "2026-12-21": {
+        "members": 2309
+      }
+    }
+  },
+  {
+    "id": "spree",
+    "guild": "Spree Commerce",
+    "url": "https://discord.com/api/v10/invites/Xzzd3aBSKh?with_counts=true",
+    "samples": {
+      "2026-12-21": {
+        "members": 132
+      }
+    }
+  },
+  {
+    "id": "vendure",
+    "guild": "Vendure",
+    "url": "https://discord.com/api/v10/invites/4u2aSCzDDX?with_counts=true",
+    "samples": {
+      "2026-12-21": {
+        "members": 2270
+      }
+    }
+  },
+  {
+    "id": "shopware",
+    "url": "https://forum.shopware.com/about.json",
+    "samples": {
+      "2026-12-21": {
+        "members": 28755,
+        "active": 248,
+        "signups": 45
+      }
+    }
+  }
+]

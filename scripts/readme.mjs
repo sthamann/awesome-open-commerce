@@ -1,8 +1,12 @@
+import { membershipRows } from "./membership.mjs";
 import { generate, all } from "./guide.mjs";
 import { writeFileSync } from "node:fs";
 import shots from "../data/screenshots.json" with { type: "json" };
 import {
   ids,
+  windows,
+  change,
+  activityStatus,
   catalog,
   directory,
   openProjects,
@@ -18,7 +22,7 @@ import {
   root,
   licenseUrl,
 } from "./model.mjs";
-import { cover, matrix, activityChart } from "./art.mjs";
+import { cover, matrix, activityChart, communityChart } from "./art.mjs";
 
 const lines = [];
 const emit = (...parts) => lines.push(...parts, "");
@@ -380,12 +384,35 @@ emit(
   "The steward column names the project team or sponsor. License labels describe the public core. Check [Medusa’s enterprise exclusions](https://github.com/medusajs/medusa/blob/HEAD/LICENSE), [Vendure’s dual license](https://github.com/vendurehq/vendure/blob/HEAD/LICENSE.md) and [PrestaShop’s module terms](https://github.com/PrestaShop/PrestaShop/blob/HEAD/LICENSE.md) when evaluating an edition.",
 );
 section("community", "07 · Community");
-grid(["Stars", "Forks", "PR authors¹", "Community"], community);
 emit(
-  "¹ Number of distinct GitHub user accounts on PRs merged within 90 days among each repository’s 100 most recently updated merged PRs. GitHub bot accounts are excluded. This is a sample. Stars measure interest. They reveal little about the number of active merchants.",
+  "**Public participation** · Unique accounts that opened an issue or pull request in each 90-day period. Previous " +
+    windows.previous.join(" to ") +
+    ". Current " +
+    windows.current.join(" to ") +
+    " UTC. Change compares the number of active authors. Click through for the underlying GitHub searches.",
+);
+grid(
+  ["Previous 90d", "Current 90d · change", "PR authors · 90d", "Community"],
+  community,
+);
+graphic(
+  "community",
+  communityChart(),
+  "Current issue and pull request authors split by participation in the previous 90 days",
 );
 emit(
-  "Stars belong to the linked repository. We count each platform’s primary repository once. Earlier generations such as [Shopware 5](https://github.com/shopware5/shopware) and separate storefronts such as [Spree Storefront](https://github.com/spree/storefront) have their own audiences, which can overlap.",
+  "We page through both histories, deduplicate user IDs within each period and exclude GitHub Bot actors and unavailable authors. Staff and automation using regular user accounts can appear. Reviewers, commenters and contributors outside the tracked repository are outside this measure. A zero baseline has no percentage growth.",
+);
+emit(
+  "### Community membership",
+  "Public accounts can overlap across channels. A registration does not establish recent activity. Discord provides approximate server counts. Each row uses its own baseline.",
+);
+table(
+  ["Project · channel", "Earlier count", "Latest observation", "Change"],
+  membershipRows(),
+);
+emit(
+  "The [weekly channel history](data/channels.json) keeps dated totals. Once a channel has two snapshots, its change uses the nearest available observation at least 90 days earlier, or the earliest snapshot for a shorter series. Historical vendor milestones are labeled separately. A missing channel count means no reliable total was available. A dash means no comparable baseline.",
 );
 section("ecosystem", "08 · Ecosystem");
 grid(["Language", "Framework", "Catalog", "Extension model"], ecosystem);
@@ -395,7 +422,7 @@ emit(
 section("partners", "09 · Partner agencies");
 grid(["Partner directory", "Example agency"], partners);
 emit(
-  "These examples illustrate where to find implementation help. Directory inclusion does not establish project fit. Adobe’s network covers commercial products too. For Spree the linked network announcement is historical.",
+  "Shopware reports [1,200+ certified partner agencies](https://www.shopware.com/en/migration/to-shopware/). Its [2025 review](https://www.shopware.com/en/news/recap-2025/) counts 1,600 agency and technology partners together. The public finder shows a subset. These examples illustrate where to find implementation help. Directory inclusion does not establish project fit. Adobe’s network covers commercial products too. For Spree the linked network announcement is historical.",
 );
 section("integrations", "10 · Integrations");
 grid(["API example", "Stripe", "PayPal", "Webhooks"], integrations);
@@ -460,7 +487,10 @@ emit(
     " &nbsp; · &nbsp; [Source available](#source-available)",
 );
 emit(
-  "Open-source entries are sorted by implementation language and name. Storefronts may require a separate or proprietary backend. Each 90-day count links to the repository history. The directory includes dormant code for reference.",
+  "Dates show GitHub repository creation and the latest default-branch commit in UTC. The label describes this repository only. It can miss work in other branches or successor projects and includes automated commits.",
+);
+emit(
+  "**Active** · last commit within 30 days and at least 12 commits in 90 days. **Dead** · archived or no commit for 365 days. **Slow** · all other repositories. These editorial thresholds measure recent public activity. A stable release can still be supported elsewhere.",
 );
 for (const lang of langs) {
   emit('<a id="lang-' + slug(lang) + '"></a>', "", "### " + lang);
@@ -468,7 +498,15 @@ for (const lang of langs) {
 }
 function directoryTable(projects) {
   table(
-    ["Project", "What it provides", "Stack", "License", "90d commits"],
+    [
+      "Project",
+      "What it provides",
+      "License",
+      "Created",
+      "Last commit",
+      "90d commits",
+      "Status",
+    ],
     [...projects]
       .sort((a, b) => a.name.localeCompare(b.name, "en"))
       .map((p) => [
@@ -476,11 +514,18 @@ function directoryTable(projects) {
           p.stats.avatar.replaceAll("&", "&amp;") +
           '" width="18" height="18" alt=""> ' +
           project(p.id),
-        "**" + p.type + "** · " + p.description,
-        p.framework,
+        "**" + p.type + "** · " + p.framework + " · " + p.description,
         link(p.license, licenseUrl(p), p.note),
         link(
-          p.stats.archived ? "Archived" : p.stats.quarter,
+          p.stats.createdAt.slice(0, 10),
+          "https://api.github.com/repos/" + p.repo,
+        ),
+        link(
+          p.stats.lastCommit.slice(0, 10),
+          p.url + "/commit/" + p.stats.revision,
+        ),
+        link(
+          p.stats.quarter,
           p.url +
             "/commits/" +
             p.stats.revision +
@@ -492,10 +537,9 @@ function directoryTable(projects) {
             date(p.stats.lastCommit) +
             " · " +
             p.stats.month +
-            " in 30 days · " +
-            p.stats.stars +
-            " stars",
+            " in 30 days",
         ),
+        "**" + activityStatus(p.stats) + "**",
       ]),
   );
 }

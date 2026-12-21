@@ -1,3 +1,4 @@
+import { memberSummary } from "./membership.mjs";
 import { mkdirSync, writeFileSync } from "node:fs";
 import data from "../data/guide.json" with { type: "json" };
 import { ids, catalog, sections, date, asOf } from "./model.mjs";
@@ -57,7 +58,9 @@ const scope =
   "**—** means evidence is missing or the question does not apply. It never means no. **File** links to relevant source or implementation material. **Docs** links to vendor documentation. Neither guarantees inclusion in a particular plan. **Core**, **Add-on**, **Paid** and **Lab** follow the [scorecard definitions](../README.md#method). † marks a preview and ‡ a limitation.";
 const integrations =
   "**Listing** identifies a catalog entry. **Shared** marks Adobe’s joint marketplace, where edition compatibility needs checking. **Partner** identifies a business relationship only. **Recipe** is a guide to building a solution. Check the linked publisher, supported version, read and write operations, credentials and fees. A product feed alone cannot demonstrate order sync.";
-const ecosystem = `[Shopware’s network page](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/) reports 1,200+ partner agencies worldwide. Its public agency search returned 234 results. The difference in scope prevents treating the directory as a census.
+const ecosystem = `[Shopware’s network page](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/) reports 1,200+ partner agencies worldwide. Its [2025 review](https://www.shopware.com/en/news/recap-2025/) reports 1,600 agency and technology partners combined. The [agency finder](https://www.shopware.com/en/partner/agencies/) returned 234 public listings on 21 Dec 2026. These are overlapping populations.
+
+See the [community table](../README.md#community) for reported membership, recent participation and growth. Participation counts unique issue and pull request authors in consecutive 90-day windows.
 
 ### How to reproduce the counts
 
@@ -188,7 +191,7 @@ export function generate() {
     ),
     "![Selected capabilities for complex commerce](assets/complex.svg)",
     "### Ecosystem and adoption",
-    "Counts use each directory’s own units. For example, Shopware lists 234 public agency results and [reports 1,200+ partner agencies worldwide](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/). [Counting methods and release examples](guide/ecosystem.md) · Reviewed " +
+    "Community counts refer to individual channels. Hub growth compares the [2025 recap](https://www.shopware.com/en/news/recap-2025/) with December 2026. [Membership history and active authors](#community) · Network totals and public listings have different scopes. [Counting methods and release examples](guide/ecosystem.md) · Reviewed " +
       data.reviewed +
       ".",
     table(
@@ -197,15 +200,18 @@ export function generate() {
         "Catalog",
         "Version filter",
         "Partners",
+        "Community channel",
         "Live stores · Store Leads",
       ],
       ids.map((k) => [
         names[k],
-        ...[6, 7, 9, 10].map((i) => render(cell(eco[i], k))),
+        ...[6, 7, 9].map((i) => render(cell(eco[i], k))),
+        memberSummary(k),
+        render(cell(eco[10], k)),
       ]),
     ),
     "![Declared extension compatibility](assets/depth.svg)",
-    "![GitHub stars and detected live stores](assets/adoption.svg)",
+    "![Active issue and pull request authors and detected live stores](assets/adoption.svg)",
     "The chart uses the four projects with Store Leads reports for the same December date. Headless systems can be hard to detect. [Other reports, publishers and BuiltWith estimates](guide/ecosystem.md) · [Repository timeline](guide/company.md).",
   ].join("\n\n");
 }

@@ -83,26 +83,26 @@ function metric(k, p) {
           asOf,
       );
     }
-    case "stars":
+    case "previous":
+    case "participants":
+    case "prAuthors": {
+      const prior = k === "previous";
+      const dates = prior ? windows.previous : windows.current;
+      const filter =
+        (k === "prAuthors" ? "is:pr " : "") + "created:" + dates.join("..");
       return detail(
-        counted.format(v),
-        "Stars on the public repository at the snapshot date. Installation counts can differ.",
-        repo + "/stargazers",
+        counted.format(v) +
+          (k === "participants" ? " (" + change(v, s.previous) + ")" : ""),
+        (k === "prAuthors" ? "Pull request" : "Issue or pull request") +
+          " authors, " +
+          dates.join(" to ") +
+          " UTC. Accounts counted once. " +
+          (k === "participants"
+            ? s.returning + " also participated in the preceding period."
+            : ""),
+        repo + "/issues?q=" + encodeURIComponent(filter),
       );
-    case "forks":
-      return detail(
-        counted.format(v),
-        "GitHub fork count at the snapshot date.",
-        repo + "/forks",
-      );
-    case "prAuthors":
-      return detail(
-        String(v),
-        "Distinct GitHub user accounts on PRs merged within 90 days among the " +
-          s.sampleSize +
-          " most recently updated merged PRs sampled. Bot accounts identified by GitHub are excluded. This is a lower bound.",
-        repo + "/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc",
-      );
+    }
     case "release":
     case "published":
       return s.release
@@ -133,6 +133,24 @@ function metric(k, p) {
     default:
       throw Error("Unknown metric " + k);
   }
+}
+const iso = (d) =>
+  new Date(Date.parse(asOf.slice(0, 10)) - d * 86400000)
+    .toISOString()
+    .slice(0, 10);
+export const windows = {
+  previous: [iso(180), iso(91)],
+  current: [iso(90), iso(1)],
+};
+export function change(now, before) {
+  if (!before) return now ? "no baseline" : "0 → 0";
+  const pct = (100 * (now - before)) / before;
+  return (pct > 0 ? "+" : "") + pct.toFixed(1) + "%";
+}
+export function activityStatus(stats, at = asOf) {
+  const days = (Date.parse(at) - Date.parse(stats.lastCommit)) / 86400000;
+  if (stats.archived || days >= 365) return "Dead";
+  return days <= 30 && stats.quarter >= 12 ? "Active" : "Slow";
 }
 export const sections = data.sections.map((s) => ({
   ...s,

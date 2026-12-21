@@ -214,19 +214,19 @@ function frame(title, subtitle, h, body) {
 }
 export function adoption(reports) {
   const keys = ids.filter((k) => reports[k]?.[0].endsWith("Dec 11 2026"));
-  const stars = (k) => catalog[k].stats.stars;
+  const authors = (k) => catalog[k].stats.participants;
   const stores = (k) => parseInt(reports[k][0].replaceAll(",", ""));
   let body =
-    t(280, 133, "GitHub stars · " + date(asOf), 19, 700, violet) +
+    t(280, 133, "90d authors · snapshot " + date(asOf), 19, 700, violet) +
     t(725, 133, "Live stores · 11 Dec 2026", 19, 700, "#087f68");
   for (const [i, k] of keys.entries()) {
     const y = 165 + i * 56;
     body += t(36, y + 17, catalog[k].name, 20, 600, ink);
     for (const [x, measure, color] of [
-      [280, stars, violet],
+      [280, authors, violet],
       [725, stores, "#087f68"],
     ]) {
-      const w = (308 * measure(k)) / Math.max(...keys.map(measure));
+      const w = (308 * measure(k)) / Math.max(1, ...keys.map(measure));
       body +=
         rect(x, y, 308, 20, "#eff2f8", 4) +
         rect(x, y, w, 20, color, Math.min(w / 2, 4)) +
@@ -242,7 +242,7 @@ export function adoption(reports) {
     }
   }
   return frame(
-    "Developer interest and storefront adoption",
+    "Community participation and storefront adoption",
     "Each column has its own linear scale. Store Leads estimates can include multiple stores per merchant.",
     165 + 56 * keys.length,
     body,
@@ -366,6 +366,41 @@ export function complexMap(chapters, cell) {
     "Complex commerce · selected evidence",
     "File and Docs identify implementation leads. A dash means unverified. ‡ marks limited scope. See the linked chapters for details.",
     581,
+    body,
+  );
+}
+
+export function communityChart() {
+  const top = Math.max(1, ...ids.map((k) => catalog[k].stats.participants));
+  let body =
+    rect(240, 110, 16, 16, violet, 3) +
+    t(267, 124, "Also active in previous 90 days", 17, 500, ink) +
+    rect(590, 110, 16, 16, "#83dfca", 3) +
+    t(617, 124, "Active only in current window", 17, 500, ink) +
+    t(1155, 124, "Total", 17, 600, ink, "end");
+  ids.forEach((k, i) => {
+    const y = 151 + i * 34,
+      { returning, participants } = catalog[k].stats;
+    const scale = 815 / top;
+    body +=
+      t(35, y + 16, catalog[k].name, 18, 600, ink) +
+      rect(240, y, 815, 20, muted, 3) +
+      rect(240, y, returning * scale, 20, violet) +
+      rect(
+        240 + returning * scale,
+        y,
+        (participants - returning) * scale,
+        20,
+        "#83dfca",
+      ) +
+      t(1155, y + 16, participants, 17, 600, ink, "end");
+  });
+  return frame(
+    "Who contributed in the last 90 days?",
+    "Distinct issue and pull request authors through " +
+      date(new Date(Date.parse(asOf) - 86400000)) +
+      " UTC. Returning authors appear in both 90-day windows.",
+    576,
     body,
   );
 }

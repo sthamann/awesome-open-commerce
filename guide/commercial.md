@@ -296,8 +296,8 @@ Check the local implementation market and the upgrade path for required extensio
 
 | Criterion | Adobe Commerce | BigCommerce | commercetools |
 | --- | --- | --- | --- |
-| GitHub stars | — | — | — |
-| Forks | — | — | — |
+| Previous 90d participants | — | — | — |
+| Active participants and change | — | — | — |
 | Community channel | — | — | — |
 | Extensions & apps | [Catalog](https://commercemarketplace.adobe.com/) | [Catalog](https://www.bigcommerce.com/apps/) | [Partners](https://commercetools.com/partners) |
 | Agency finder | — | — | — |
@@ -311,8 +311,8 @@ Check the local implementation market and the upgrade path for required extensio
 
 | Criterion | Salesforce Commerce Cloud | SCAYLE | Shopify |
 | --- | --- | --- | --- |
-| GitHub stars | — | — | — |
-| Forks | — | — | — |
+| Previous 90d participants | — | — | — |
+| Active participants and change | — | — | — |
 | Community channel | — | — | — |
 | Extensions & apps | — | [Partners](https://www.scayle.com/partner/) | [Catalog](https://apps.shopify.com/) |
 | Agency finder | — | — | — |
@@ -324,7 +324,9 @@ Check the local implementation market and the upgrade path for required extensio
 | Live stores · Store Leads | [5,306 · Dec 11 2026 · Demandware](https://storeleads.app/reports/demandware) | [133 · Aug 7 2026](https://storeleads.app/reports/scayle) | [3,480,494 · Dec 18 2026](https://storeleads.app/reports/shopify) |
 | Live sites · BuiltWith | [6,192](https://trends.builtwith.com/shop/Salesforce-Commerce-Cloud) | [409](https://trends.builtwith.com/shop/SCAYLE) | [7,291,259](https://trends.builtwith.com/shop/Shopify) |
 
-[Shopware’s network page](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/) reports 1,200+ partner agencies worldwide. Its public agency search returned 234 results. The difference in scope prevents treating the directory as a census.
+[Shopware’s network page](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/) reports 1,200+ partner agencies worldwide. Its [2025 review](https://www.shopware.com/en/news/recap-2025/) reports 1,600 agency and technology partners combined. The [agency finder](https://www.shopware.com/en/partner/agencies/) returned 234 public listings on 21 Dec 2026. These are overlapping populations.
+
+See the [community table](../README.md#community) for reported membership, recent participation and growth. Participation counts unique issue and pull request authors in consecutive 90-day windows.
 
 ### How to reproduce the counts
 

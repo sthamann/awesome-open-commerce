@@ -3,6 +3,9 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import {
   directory,
+  activityStatus,
+  change,
+  windows,
   pathsFor,
   ids,
   sections,
@@ -48,21 +51,23 @@ test("directory entries match a complete GitHub snapshot", () => {
       https(s.release.url);
     }
     https(s.avatar);
-    for (const key of [
-      "stars",
-      "forks",
-      "month",
-      "quarter",
-      "prAuthors",
-      "sampleSize",
-    ])
+    for (const key of ["forks", "month", "quarter"])
       assert.ok(Number.isInteger(s[key]) && s[key] >= 0, p.id + " " + key);
-    assert.ok(
-      s.month <= s.quarter &&
-        s.prAuthors <= s.sampleSize &&
-        s.sampleSize <= 100,
-      p.id,
-    );
+    utc(s.createdAt);
+    assert.ok(s.month <= s.quarter);
+    if (ids.includes(p.id)) {
+      for (const field of [
+        "previous",
+        "participants",
+        "returning",
+        "prAuthors",
+      ])
+        assert.ok(Number.isInteger(s[field]) && s[field] >= 0);
+      assert.ok(
+        s.prAuthors <= s.participants &&
+          s.returning <= Math.min(s.participants, s.previous),
+      );
+    }
   }
 });
 
@@ -245,19 +250,63 @@ test("retired services and seller reviews stay outside the active comparisons", 
   );
 });
 
-test("each star count links to the compared repository only", () => {
-  const stars = sections
-    .find((s) => s.id === "community")
-    .rows.find((r) => r.metric === "stars");
-  const table = doc
-    .split("\n\n")
-    .find((t) => t.startsWith("| Platform | Stars |"));
+test("the public directory displays creation, latest commit and status for each repo", () => {
+  const listing = doc.split('<a id="directory"></a>')[1];
+  for (const p of directory) {
+    const row = listing
+      .split("\n")
+      .find(
+        (l) =>
+          l.includes("/commit/" + p.stats.revision) &&
+          l.includes("repos/" + p.repo + ")"),
+      );
+    assert.ok(
+      row?.includes(p.stats.createdAt.slice(0, 10)) &&
+        row.includes(p.stats.lastCommit.slice(0, 10)) &&
+        row.endsWith("**" + activityStatus(p.stats) + "** |"),
+      p.id,
+    );
+  }
+  const status = (days, quarter, archived = false) =>
+    activityStatus({
+      archived,
+      quarter,
+      lastCommit: new Date(Date.parse(asOf) - days * 86400000).toISOString(),
+    });
+  assert.deepEqual(
+    [
+      status(30, 12),
+      status(31, 12),
+      status(1, 11),
+      status(364, 0),
+      status(365, 0),
+      status(1, 99, true),
+    ],
+    ["Active", "Slow", "Slow", "Slow", "Dead", "Dead"],
+  );
+});
+test("community comparison covers adjacent full windows with no fictitious zero-base growth", () => {
+  assert.equal(
+    Date.parse(windows.current[0]) - Date.parse(windows.previous[0]),
+    90 * 86400000,
+  );
+  assert.equal(
+    Date.parse(windows.current[0]) - Date.parse(windows.previous[1]),
+    86400000,
+  );
+  assert.equal(change(303, 277), "+9.4%");
+  assert.equal(change(2, 0), "no baseline");
+  assert.doesNotMatch(doc, /stargazers|github stars/i);
   for (const id of ids) {
-    const p = catalog[id];
-    const expected = p.stats.stars.toLocaleString("en-US");
-    assert.equal(stars.cells[id].value, expected);
-    assert.equal(stars.cells[id].source, p.url + "/stargazers");
-    assert.ok(table.includes("[" + expected + "](" + p.url + "/stargazers "));
+    const s = catalog[id].stats;
+    assert.ok(
+      doc.includes(
+        s.participants.toLocaleString("en-US") +
+          " (" +
+          change(s.participants, s.previous) +
+          ")",
+      ),
+    );
   }
 });
 

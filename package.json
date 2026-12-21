@@ -10,6 +10,6 @@
     "build": "node scripts/readme.mjs",
     "test": "node --test tests/*.test.mjs",
     "check": "npm run build && npm test && git diff --exit-code -- README.md guide assets",
-    "refresh": "node scripts/sync.mjs && npm run build"
+    "refresh": "node scripts/sync.mjs && node scripts/channels.mjs && npm run build"
   }
 }

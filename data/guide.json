@@ -2515,12 +2515,12 @@
       "rows": [
         {
           "base": 32,
-          "name": "GitHub stars",
+          "name": "Previous 90d participants",
           "links": {}
         },
         {
           "base": 33,
-          "name": "Forks",
+          "name": "Active participants and change",
           "links": {}
         },
         {
@@ -2651,8 +2651,8 @@
           "name": "Partner footprint",
           "links": {
             "shopware": [
-              "234 agency results",
-              "https://www.shopware.com/en/partner/agencies/"
+              "1,200+ certified agencies",
+              "https://www.shopware.com/en/migration/to-shopware/"
             ],
             "woo": [
               "184 partners",

@@ -38,9 +38,11 @@ The check workflow rebuilds everything and fails on an unexpected difference. It
 
 ## Repository activity
 
-The [weekly workflow](.github/workflows/refresh.yml) runs on Mondays at 06:17 UTC. It updates repository facts only. To refresh them locally, authenticate the GitHub CLI with `gh auth login`, then run `npm run refresh` and `npm test`.
+The [weekly workflow](.github/workflows/refresh.yml) runs on Mondays at 06:17 UTC. It updates repository facts and selected public membership counts. To refresh them locally, authenticate the GitHub CLI with `gh auth login`, then run `npm run refresh` and `npm test`.
 
-The snapshot records one UTC cutoff, the default branch and its commit ID, 30 and 90 days of history, stars, forks and the release GitHub labels latest. The 30-day count is part of the 90-day count. PR author counts use up to 100 recently updated merged PRs per project and exclude accounts marked as bots by GitHub. See [scripts/sync.mjs](scripts/sync.mjs) for the query.
+The snapshot includes repository creation dates, default branch commits, 30 and 90 days of history and GitHub releases. For the compared projects, [the sync](scripts/sync.mjs) pages through all issues and pull requests opened during the previous 180 complete UTC days. It counts distinct GitHub User IDs in two adjacent 90-day windows and publishes aggregates only. The percentage uses the older period as its denominator. Accounts seen only in the later period may have participated before the study.
+
+[Channel snapshots](data/channels.json) record public Discord estimates and forum statistics separately. If a channel is unavailable, the previous reading retains its date. Keep vendor milestones tied to a specific source and channel. Avoid totals that double count memberships.
 
 If a repository moves or data is unavailable, the job stops before publishing. Check the upstream project and its license before updating the repository name. Editorial findings, screenshots and analyst positions require manual review.
 

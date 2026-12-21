@@ -76,3 +76,15 @@ test("catalog scope stays distinct from release evidence and repository metrics"
     assert.ok(svg.includes("<title>"));
   }
 });
+
+test("community membership, agency totals and directory counts remain distinct", () => {
+  const doc = read("README.md");
+  const summary = doc.split("\n").find((l) => l.startsWith("| Shopware |"));
+  assert.match(summary, /1,200\+ certified agencies/);
+  assert.match(summary, /6,600\+ Hub/);
+  assert.ok(
+    doc.includes("3,850 · 2025 recap") &&
+      doc.includes("At least +71% since recap"),
+  );
+  assert.ok(read("guide/ecosystem.md").includes("234 public listings"));
+});

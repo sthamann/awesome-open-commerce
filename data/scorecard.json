@@ -1656,18 +1656,18 @@
       "name": "Community",
       "rows": [
         {
-          "name": "GitHub stars",
-          "description": "Repository bookmarks, not merchant count",
-          "metric": "stars"
+          "name": "Previous 90d participants",
+          "description": "Issue and PR authors in the previous 90 days",
+          "metric": "previous"
         },
         {
-          "name": "Forks",
-          "description": "Public repository forks",
-          "metric": "forks"
+          "name": "Active participants and change",
+          "description": "Distinct GitHub issue and PR authors over 90 days",
+          "metric": "participants"
         },
         {
           "name": "Recent PR authors",
-          "description": "90 days · latest 100 updated merged PRs",
+          "description": "All PR authors by opening date over 90 days",
           "metric": "prAuthors"
         },
         {
@@ -1676,9 +1676,9 @@
           "cells": {
             "shopware": {
               "status": "value",
-              "note": "Shopware community chat.",
-              "source": "https://chat.shopware.com/",
-              "value": "Discord"
+              "note": "The Community Hub reports 6,600+ members and 700+ contributors in December 2026. Discord and forum accounts may overlap.",
+              "source": "https://hub.shopware.com/",
+              "value": "Community Hub · 6,600+"
             },
             "woo": {
               "status": "value",
