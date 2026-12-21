@@ -63,7 +63,7 @@ export function cover() {
  ${rect(0, 0, 1200, 330, "url(#bg)", 22)}
  ${rect(615, 0, 585, 330, "url(#grid)", 22)}
  <g transform="translate(54 47)"><path fill="${mint}" d="M0 9 18 0 36 9 18 18Z M0 14 18 23 36 14v7L18 30 0 21Z"/></g>
- ${t(108, 70, "THE OPEN SOURCE DIRECTORY", 17, 700, lilac, "start", 'letter-spacing="3.3"')}
+ ${t(108, 70, "THE COMMERCE DIRECTORY", 17, 700, lilac, "start", 'letter-spacing="3.3"')}
  ${t(50, 153, "Open Commerce", 77, 700, white, "start", 'letter-spacing="-3.7"')}
  ${t(54, 201, "E-commerce platforms, side by side.", 27, 400, "#d7dcf3")}
  ${rect(55, 238, 551, 1, "#434768")}
@@ -88,7 +88,7 @@ export function cover() {
  <path d="M-188 29l-34-18v38l34 18 34-18V11Z" fill="#aa9bff"/><path d="M-222 11l34-18 34 18-34 18Z" fill="#ddd9ff"/><path d="M-188 29v38" fill="none"/>
  </g></g>`;
   return svg(
-    "Open Commerce · An open-source e-commerce platform directory",
+    "Open Commerce · A commerce platform directory",
     330,
     art,
   );

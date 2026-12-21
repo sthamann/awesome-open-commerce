@@ -22,7 +22,7 @@
   {
     "id": "magento",
     "image": "https://raw.githubusercontent.com/AdobeDocs/commerce-admin.en/29c5024299505f6f0dcbb5e66c8e1f9c5b5da076/help/catalog/assets/products-grid.png",
-    "caption": "Adobe Commerce admin guide \u00b7 product grid"
+    "caption": "Adobe Commerce admin guide · product grid"
   },
   {
     "id": "saleor",
@@ -55,8 +55,13 @@
     "caption": "Sylius 2 admin dashboard"
   },
   {
+    "id": "veyndo",
+    "image": "https://raw.githubusercontent.com/veyndo/veyndo/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/assets/readme/showcase-studio-business-models.png",
+    "caption": "Studio · business models (source available)"
+  },
+  {
     "id": "shopnex",
     "image": "https://raw.githubusercontent.com/shopnex-ai/shopnex/766a04a853722589e91ba0a40d40e843b428c1d4/docs/images/dashboard.png",
-    "caption": "Directory extra \u00b7 store dashboard"
+    "caption": "Directory extra · store dashboard"
   }
 ]

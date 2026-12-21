@@ -540,5 +540,18 @@
     "description": "Laravel shop built on GP247. Multi-vendor and multi-store are separately offered Pro plugins.",
     "monogram": true,
     "licenseFile": "LICENSE"
+  },
+  {
+    "id": "veyndo",
+    "name": "Veyndo",
+    "repo": "veyndo/veyndo",
+    "type": "Platform",
+    "lang": "Rust",
+    "framework": "Rust / React / PostgreSQL",
+    "license": "VSUL 1.0",
+    "sourceAvailable": true,
+    "description": "Combine physical goods, rentals and service bookings in one checkout. Studio and agents use the same commerce operations.",
+    "note": "Source available. Review the restrictions on commercial hosting and redistribution.",
+    "licenseFile": "LICENSE"
   }
 ]

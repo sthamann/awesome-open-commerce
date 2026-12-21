@@ -4,6 +4,9 @@ import {
   ids,
   catalog,
   directory,
+  openProjects,
+  restrictedProjects,
+  pathsFor,
   sections,
   date,
   asOf,
@@ -113,7 +116,7 @@ graphic(
   cover(),
   "Open Commerce · " +
     directory.length +
-    " open-source e-commerce projects · " +
+    " commerce projects · " +
     ids.length +
     " detailed platform comparisons · " +
     count +
@@ -122,12 +125,12 @@ graphic(
 const populated = sections
   .flatMap((s) => s.rows)
   .reduce((n, r) => n + Object.keys(r.cells).length, 0);
-emit("# Awesome Open Source E-commerce Platforms");
+emit("# Awesome Open Commerce");
 emit(
-  "**[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)",
+  "**[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)",
 );
 emit(
-  "Which platforms let an AI agent start checkout? Where can a buyer negotiate a quote? How active is the project? Compare the public code, extensions and commercial editions side by side.",
+  "Which platforms let an AI agent start checkout? Where can a buyer negotiate a quote? How active is the project? Compare open-source commerce platforms and extensions, with [source-available projects](#source-available) labeled separately.",
 );
 emit(
   "**Editorial review** " +
@@ -166,13 +169,61 @@ emit(
     populated +
     " of " +
     ids.length * count +
-    " cells link to evidence. A dash (—) means no verified entry. Expand the notes below each editorial table for scope and setup.",
+    " cells link to evidence. A dash (—) in a scorecard means no verified entry. Expand the notes below each editorial table for scope and setup.",
 );
 emit(
   "**Core** · public platform or default starter &nbsp; **Add-on** · separate integration, possibly paid &nbsp; **Paid** · commercial edition or plan &nbsp; **Lab** · example or custom build &nbsp; **†** · experimental or beta &nbsp; **‡** · partial evidence or limited scope",
 );
 emit(
-  "Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware. Platform order is fixed in comparison tables. The activity chart sorts by 90-day commits. There is no overall vendor ranking.",
+  "Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopware and creator of Veyndo. Scorecards list platforms alphabetically. The activity chart sorts by 90-day commits.",
+);
+emit('<a id="use-cases"></a>', "", "## Find a platform by use case");
+emit(
+  "Each row requires every listed capability. A commercial plan takes precedence over an add-on, which can also cost money. Missing evidence and examples alone do not qualify. Follow the row link to check versions and dependencies.",
+);
+const scenarios = [
+  ["Admin and storefront MCP", "agentic", [agents[0], agents[1]]],
+  ["Product feeds and UCP", "agentic", [agents[3], agents[4]]],
+  [
+    "Multiple channels and stock locations",
+    "features",
+    [features[2], features[4]],
+  ],
+  ["Company accounts, quotes and purchase approvals", "b2b", b2b.slice(0, 3)],
+  ["Background jobs, caching and external search", "scale", scale.slice(0, 3)],
+  [
+    "Stripe, PayPal and outbound webhooks",
+    "integrations",
+    integrations.slice(1),
+  ],
+];
+table(
+  [
+    "Requirements",
+    "All in core",
+    "Includes an add-on",
+    "Requires a commercial plan",
+  ],
+  scenarios.map(([label, anchor, rows]) => {
+    const paths = pathsFor(rows);
+    return [
+      link(label, "#" + anchor),
+      ...["core", "extension", "commercial"].map(
+        (kind) =>
+          paths[kind]
+            .map(
+              ({ id, experimental, limited }) =>
+                catalog[id].name +
+                (experimental ? "†" : "") +
+                (limited ? "‡" : ""),
+            )
+            .join(", ") || "—",
+      ),
+    ];
+  }),
+);
+emit(
+  "† Experimental or beta · ‡ Limited scope. [Veyndo](#source-available) is source available under VSUL 1.0. Its [release checks](https://github.com/veyndo/veyndo/blob/main/docs/status.md) are still open. Core describes where the code ships, independent of production readiness.",
 );
 section("agentic", "01 · Agentic commerce");
 emit(
@@ -332,7 +383,7 @@ emit(
   "¹ Number of distinct GitHub user accounts on PRs merged within 90 days among each repository’s 100 most recently updated merged PRs. GitHub bot accounts are excluded. This is a sample. Stars measure interest. They reveal little about the number of active merchants.",
 );
 emit(
-  "Stars belong to a single repository. [Shopware 6 moved from shopware/platform](https://www.shopware.com/de/news/shopware-github-repository-will-move/) to shopware/shopware in 2023. [Shopware 5](https://github.com/shopware5/shopware) has its own history. The same account can star both. We report only the linked repository for each platform and never sum stars across repositories.",
+  "Stars belong to the linked repository. We count each platform’s primary repository once. Earlier generations such as [Shopware 5](https://github.com/shopware5/shopware) and separate storefronts such as [Spree Storefront](https://github.com/spree/storefront) have their own audiences, which can overlap.",
 );
 section("ecosystem", "08 · Ecosystem");
 grid(["Language", "Framework", "Catalog", "Extension model"], ecosystem);
@@ -361,8 +412,13 @@ section("screenshots", "Screenshots · inside the platforms");
 emit(
   "Open a screenshot at full resolution or choose a project name to inspect its code. These are upstream screenshots from product documentation and project repositories. Versions and editions vary.",
 );
-for (let j = 0; j < shots.length; j += 2) {
-  const pair = shots.slice(j, j + 2);
+const orderedShots = [...shots].sort(
+  (a, b) =>
+    Number(ids.includes(b.id)) - Number(ids.includes(a.id)) ||
+    catalog[a.id].name.localeCompare(catalog[b.id].name, "en"),
+);
+for (let j = 0; j < orderedShots.length; j += 2) {
+  const pair = orderedShots.slice(j, j + 2);
   const markup = pair.map(
     (s) =>
       '<a href="' +
@@ -383,8 +439,8 @@ for (let j = 0; j < shots.length; j += 2) {
 emit(
   "Screenshots remain with their original publishers. The Magento illustration comes from the shared Adobe Commerce admin documentation. ShopNex is shown as an additional directory project.",
 );
-section("directory", "12 · Open-source project directory");
-const langs = [...new Set(directory.map((p) => p.lang))].sort();
+section("directory", "12 · Project directory");
+const langs = [...new Set(openProjects.map((p) => p.lang))].sort();
 const slug = (l) => (l === "C#" ? "c-sharp" : l.toLowerCase());
 emit(
   langs
@@ -393,22 +449,25 @@ emit(
         "[" +
         l +
         " · " +
-        directory.filter((p) => p.lang === l).length +
+        openProjects.filter((p) => p.lang === l).length +
         "](#lang-" +
         slug(l) +
         ")",
     )
-    .join(" &nbsp; · &nbsp; "),
+    .join(" &nbsp; · &nbsp; ") +
+    " &nbsp; · &nbsp; [Source available](#source-available)",
 );
 emit(
-  "Sorted by implementation language and name. Storefronts may require a separate or proprietary backend. Each 90-day count links to the repository history. The directory includes dormant code for reference.",
+  "Open-source entries are sorted by implementation language and name. Storefronts may require a separate or proprietary backend. Each 90-day count links to the repository history. The directory includes dormant code for reference.",
 );
 for (const lang of langs) {
   emit('<a id="lang-' + slug(lang) + '"></a>', "", "### " + lang);
+  directoryTable(openProjects.filter((p) => p.lang === lang));
+}
+function directoryTable(projects) {
   table(
     ["Project", "What it provides", "Stack", "License", "90d commits"],
-    directory
-      .filter((p) => p.lang === lang)
+    [...projects]
       .sort((a, b) => a.name.localeCompare(b.name, "en"))
       .map((p) => [
         '<img src="' +
@@ -438,6 +497,11 @@ for (const lang of langs) {
       ]),
   );
 }
+emit('<a id="source-available"></a>', "", "### Source-available projects");
+directoryTable(restrictedProjects);
+emit(
+  "Veyndo’s [license guide](https://github.com/veyndo/veyndo/blob/main/docs/licensing.md) allows running your own store. Offering a hosted commerce platform to other merchants requires a separate license. The [project status](https://github.com/veyndo/veyndo/blob/main/docs/status.md) lists outstanding release checks. The scorecards describe the public code.",
+);
 emit("### Older entries and licensing changes");
 emit(
   "The [original directory](https://github.com/olivrg/Awesome-Open-Source-eCommerce-Platforms/tree/8da582ba2ba8577cd3abf7a54a87b4703b5ed1b0) inspired this project. A few projects need additional context.",

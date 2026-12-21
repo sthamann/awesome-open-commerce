@@ -4,7 +4,7 @@ import projects from "../data/projects.json" with { type: "json" };
 export const root = "https://github.com/sthamann/awesome-open-commerce";
 export const asOf = stats.asOf;
 export const reviewed = data.reviewed;
-export const ids = data.platforms;
+export const ids = [...data.platforms];
 export const counted = new Intl.NumberFormat("en-US");
 export const date = (v) =>
   new Date(v).toLocaleDateString("en-US", {
@@ -19,6 +19,9 @@ export const directory = projects.map((p) => ({
   url: "https://github.com/" + p.repo,
 }));
 export const catalog = Object.fromEntries(directory.map((p) => [p.id, p]));
+ids.sort((a, b) => catalog[a].name.localeCompare(catalog[b].name, "en"));
+export const openProjects = directory.filter((p) => !p.sourceAvailable);
+export const restrictedProjects = directory.filter((p) => p.sourceAvailable);
 export const labels = {
   core: "Built-in",
   extension: "Add-on",
@@ -113,7 +116,7 @@ function metric(k, p) {
             s.release.url,
           )
         : detail(
-            "No release",
+            "No GitHub release",
             "No latest GitHub release was returned. Check tags or the project package registry.",
             repo + "/releases",
           );
@@ -142,3 +145,23 @@ export const sections = data.sections.map((s) => ({
   })),
 }));
 export const count = sections.reduce((n, s) => n + s.rows.length, 0);
+
+// Classify only the route documented in every cell of a scenario.
+export function pathsFor(rows) {
+  const paths = { core: [], extension: [], commercial: [] };
+  for (const id of ids) {
+    const cells = rows.map((r) => r.cells[id]);
+    if (cells.some((c) => !c || !Object.hasOwn(paths, c.status))) continue;
+    const path = cells.some((c) => c.status === "commercial")
+      ? "commercial"
+      : cells.some((c) => c.status === "extension")
+        ? "extension"
+        : "core";
+    paths[path].push({
+      id,
+      experimental: cells.some((c) => c.experimental),
+      limited: cells.some((c) => c.limited),
+    });
+  }
+  return paths;
+}

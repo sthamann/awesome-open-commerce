@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-21",
   "platforms": [
     "shopware",
     "woo",
@@ -11,7 +11,8 @@
     "saleor",
     "vendure",
     "sylius",
-    "spree"
+    "spree",
+    "veyndo"
   ],
   "sections": [
     {
@@ -80,6 +81,11 @@
               "status": "extension",
               "note": "Independent MCP server creates and updates simple products via the Bagisto admin REST API.",
               "source": "https://github.com/mefistofeles00/bagisto-mcp-server"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Merchant tools can prepare changes. Applying a change requires an authorized personal session and approval.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/connectors.md"
             }
           }
         },
@@ -131,6 +137,11 @@
               "note": "CartAgent documents a demo endpoint for product lookup, cart preparation and a checkout handoff. No built-in shopper endpoint is inferred.",
               "source": "https://github.com/Oakhampton1111/cartagent/blob/af88e50b0b691b47df751a37eb2842570aef4f05/README.md",
               "value": "Demo"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Shopper tools search the catalog, build a cart and request a quote. Merchant tools require separate rights.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/agent-purchase.md"
             }
           }
         },
@@ -182,6 +193,11 @@
               "status": "core",
               "note": "The core repository distributes coding skills.",
               "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/.agents/skills"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "The repository includes contribution instructions for coding agents.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/AGENTS.md"
             }
           }
         },
@@ -233,6 +249,11 @@
               "status": "extension",
               "note": "Setono provides configurable product feeds for external services.",
               "source": "https://github.com/Setono/SyliusFeedPlugin"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Channel feeds target Google Merchant Center, Meta and OpenAI.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/product-feeds.md"
             }
           }
         },
@@ -273,6 +294,11 @@
               "note": "Nimara implements catalog, cart, checkout sessions and order lookup in its Saleor storefront.",
               "source": "https://github.com/mirumee/nimara-ecommerce/blob/main/apps/docs/versioned_docs/version-1.15.0/ucp-integration.md",
               "value": "Nimara"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Veyndo maps UCP 2026-08-25 discovery, cart transfer, checkout and consent to its own operations. B2B negotiation is a Veyndo extension.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/ucp/README.md"
             }
           }
         },
@@ -317,6 +343,11 @@
               "status": "extension",
               "note": "Independent WooCommerce plugin registers ACP checkout session routes. Service onboarding and payment processing require separate verification.",
               "source": "https://github.com/webvijayi/instant-checkout-via-acp-agentic-commerce-for-woocommerce/blob/1e8e33a22ef631ed582fa6ba52443390fb53725e/includes/class-icvaac-api-endpoints.php"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "The checkout adapter targets ACP 2026-04-17 and handles session creation, updates, completion and cancellation.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/src/acp/mod.rs"
             }
           }
         },
@@ -373,6 +404,11 @@
               "note": "Independent Nuxt storefront for Medusa v2. Browser tools act within the shopper session.",
               "source": "https://github.com/gurvancampion/nuxt-shop-medusa/blob/187a8dd3decc28bf2cd90a85bb06498a6b950fc7/README.md",
               "value": "Storefront"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Storefront browser tools share the native catalog and cart operations. Browser support is required.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/agentic-commerce.md"
             }
           }
         },
@@ -384,6 +420,12 @@
               "status": "preview",
               "note": "The demo presents products and a cart in the MCP host. The shopper completes checkout in a browser.",
               "source": "https://github.com/agentic-commerce-lab/swag-mcp-app"
+            },
+            "veyndo": {
+              "status": "preview",
+              "note": "The Product Guide example displays product cards inside Veyndo chat. Portability to other hosts is unverified.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/product-guide-mcp-app.md",
+              "limited": true
             }
           }
         },
@@ -438,6 +480,12 @@
               "source": "https://github.com/xpaysh/agentic-commerce-for-prestashop/blob/df19c7b932f18ddacd6551c4bf45f899abd528eb/src/adapter.ts",
               "value": "Handoff",
               "limited": true
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "An MCP client can submit checkout.complete. The documented demo simulates payment.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/agent-purchase.md",
+              "limited": true
             }
           }
         },
@@ -484,6 +532,11 @@
               "status": "extension",
               "source": "https://github.com/emporiqa/sylius",
               "note": "The Emporiqa integration provides an embedded shopping assistant."
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "The storefront includes a shopper conversation view with product selection and purchase actions.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/frontend/src/storefront/shell/ConciergeView.tsx"
             }
           }
         }
@@ -551,6 +604,11 @@
               "status": "core",
               "note": "Variant model",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/core/app/models/spree/variant.rb"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Child SKUs have separate prices and stock.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/features.md"
             }
           }
         },
@@ -612,6 +670,11 @@
               "status": "core",
               "note": "Promotion rules in the admin",
               "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/user/promotions"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Checkout supports coupon entry and server-calculated discounts.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/features.md"
             }
           }
         },
@@ -673,6 +736,11 @@
               "status": "extension",
               "note": "Multi Store Manager creates location-based stores with separate products, prices, stock and orders on one site.",
               "source": "https://woocommerce.com/document/multi-store-manager/"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Multiple sales channels can use different storefront and catalog settings in one tenant.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/channel-management.md"
             }
           }
         },
@@ -734,6 +802,11 @@
               "status": "core",
               "note": "Stock items",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/inventory.mdx"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "The catalog tracks SKU inventory and checks availability.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/features.md"
             }
           }
         },
@@ -852,6 +925,11 @@
               "status": "core",
               "note": "Spree core models companies, contacts and locations.",
               "source": "https://spreecommerce.org/docs/developer/core-concepts/companies"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Purchasing units group company users with separate permissions.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/b2b-commerce.md"
             }
           }
         },
@@ -903,6 +981,11 @@
               "status": "commercial",
               "note": "RFQ is a module of Sylius Plus.",
               "source": "https://sylius.com/blog/news/requests-for-quotation-rfq/"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "A merchant can offer time-limited prices on a company cart.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/b2b-commerce.md"
             }
           }
         },
@@ -934,6 +1017,11 @@
               "status": "commercial",
               "note": "The Enterprise edition adds role-based approval chains.",
               "source": "https://github.com/spree/spree"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "A different authorized employee reviews the cart when a threshold is reached.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/b2b-commerce.md"
             }
           }
         },
@@ -998,6 +1086,13 @@
               "status": "core",
               "note": "Price lists include group and quantity rules.",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/pricing.mdx"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Customer groups can have different price tiers.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/features.md",
+              "value": "Core · groups",
+              "limited": true
             }
           }
         }
@@ -1060,6 +1155,11 @@
               "status": "core",
               "note": "Rails background jobs",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/deployment/background_jobs.mdx"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "A background worker processes queued price changes with restart checkpoints.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/pricing/src/service/price_job_worker.rs"
             }
           }
         },
@@ -1116,6 +1216,11 @@
               "status": "core",
               "note": "Rails caching guidance",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/deployment/caching.mdx"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "A bounded in-process LRU cache holds decoded read models.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/core/src/cache.rs"
             }
           }
         },
@@ -1249,6 +1354,12 @@
               "note": "PrestaShop documents user crontab setup on the host. This schedules tasks and does not establish a built-in queue worker.",
               "source": "https://help-center.prestashop.com/hc/en-us/articles/16271958357394-Manage-scheduled-tasks-cronjobs",
               "value": "Host cron"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "Price jobs persist checkpoints in PostgreSQL.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/pricing/src/service/price_job_worker.rs",
+              "value": "Price worker"
             }
           }
         }
@@ -1358,6 +1469,12 @@
               "note": "Vendo · Spree. The named organization develops or sponsors the product. Community contributions are tracked separately.",
               "source": "https://spreecommerce.org/",
               "value": "Vendo"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "The license names Stefan Hamann and contributors.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/LICENSE",
+              "value": "Stefan Hamann et al."
             }
           }
         },
@@ -1439,6 +1556,12 @@
               "note": "Absent from the 14 vendor placements in the cited public summary. Honorable mentions are outside this comparison.",
               "source": "https://www.bestit.de/de/insights/gartner-magic-quadrant-2026",
               "value": "Not listed"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "Absent from the 14 vendor placements in the cited public summary. Honorable mentions are outside this comparison.",
+              "source": "https://www.bestit.de/de/insights/gartner-magic-quadrant-2026",
+              "value": "Not listed"
             }
           }
         },
@@ -1511,6 +1634,12 @@
               "note": "Enterprise adds approvals, support and connectors.",
               "source": "https://github.com/spree/spree",
               "value": "Enterprise"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "The project requires a separate agreement for commercial hosting of unrelated merchants.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/licensing.md",
+              "value": "Commercial license"
             }
           }
         }
@@ -1604,6 +1733,12 @@
               "note": "Spree community chat.",
               "source": "https://discord.spreecommerce.org",
               "value": "Discord"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "Public repository discussions.",
+              "source": "https://github.com/veyndo/veyndo/discussions",
+              "value": "GitHub"
             }
           }
         }
@@ -1692,6 +1827,12 @@
               "note": "Browse Spree integrations. Check edition, price and version support with each maintainer.",
               "source": "https://spreecommerce.org/integrations/",
               "value": "Integrations"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "Studio lists bundled packages available for installation.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/app-library.md",
+              "value": "App library"
             }
           }
         },
@@ -1764,6 +1905,12 @@
               "note": "Rails extensions and provider packages.",
               "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/providers",
               "value": "Providers"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "App manifests declare capabilities and access.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/app-platform.md",
+              "value": "Manifests"
             }
           }
         }
@@ -1986,6 +2133,12 @@
               "note": "REST API engine.",
               "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/api",
               "value": "REST"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "Storefront and merchant GraphQL endpoints sit alongside REST.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/graphql.md",
+              "value": "GraphQL"
             }
           }
         },
@@ -2047,6 +2200,11 @@
               "status": "core",
               "note": "New projects include the Stripe provider. Older projects can add the gem.",
               "source": "https://github.com/spree/spree/tree/70e4b092b375ef1dbec966653c46d5085e3c8a35/spree/providers/stripe"
+            },
+            "veyndo": {
+              "status": "extension",
+              "note": "The repository supplies a Stripe app. Activation and a configured provider account are separate steps.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/extensions/apps/stripe/README.md"
             }
           }
         },
@@ -2103,6 +2261,11 @@
               "status": "preview",
               "note": "Community example. Copy and register a custom PayPal Checkout handler in the server.",
               "source": "https://github.com/hopatibo/vendure-paypal-checkout"
+            },
+            "veyndo": {
+              "status": "extension",
+              "note": "The repository supplies a PayPal app. Activation and a configured provider account are separate steps.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/extensions/apps/paypal/README.md"
             }
           }
         },
@@ -2168,6 +2331,11 @@
               "note": "Emporiqa sends product updates and order completion notifications to its configured webhook URL.",
               "source": "https://github.com/emporiqa/sylius/blob/de0476ab62a4793bbe64968b7631238519a3e832/README.md",
               "limited": true
+            },
+            "veyndo": {
+              "status": "extension",
+              "note": "A connector app dispatches subscribed events and manages retries.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/components/apps/src/service/webhook_dispatch.rs"
             }
           }
         }
@@ -2235,6 +2403,11 @@
               "status": "core",
               "note": "Spree translation models and locales.",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/translations.mdx"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Shops can configure content languages independently of the interface.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/localization.md"
             }
           }
         },
@@ -2307,6 +2480,12 @@
               "note": "Dashboard translation resources and customization.",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/dashboard/customization/translations.mdx",
               "value": "Dashboard"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "Studio and storefront ship English, German, French and Spanish.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/localization.md",
+              "value": "Dictionaries"
             }
           }
         },
@@ -2368,6 +2547,11 @@
               "status": "core",
               "note": "Pricing by currency",
               "source": "https://github.com/spree/spree/blob/70e4b092b375ef1dbec966653c46d5085e3c8a35/docs/developer/core-concepts/pricing.mdx"
+            },
+            "veyndo": {
+              "status": "core",
+              "note": "Each sales channel selects currencies from a shop registry. A cart uses a single currency.",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/currencies.md"
             }
           }
         },
@@ -2422,6 +2606,12 @@
               "note": "Language package registrations in app/i18n/Magento. These folders do not measure translated strings. de_DE, en_US, es_ES, fr_FR, nl_NL, pt_BR, zh_Hans_CN",
               "source": "https://github.com/magento/magento2/tree/8a698c4f04050078bc73ee03877dc550e8522191/app/i18n/Magento",
               "value": "7 · Registrations"
+            },
+            "veyndo": {
+              "status": "value",
+              "note": "Studio and storefront dictionaries use four distinct locales. de, en, es, fr",
+              "source": "https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/frontend/src/shared/i18n/locales/README.md",
+              "value": "4 · Studio and shop"
             }
           }
         }

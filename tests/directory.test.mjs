@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import {
   directory,
+  pathsFor,
   ids,
   sections,
   count,
@@ -258,4 +259,58 @@ test("each star count links to the compared repository only", () => {
     assert.equal(stars.cells[id].source, p.url + "/stargazers");
     assert.ok(table.includes("[" + expected + "](" + p.url + "/stargazers "));
   }
+});
+
+test("the directory separates source-available licenses from open-source entries", () => {
+  const listing = doc.split('<a id="directory"></a>')[1];
+  const [open, other] = listing.split('<a id="source-available"></a>');
+  for (const p of directory) {
+    assert.equal(open.includes(licenseUrl(p)), !p.sourceAvailable, p.name);
+    assert.equal(other.includes(licenseUrl(p)), !!p.sourceAvailable, p.name);
+  }
+  assert.equal(catalog.veyndo.sourceAvailable, true);
+  assert.ok(ids.includes("veyndo"));
+  assert.match(doc, /VSUL 1\.0/);
+  assert.deepEqual(
+    ids,
+    [...ids].sort((a, b) =>
+      catalog[a].name.localeCompare(catalog[b].name, "en"),
+    ),
+  );
+});
+
+test("use cases combine delivery requirements and preserve caveats", () => {
+  const row = (cells) => ({ cells });
+  const allCore = row(
+    Object.fromEntries(ids.map((id) => [id, { status: "core" }])),
+  );
+  const result = pathsFor([
+    allCore,
+    row({
+      woo: { status: "preview" },
+      shopware: { status: "core", experimental: true },
+      magento: { status: "extension", limited: true },
+      presta: { status: "commercial" },
+    }),
+    row({
+      woo: { status: "commercial" },
+      shopware: { status: "core" },
+      magento: { status: "core" },
+      presta: { status: "extension" },
+    }),
+  ]);
+  assert.deepEqual(result.core, [
+    { id: "shopware", experimental: true, limited: false },
+  ]);
+  assert.deepEqual(result.extension, [
+    { id: "magento", experimental: false, limited: true },
+  ]);
+  assert.deepEqual(result.commercial, [
+    { id: "presta", experimental: false, limited: false },
+  ]);
+  const summary = doc
+    .split("## Find a platform by use case")[1]
+    .split('<a id="agentic">')[0];
+  assert.ok(summary.includes("Shopware†"));
+  assert.ok(summary.includes("Veyndo"));
 });

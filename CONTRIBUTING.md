@@ -43,3 +43,7 @@ The [weekly workflow](.github/workflows/refresh.yml) runs on Mondays at 06:17 UT
 The snapshot records one UTC cutoff, the default branch and its commit ID, 30 and 90 days of history, stars, forks and the release GitHub labels latest. The 30-day count is part of the 90-day count. PR author counts use up to 100 recently updated merged PRs per project and exclude accounts marked as bots by GitHub. See [scripts/sync.mjs](scripts/sync.mjs) for the query.
 
 If a repository moves or data is unavailable, the job stops before publishing. Check the upstream project and its license before updating the repository name. Editorial findings, screenshots and analyst positions require manual review.
+
+## Comparison scope
+
+Set `sourceAvailable: true` on projects with use restrictions. Link their license and explain their release status. Use cases combine existing criteria for all platforms. A missing cell or a lab example excludes the project from that use case. A commercial requirement takes precedence over an add-on. Keep preview and limited-scope markers visible.
