@@ -2801,6 +2801,53 @@
               "https://trends.builtwith.com/shop/Salesforce-Commerce-Cloud"
             ]
           }
+        },
+        {
+          "name": "Gross merchandise volume",
+          "links": {
+            "shopware": [
+              "€30bn · 2026",
+              "https://www.shopware.com/en/shopware-vs-shopify/"
+            ],
+            "presta": [
+              "€22bn",
+              "https://prestashop.com/about-us/"
+            ],
+            "sylius": [
+              "€7bn",
+              "https://investors.cyberfolks.pl/en/news/cyber-folks-prestashop-acquisition-europes-most-powerful-ecommerce/"
+            ],
+            "medusa": [
+              "US$25bn+ per year",
+              "https://medusajs.com/enterprise"
+            ],
+            "woo": [
+              "US$50bn+ · 2023 estimate",
+              "https://metorik.com/assets/main/metorik-insights-report.pdf#page=2"
+            ],
+            "shopify": [
+              "US$378.4bn · 2025",
+              "https://www.shopify.com/blog/gross-merchandise-value"
+            ],
+            "bc": [
+              "US$31.7bn · 2025 group",
+              "https://investors.commerce.com/static-files/f3d2f5b1-d54d-46cf-9d8a-471585195b54#page=27"
+            ],
+            "ct": [
+              "US$120bn+ annualized",
+              "https://commercetools.com/blog/top-commercetools-customer-stories"
+            ]
+          },
+          "notes": {
+            "shopware": "Shopware’s 2026 platform figure, published before year-end. The vendor does not isolate Community Edition.",
+            "presta": "Vendor figure for stores worldwide. Reporting period unspecified.",
+            "sylius": "Acquirer disclosure for Sylius alone. Reporting period unspecified.",
+            "medusa": "Annual figure on Medusa’s enterprise page. No calendar year or deployment split given.",
+            "woo": "Metorik’s estimate for WooCommerce overall, extrapolated beyond its customer sample.",
+            "shopify": "Full-year platform GMV.",
+            "bc": "Commerce group platform total including shipping and taxes. No separate BigCommerce-only figure.",
+            "ct": "Annualized run rate disclosed in December 2026. A full year of observed sales may differ."
+          }
         }
       ]
     },

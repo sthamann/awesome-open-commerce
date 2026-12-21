@@ -8,12 +8,12 @@ const read = (path) => readFileSync(path, "utf8");
 const vendors = Object.keys(guide.commercial);
 test("every quick check appears once in the extended comparison", () => {
   const original = sections.flatMap((s) => s.rows);
-  assert.equal(new Set(all.map((r) => r.name)).size, 171);
-  assert.equal(all.length * ids.length, 2052);
+  assert.equal(new Set(all.map((r) => r.name)).size, 172);
+  assert.equal(all.length * ids.length, 2064);
   assert.equal(vendors.length, 6);
   assert.deepEqual(
     guide.chapters.map((g) => g.rows.length),
-    [22, 15, 18, 15, 14, 15, 12, 30, 12, 10, 8],
+    [22, 15, 18, 15, 14, 15, 13, 30, 12, 10, 8],
   );
   assert.deepEqual(
     all
@@ -52,7 +52,7 @@ test("chapter and commercial links resolve to the right scope", () => {
     0,
   );
   assert.ok(
-    read("README.md").includes(total.toLocaleString("en-US") + " of 2,052"),
+    read("README.md").includes(total.toLocaleString("en-US") + " of 2,064"),
   );
 });
 test("catalog scope stays distinct from release evidence and repository metrics", () => {
@@ -87,4 +87,20 @@ test("community membership, agency totals and directory counts remain distinct",
       doc.includes("At least +71% since recap"),
   );
   assert.ok(read("guide/ecosystem.md").includes("234 public listings"));
+});
+
+test("GMV keeps estimates, group figures and unsupported editions apart", () => {
+  const row = all.find((r) => r.name === "Gross merchandise volume");
+  const doc = read("README.md")
+    .split('<a id="gmv"></a>')[1]
+    .split("### Compatibility")[0];
+  for (const [id, [value, url]] of Object.entries(row.links)) {
+    assert.ok(row.notes[id] && doc.includes(row.notes[id]));
+    assert.ok(doc.includes("[" + value + "](" + url + ")"));
+  }
+  assert.match(row.links.woo[0], /estimate/);
+  assert.match(row.links.bc[0], /group/);
+  assert.match(row.links.ct[0], /annualized/);
+  assert.equal(row.links.magento, undefined);
+  assert.equal(row.links.vendure, undefined);
 });

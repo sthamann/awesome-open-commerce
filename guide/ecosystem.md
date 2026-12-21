@@ -2,7 +2,7 @@
 
 [All chapters](../README.md#comparison) · [Commercial platforms](commercial.md)
 
-Review 2026-12-21 · GitHub Dec 21, 2026 UTC · 106 of 144 fields have links.
+Review 2026-12-21 · GitHub Dec 21, 2026 UTC · 111 of 156 fields have links.
 
 **—** means evidence is missing or the question does not apply. It never means no. **File** links to relevant source or implementation material. **Docs** links to vendor documentation. Neither guarantees inclusion in a particular plan. **Core**, **Add-on**, **Paid** and **Lab** follow the [scorecard definitions](../README.md#method). † marks a preview and ‡ a limitation.
 
@@ -24,6 +24,7 @@ Check the local implementation market and the upgrade path for required extensio
 | Partner footprint | [70 website links across partner types](https://bagisto.com/en/partners/) | — | [28 expert cards](https://medusajs.com/experts) | — |
 | Live stores · Store Leads | — | [97,673 · Dec 11 2026](https://storeleads.app/reports/magento) | — | [59 · Jul 31 2026](https://storeleads.app/reports/oro) |
 | Live sites · BuiltWith | [2,026](https://trends.builtwith.com/shop/Bagisto) | [227,078](https://trends.builtwith.com/shop/Magento) | [25](https://trends.builtwith.com/shop/Medusa) | [236](https://trends.builtwith.com/shop/OroCommerce) |
+| Gross merchandise volume | — | — | [US$25bn+ per year](https://medusajs.com/enterprise) | — |
 
 | Criterion | PrestaShop | Saleor | Shopware | Spree |
 | --- | --- | --- | --- | --- |
@@ -39,6 +40,7 @@ Check the local implementation market and the upgrade path for required extensio
 | Partner footprint | — | [14 partner profiles](https://saleor.io/partners) | [1,200+ certified agencies](https://www.shopware.com/en/migration/to-shopware/) | — |
 | Live stores · Store Leads | [136,733 · Dec 11 2026](https://storeleads.app/reports/prestashop) | — | [29,804 · Dec 11 2026](https://storeleads.app/reports/shopware) | [1,237 · Jul 24 2026](https://storeleads.app/reports/spreecommerce) |
 | Live sites · BuiltWith | [164,516](https://trends.builtwith.com/shop/PrestaShop/) | [1](https://trends.builtwith.com/shop/Saleor) | [14,503](https://trends.builtwith.com/shop/Shopware) | [804](https://trends.builtwith.com/shop/Spree) |
+| Gross merchandise volume | [€22bn](https://prestashop.com/about-us/) | — | [€30bn · 2026](https://www.shopware.com/en/shopware-vs-shopify/) | — |
 
 | Criterion | Sylius | Vendure | Veyndo | WooCommerce |
 | --- | --- | --- | --- | --- |
@@ -54,10 +56,13 @@ Check the local implementation market and the upgrade path for required extensio
 | Partner footprint | [75 worldwide](https://sylius.com/) | [24 partners](https://vendure.io/partners) | — | [184 partners](https://woocommerce.com/development-services/) |
 | Live stores · Store Leads | — | — | — | [4,311,835 · Dec 11 2026](https://storeleads.app/reports/woocommerce) |
 | Live sites · BuiltWith | [10,028](https://trends.builtwith.com/shop/Sylius) | — | — | [3,312,518 · Checkout](https://trends.builtwith.com/shop/WooCommerce-Checkout) |
+| Gross merchandise volume | [€7bn](https://investors.cyberfolks.pl/en/news/cyber-folks-prestashop-acquisition-europes-most-powerful-ecommerce/) | — | — | [US$50bn+ · 2023 estimate](https://metorik.com/assets/main/metorik-insights-report.pdf#page=2) |
 
 [Shopware’s network page](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/) reports 1,200+ partner agencies worldwide. Its [2025 review](https://www.shopware.com/en/news/recap-2025/) reports 1,600 agency and technology partners combined. The [agency finder](https://www.shopware.com/en/partner/agencies/) returned 234 public listings on 21 Dec 2026. These are overlapping populations.
 
 See the [community table](../README.md#community) for reported membership, recent participation and growth. Participation counts unique issue and pull request authors in consecutive 90-day windows.
+
+See [gross merchandise volume](../README.md#gmv) for source scope, reporting periods and exclusions.
 
 ### How to reproduce the counts
 

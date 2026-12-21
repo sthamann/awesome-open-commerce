@@ -8,7 +8,7 @@ Adobe Commerce, BigCommerce, commercetools, Salesforce Commerce Cloud, SCAYLE an
 
 **—** means evidence is missing or the question does not apply. It never means no. **File** links to relevant source or implementation material. **Docs** links to vendor documentation. Neither guarantees inclusion in a particular plan. **Core**, **Add-on**, **Paid** and **Lab** follow the [scorecard definitions](../README.md#method). † marks a preview and ‡ a limitation.
 
-This is a partial reference. 216 of 1,026 fields have evidence. Public repository metrics are generally inapplicable.
+This is a partial reference. 219 of 1,032 fields have evidence. Public repository metrics are generally inapplicable.
 
 [Agentic commerce](#agents) · [Core commerce](#core) · [Complex commerce](#complex) · [B2B purchasing](#b2b) · [Extensibility](#extensions) · [Enterprise readiness](#enterprise) · [Ecosystem and adoption](#ecosystem) · [Integrations](#integrations) · [Engineering and maintenance](#engineering) · [Company and market position](#company) · [Internationalization](#international)
 
@@ -308,6 +308,7 @@ Check the local implementation market and the upgrade path for required extensio
 | Partner footprint | — | [2,800+ agency and tech · FAQ](https://www.bigcommerce.com/company/careers/how-we-hire/faqs/) | [108 service and 198 technology URLs](https://commercetools.com/sitemap.xml) |
 | Live stores · Store Leads | — | [35,081 · Dec 11 2026](https://storeleads.app/reports/bigcommerce) | — |
 | Live sites · BuiltWith | — | [36,114](https://trends.builtwith.com/shop/BigCommerce) | [2,430](https://trends.builtwith.com/shop/commercetools) |
+| Gross merchandise volume | — | [US$31.7bn · 2025 group](https://investors.commerce.com/static-files/f3d2f5b1-d54d-46cf-9d8a-471585195b54#page=27) | [US$120bn+ annualized](https://commercetools.com/blog/top-commercetools-customer-stories) |
 
 | Criterion | Salesforce Commerce Cloud | SCAYLE | Shopify |
 | --- | --- | --- | --- |
@@ -323,10 +324,13 @@ Check the local implementation market and the upgrade path for required extensio
 | Partner footprint | — | [57 partner URLs excluding /de/](https://www.scayle.com/partner-sitemap.xml) | — |
 | Live stores · Store Leads | [5,306 · Dec 11 2026 · Demandware](https://storeleads.app/reports/demandware) | [133 · Aug 7 2026](https://storeleads.app/reports/scayle) | [3,480,494 · Dec 18 2026](https://storeleads.app/reports/shopify) |
 | Live sites · BuiltWith | [6,192](https://trends.builtwith.com/shop/Salesforce-Commerce-Cloud) | [409](https://trends.builtwith.com/shop/SCAYLE) | [7,291,259](https://trends.builtwith.com/shop/Shopify) |
+| Gross merchandise volume | — | — | [US$378.4bn · 2025](https://www.shopify.com/blog/gross-merchandise-value) |
 
 [Shopware’s network page](https://www.shopware.com/en/break-barriers-with-the-shopware-ecosystem/) reports 1,200+ partner agencies worldwide. Its [2025 review](https://www.shopware.com/en/news/recap-2025/) reports 1,600 agency and technology partners combined. The [agency finder](https://www.shopware.com/en/partner/agencies/) returned 234 public listings on 21 Dec 2026. These are overlapping populations.
 
 See the [community table](../README.md#community) for reported membership, recent participation and growth. Participation counts unique issue and pull request authors in consecutive 90-day windows.
+
+See [gross merchandise volume](../README.md#gmv) for source scope, reporting periods and exclusions.
 
 ### How to reproduce the counts
 

@@ -1,8 +1,8 @@
-![Open Commerce · 49 commerce projects · 12 detailed platform comparisons · 171 criteria](assets/cover.svg)
+![Open Commerce · 49 commerce projects · 12 detailed platform comparisons · 172 criteria](assets/cover.svg)
 
 # Awesome Open Commerce
 
-**[Full comparison](#comparison)** &nbsp; / &nbsp; **[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)
+**[Full comparison](#comparison)** &nbsp; / &nbsp; **[GMV](#gmv)** &nbsp; / &nbsp; **[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)
 
 Which platforms let an AI agent start checkout? Where can a buyer negotiate a quote? How active is the project? Compare open-source commerce platforms and extensions, with [source-available projects](#source-available) labeled separately.
 
@@ -25,7 +25,7 @@ Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopwa
 
 ## Compare complex commerce platforms
 
-**171 criteria across 12 platforms** · 1,071 of 2,052 fields link to evidence. The 50 quick checks are included. Missing evidence is shown as a dash. [Six commercial alternatives](guide/commercial.md) have a separate comparison.
+**172 criteria across 12 platforms** · 1,076 of 2,064 fields link to evidence. The 50 quick checks are included. Missing evidence is shown as a dash. [Six commercial alternatives](guide/commercial.md) have a separate comparison.
 
 | Chapter | Checks | What to test |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Maintained by [Stefan Hamann](https://github.com/sthamann), co-founder of Shopwa
 | [B2B purchasing](guide/b2b.md) | 15 | Have a branch buyer request a quote and submit a purchase order above their spending limit. |
 | [Extensibility](guide/extensions.md) | 14 | Add a customer field and a checkout validation, then upgrade. |
 | [Enterprise readiness](guide/enterprise.md) | 15 | Request the edition, contract and operating procedures for a recovery exercise, an access review and a high-volume import. |
-| [Ecosystem and adoption](guide/ecosystem.md) | 12 | Check the local implementation market and the upgrade path for required extensions. |
+| [Ecosystem and adoption](guide/ecosystem.md) | 13 | Check the local implementation market and the upgrade path for required extensions. |
 | [Integrations](guide/integrations.md) | 30 | Confirm version, publisher, fees and data direction. |
 | [Engineering and maintenance](guide/engineering.md) | 12 | Look for recent releases and active reviewers. |
 | [Company and market position](guide/company.md) | 10 | Identify the contracting entity, licensing boundaries and public track record. |
@@ -61,6 +61,29 @@ Community counts refer to individual channels. Hub growth compares the [2025 rec
 | Vendure | [47 plugins](https://docs.vendure.io/plugins) | — | [24 partners](https://vendure.io/partners) | [≈2,270 Discord](https://discord.com/api/v10/invites/4u2aSCzDDX?with_counts=true) | — |
 | Veyndo | [40 bundled app manifests](https://github.com/veyndo/veyndo/blob/4d5ef8ad7bb737d8a00baca83b67b1e1a74a7d70/docs/app-library.md) | — | — | — | — |
 | WooCommerce | [1,632 product URLs incl. themes](https://woocommerce.com/sitemap.xml) | — | [184 partners](https://woocommerce.com/development-services/) | — | [4,311,835 · Dec 11 2026](https://storeleads.app/reports/woocommerce) |
+
+<a id="gmv"></a>
+
+### Gross merchandise volume
+
+GMV measures the value of orders flowing through a platform. Currency, reporting periods, tax treatment and coverage differ. Figures below retain the original basis. Reviewed 2026-12-21.
+
+| Platform or group | Reported GMV | Scope |
+| --- | --- | --- |
+| Medusa | [US$25bn+ per year](https://medusajs.com/enterprise) | Annual figure on Medusa’s enterprise page. No calendar year or deployment split given. |
+| PrestaShop | [€22bn](https://prestashop.com/about-us/) | Vendor figure for stores worldwide. Reporting period unspecified. |
+| Shopware | [€30bn · 2026](https://www.shopware.com/en/shopware-vs-shopify/) | Shopware’s 2026 platform figure, published before year-end. The vendor does not isolate Community Edition. |
+| Sylius | [€7bn](https://investors.cyberfolks.pl/en/news/cyber-folks-prestashop-acquisition-europes-most-powerful-ecommerce/) | Acquirer disclosure for Sylius alone. Reporting period unspecified. |
+| WooCommerce | [US$50bn+ · 2023 estimate](https://metorik.com/assets/main/metorik-insights-report.pdf#page=2) | Metorik’s estimate for WooCommerce overall, extrapolated beyond its customer sample. |
+| BigCommerce | [US$31.7bn · 2025 group](https://investors.commerce.com/static-files/f3d2f5b1-d54d-46cf-9d8a-471585195b54#page=27) | Commerce group platform total including shipping and taxes. No separate BigCommerce-only figure. |
+| commercetools | [US$120bn+ annualized](https://commercetools.com/blog/top-commercetools-customer-stories) | Annualized run rate disclosed in December 2026. A full year of observed sales may differ. |
+| Shopify | [US$378.4bn · 2025](https://www.shopify.com/blog/gross-merchandise-value) | Full-year platform GMV. |
+
+**No separate platform total verified** · Bagisto, Magento, OroCommerce, Saleor, Spree, Vendure, Veyndo, Adobe Commerce, Salesforce Commerce Cloud, SCAYLE. Missing data does not imply zero sales.
+
+Adobe cites [over US$101bn annually for Magento Commerce](https://business.adobe.com/content/dam/dx/us/en/resources/merchants-quick-guide-upgrading-adobe-commerce-2/merchants-quick-guide-upgrading-adobe-commerce-2.pdf#page=9) in a historical guide. It does not separate Magento Open Source or establish current Adobe Commerce GMV. OroCommerce disclosed [over US$3bn in customer revenue in 2023](https://www.prnewswire.com/news-releases/orocommerce-unveils-unified-brand-aligned-with-vision-for-the-future-of-b2b-ecommerce-302134923.html). SCAYLE reports [€2.5bn for ABOUT YOU in FY 2025](https://www.scayle.com/case-studies/about-you/), one customer. These measures are excluded from the GMV column.
+
+### Compatibility and adoption
 
 ![Declared extension compatibility](assets/depth.svg)
 
@@ -1288,7 +1311,7 @@ Screenshots remain with their original publishers. The Magento illustration come
 
 ## 12 · Project directory
 
-[C# · 3](#lang-c-sharp) &nbsp; · &nbsp; [Elixir · 1](#lang-elixir) &nbsp; · &nbsp; [Go · 1](#lang-go) &nbsp; · &nbsp; [Java · 2](#lang-java) &nbsp; · &nbsp; [PHP · 18](#lang-php) &nbsp; · &nbsp; [Python · 4](#lang-python) &nbsp; · &nbsp; [Ruby · 3](#lang-ruby) &nbsp; · &nbsp; [TypeScript · 16](#lang-typescript) &nbsp; · &nbsp; [Source available](#source-available)
+[C# · 3](#lang-c-sharp) &nbsp; · &nbsp; [Elixir · 1](#lang-elixir) &nbsp; · &nbsp; [Go · 1](#lang-go) &nbsp; · &nbsp; [Java · 2](#lang-java) &nbsp; · &nbsp; [PHP · 18](#lang-php) &nbsp; · &nbsp; [Python · 4](#lang-python) &nbsp; · &nbsp; [Ruby · 3](#lang-ruby) &nbsp; · &nbsp; [Rust · 1](#lang-rust) &nbsp; · &nbsp; [TypeScript · 16](#lang-typescript) &nbsp; · &nbsp; [Source available](#source-available)
 
 Dates show GitHub repository creation and the latest default-branch commit in UTC. The label describes this repository only. It can miss work in other branches or successor projects and includes automated commits.
 
@@ -1375,6 +1398,14 @@ Dates show GitHub repository creation and the latest default-branch commit in UT
 | <img src="https://avatars.githubusercontent.com/u/11045486?s=96&amp;v=4" width="18" height="18" alt=""> [**Solidus**](https://github.com/solidusio/solidus) | **Framework** · Rails · A Rails engine for teams building custom order and fulfillment workflows. | [BSD-3-Clause](https://github.com/solidusio/solidus/blob/20ddfd0436488e0d94cc055a8adaf3df04d2ec75/LICENSE) | [2015-02-18](https://api.github.com/repos/solidusio/solidus) | [2026-12-16](https://github.com/solidusio/solidus/commit/20ddfd0436488e0d94cc055a8adaf3df04d2ec75) | [357](https://github.com/solidusio/solidus/commits/20ddfd0436488e0d94cc055a8adaf3df04d2ec75?since=2026-09-22T06:42:12.974Z&until=2026-12-21T06:42:12.974Z "Last commit Dec 16, 2026 · 107 in 30 days") | **Active** |
 | <img src="https://avatars.githubusercontent.com/u/56702?s=96&amp;v=4" width="18" height="18" alt=""> [**Spree**](https://github.com/spree/spree) | **Headless** · Rails · REST APIs and a Rails engine for direct sales, B2B stores and marketplaces. | [BSD-3-Clause](https://github.com/spree/spree/blob/51397bfa49ef859804db3a49fbe492e22784b43e/LICENSE "BSD covers the public core. Enterprise features are licensed separately.") | [2008-03-10](https://api.github.com/repos/spree/spree) | [2026-12-20](https://github.com/spree/spree/commit/51397bfa49ef859804db3a49fbe492e22784b43e) | [1782](https://github.com/spree/spree/commits/51397bfa49ef859804db3a49fbe492e22784b43e?since=2026-09-22T06:42:12.974Z&until=2026-12-21T06:42:12.974Z "Last commit Dec 20, 2026 · 844 in 30 days") | **Active** |
 
+<a id="lang-rust"></a>
+
+### Rust
+
+| Project | What it provides | License | Created | Last commit | 90d commits | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| <img src="https://avatars.githubusercontent.com/u/352881615?s=96&amp;v=4" width="18" height="18" alt=""> [**Veyndo**](https://github.com/veyndo/veyndo) | **Platform** · Rust / React / PostgreSQL · Combine physical goods, rentals and service bookings in one checkout. Studio and agents use the same commerce operations. | [VSUL 1.0](https://github.com/veyndo/veyndo/blob/7d54dd0c2b290e5c254a8e636f12b1b942b2d14d/LICENSE "Source available. Review the restrictions on commercial hosting and redistribution.") · **[Source available](#source-available)** | [2026-10-01](https://api.github.com/repos/veyndo/veyndo) | [2026-12-21](https://github.com/veyndo/veyndo/commit/7d54dd0c2b290e5c254a8e636f12b1b942b2d14d) | [1614](https://github.com/veyndo/veyndo/commits/7d54dd0c2b290e5c254a8e636f12b1b942b2d14d?since=2026-09-22T06:42:12.974Z&until=2026-12-21T06:42:12.974Z "Last commit Dec 21, 2026 · 623 in 30 days") | **Active** |
+
 <a id="lang-typescript"></a>
 
 ### TypeScript
@@ -1400,13 +1431,9 @@ Dates show GitHub repository creation and the latest default-branch commit in UT
 
 <a id="source-available"></a>
 
-### Source-available projects
+### Source-available licenses
 
-| Project | What it provides | License | Created | Last commit | 90d commits | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| <img src="https://avatars.githubusercontent.com/u/352881615?s=96&amp;v=4" width="18" height="18" alt=""> [**Veyndo**](https://github.com/veyndo/veyndo) | **Platform** · Rust / React / PostgreSQL · Combine physical goods, rentals and service bookings in one checkout. Studio and agents use the same commerce operations. | [VSUL 1.0](https://github.com/veyndo/veyndo/blob/7d54dd0c2b290e5c254a8e636f12b1b942b2d14d/LICENSE "Source available. Review the restrictions on commercial hosting and redistribution.") | [2026-10-01](https://api.github.com/repos/veyndo/veyndo) | [2026-12-21](https://github.com/veyndo/veyndo/commit/7d54dd0c2b290e5c254a8e636f12b1b942b2d14d) | [1614](https://github.com/veyndo/veyndo/commits/7d54dd0c2b290e5c254a8e636f12b1b942b2d14d?since=2026-09-22T06:42:12.974Z&until=2026-12-21T06:42:12.974Z "Last commit Dec 21, 2026 · 623 in 30 days") | **Active** |
-
-Veyndo’s [license guide](https://github.com/veyndo/veyndo/blob/main/docs/licensing.md) allows running your own store. Offering a hosted commerce platform to other merchants requires a separate license. The [project status](https://github.com/veyndo/veyndo/blob/main/docs/status.md) lists outstanding release checks. The scorecards describe the public code.
+[Veyndo](#lang-rust) is listed under Rust. Its [license guide](https://github.com/veyndo/veyndo/blob/main/docs/licensing.md) allows running your own store. Offering a hosted commerce platform to other merchants requires a separate license. The [project status](https://github.com/veyndo/veyndo/blob/main/docs/status.md) lists outstanding release checks. The scorecards describe the public code.
 
 ### Older entries and licensing changes
 

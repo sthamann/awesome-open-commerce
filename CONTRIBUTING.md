@@ -57,3 +57,7 @@ Edit [data/guide.json](data/guide.json) for the extended chapters. The 50 quick 
 Give the observation date, counting unit, region, version filter and inclusion rules when changing a catalog count. Check older platform generations and translated listings. A vendor network estimate can differ from public directory results. Keep both definitions visible. Update the text and chart labels if the scope changes.
 
 Run `npm run build` and `npm test`. Include the generated files in `guide/`, `assets/` and the README.
+
+For GMV, include currency, reporting period or an explicit indication that the period is unknown, and the scope in the row’s `notes` object. Distinguish annualized figures, vendor estimates and full-year results. A single merchant, a parent company or a commercial edition cannot establish volume for an open-source repository. Keep missing totals blank.
+
+The directory groups every project by language. Mark use-restricted licenses with `sourceAvailable` so they remain visible beside the project name and in the license notes.

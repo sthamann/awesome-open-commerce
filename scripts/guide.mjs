@@ -62,6 +62,8 @@ const ecosystem = `[Shopware’s network page](https://www.shopware.com/en/break
 
 See the [community table](../README.md#community) for reported membership, recent participation and growth. Participation counts unique issue and pull request authors in consecutive 90-day windows.
 
+See [gross merchandise volume](../README.md#gmv) for source scope, reporting periods and exclusions.
+
 ### How to reproduce the counts
 
 - Shopware 6 uses the Extensions result total, the separate version filter and the manufacturer filter options. Sylius uses Plugin and version facets. Version tags describe declared compatibility.
@@ -161,6 +163,13 @@ export function generate() {
     ]),
   );
   const eco = chapters.find((s) => s.id === "ecosystem").rows;
+  const gmv = eco.find((r) => r.name === "Gross merchandise volume");
+  const groupsByVolume = [ids, vendors].map((keys) =>
+    keys.filter((k) => gmv.links[k]),
+  );
+  const missing = [...ids, ...vendors]
+    .filter((k) => !gmv.links[k])
+    .map((k) => names[k]);
   const figures = {
     adoption: adoption(eco[10].links),
     timeline: timeline(chapters.find((s) => s.id === "company").rows[4].links),
@@ -210,6 +219,22 @@ export function generate() {
         render(cell(eco[10], k)),
       ]),
     ),
+    '<a id="gmv"></a>',
+    "### Gross merchandise volume",
+    "GMV measures the value of orders flowing through a platform. Currency, reporting periods, tax treatment and coverage differ. Figures below retain the original basis. Reviewed " +
+      data.reviewed +
+      ".",
+    table(
+      ["Platform or group", "Reported GMV", "Scope"],
+      groupsByVolume
+        .flat()
+        .map((k) => [names[k], render(gmv.links[k]), gmv.notes[k]]),
+    ),
+    "**No separate platform total verified** · " +
+      missing.join(", ") +
+      ". Missing data does not imply zero sales.",
+    "Adobe cites [over US$101bn annually for Magento Commerce](https://business.adobe.com/content/dam/dx/us/en/resources/merchants-quick-guide-upgrading-adobe-commerce-2/merchants-quick-guide-upgrading-adobe-commerce-2.pdf#page=9) in a historical guide. It does not separate Magento Open Source or establish current Adobe Commerce GMV. OroCommerce disclosed [over US$3bn in customer revenue in 2023](https://www.prnewswire.com/news-releases/orocommerce-unveils-unified-brand-aligned-with-vision-for-the-future-of-b2b-ecommerce-302134923.html). SCAYLE reports [€2.5bn for ABOUT YOU in FY 2025](https://www.scayle.com/case-studies/about-you/), one customer. These measures are excluded from the GMV column.",
+    "### Compatibility and adoption",
     "![Declared extension compatibility](assets/depth.svg)",
     "![Active issue and pull request authors and detected live stores](assets/adoption.svg)",
     "The chart uses the four projects with Store Leads reports for the same December date. Headless systems can be hard to detect. [Other reports, publishers and BuiltWith estimates](guide/ecosystem.md) · [Repository timeline](guide/company.md).",

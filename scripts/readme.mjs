@@ -9,8 +9,6 @@ import {
   activityStatus,
   catalog,
   directory,
-  openProjects,
-  restrictedProjects,
   pathsFor,
   sections,
   date,
@@ -132,7 +130,7 @@ const populated = sections
   .reduce((n, r) => n + Object.keys(r.cells).length, 0);
 emit("# Awesome Open Commerce");
 emit(
-  "**[Full comparison](#comparison)** &nbsp; / &nbsp; **[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)",
+  "**[Full comparison](#comparison)** &nbsp; / &nbsp; **[GMV](#gmv)** &nbsp; / &nbsp; **[Use cases](#use-cases)** &nbsp; / &nbsp; **[Scorecards](#agentic)** &nbsp; / &nbsp; **[Screenshots](#screenshots)** &nbsp; / &nbsp; **[Activity](#maintenance)** &nbsp; / &nbsp; **[Directory](#directory)** &nbsp; / &nbsp; [Methodology](#method) &nbsp; / &nbsp; [Contribute](CONTRIBUTING.md)",
 );
 emit(
   "Which platforms let an AI agent start checkout? Where can a buyer negotiate a quote? How active is the project? Compare open-source commerce platforms and extensions, with [source-available projects](#source-available) labeled separately.",
@@ -469,7 +467,7 @@ emit(
   "Screenshots remain with their original publishers. The Magento illustration comes from the shared Adobe Commerce admin documentation. ShopNex is shown as an additional directory project.",
 );
 section("directory", "12 · Project directory");
-const langs = [...new Set(openProjects.map((p) => p.lang))].sort();
+const langs = [...new Set(directory.map((p) => p.lang))].sort();
 const slug = (l) => (l === "C#" ? "c-sharp" : l.toLowerCase());
 emit(
   langs
@@ -478,7 +476,7 @@ emit(
         "[" +
         l +
         " · " +
-        openProjects.filter((p) => p.lang === l).length +
+        directory.filter((p) => p.lang === l).length +
         "](#lang-" +
         slug(l) +
         ")",
@@ -494,7 +492,7 @@ emit(
 );
 for (const lang of langs) {
   emit('<a id="lang-' + slug(lang) + '"></a>', "", "### " + lang);
-  directoryTable(openProjects.filter((p) => p.lang === lang));
+  directoryTable(directory.filter((p) => p.lang === lang));
 }
 function directoryTable(projects) {
   table(
@@ -515,7 +513,10 @@ function directoryTable(projects) {
           '" width="18" height="18" alt=""> ' +
           project(p.id),
         "**" + p.type + "** · " + p.framework + " · " + p.description,
-        link(p.license, licenseUrl(p), p.note),
+        link(p.license, licenseUrl(p), p.note) +
+          (p.sourceAvailable
+            ? " · **[Source available](#source-available)**"
+            : ""),
         link(
           p.stats.createdAt.slice(0, 10),
           "https://api.github.com/repos/" + p.repo,
@@ -543,10 +544,10 @@ function directoryTable(projects) {
       ]),
   );
 }
-emit('<a id="source-available"></a>', "", "### Source-available projects");
-directoryTable(restrictedProjects);
+emit('<a id="source-available"></a>', "", "### Source-available licenses");
+
 emit(
-  "Veyndo’s [license guide](https://github.com/veyndo/veyndo/blob/main/docs/licensing.md) allows running your own store. Offering a hosted commerce platform to other merchants requires a separate license. The [project status](https://github.com/veyndo/veyndo/blob/main/docs/status.md) lists outstanding release checks. The scorecards describe the public code.",
+  "[Veyndo](#lang-rust) is listed under Rust. Its [license guide](https://github.com/veyndo/veyndo/blob/main/docs/licensing.md) allows running your own store. Offering a hosted commerce platform to other merchants requires a separate license. The [project status](https://github.com/veyndo/veyndo/blob/main/docs/status.md) lists outstanding release checks. The scorecards describe the public code.",
 );
 emit("### Older entries and licensing changes");
 emit(

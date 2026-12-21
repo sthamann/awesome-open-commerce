@@ -20,8 +20,6 @@ export const directory = projects.map((p) => ({
 }));
 export const catalog = Object.fromEntries(directory.map((p) => [p.id, p]));
 ids.sort((a, b) => catalog[a].name.localeCompare(catalog[b].name, "en"));
-export const openProjects = directory.filter((p) => !p.sourceAvailable);
-export const restrictedProjects = directory.filter((p) => p.sourceAvailable);
 export const labels = {
   core: "Built-in",
   extension: "Add-on",

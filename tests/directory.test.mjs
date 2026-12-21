@@ -310,13 +310,23 @@ test("community comparison covers adjacent full windows with no fictitious zero-
   }
 });
 
-test("the directory separates source-available licenses from open-source entries", () => {
-  const listing = doc.split('<a id="directory"></a>')[1];
-  const [open, other] = listing.split('<a id="source-available"></a>');
+test("each project appears once under its language with license restrictions visible", () => {
+  const listing = doc
+    .split('<a id="directory"></a>')[1]
+    .split('<a id="source-available"></a>')[0];
   for (const p of directory) {
-    assert.equal(open.includes(licenseUrl(p)), !p.sourceAvailable, p.name);
-    assert.equal(other.includes(licenseUrl(p)), !!p.sourceAvailable, p.name);
+    const block = listing
+      .split("### " + p.lang + "\n")[1]
+      ?.split('<a id="lang-')[0];
+    const rows = listing
+      .split("\n")
+      .filter((l) => l.includes("repos/" + p.repo + ")"));
+    assert.equal(rows.length, 1, p.name);
+    assert.ok(block?.includes(rows[0]), p.name);
+    assert.ok(rows[0].includes(licenseUrl(p)));
+    assert.equal(rows[0].includes("**[Source available]"), !!p.sourceAvailable);
   }
+  assert.ok(doc.includes("[Rust · 1](#lang-rust)"));
   assert.equal(catalog.veyndo.sourceAvailable, true);
   assert.ok(ids.includes("veyndo"));
   assert.match(doc, /VSUL 1\.0/);
