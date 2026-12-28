@@ -2,7 +2,7 @@
 
 [Back to the comparison](../README.md#comparison)
 
-Review 2026-12-21 · GitHub Dec 21, 2026 UTC
+Review 2026-12-21 · GitHub Dec 28, 2026 UTC
 
 Adobe Commerce, BigCommerce, commercetools, Salesforce Commerce Cloud, SCAYLE and Shopify have separate product lines and plans. Salesforce links span B2B, B2C and Order Management. Adobe marketplace entries can cover several editions. Verify entitlements for the exact offer.
 

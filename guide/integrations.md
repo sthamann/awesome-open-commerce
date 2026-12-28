@@ -2,7 +2,7 @@
 
 [All chapters](../README.md#comparison) · [Commercial platforms](commercial.md)
 
-Review 2026-12-21 · GitHub Dec 21, 2026 UTC · 106 of 360 fields have links.
+Review 2026-12-21 · GitHub Dec 28, 2026 UTC · 106 of 360 fields have links.
 
 **—** means evidence is missing or the question does not apply. It never means no. **File** links to relevant source or implementation material. **Docs** links to vendor documentation. Neither guarantees inclusion in a particular plan. **Core**, **Add-on**, **Paid** and **Lab** follow the [scorecard definitions](../README.md#method). † marks a preview and ‡ a limitation.
 
